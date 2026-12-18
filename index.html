@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071c19">
+  <title>MW Nursing Academy</title>
+  <meta name="description" content="منصة مذاكرة ومراجعة لطلاب التمريض">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar glass">
+    <a class="brand" href="#" aria-label="MW Nursing Academy">
+      <span class="brand-mark">MW</span><span><b>MW Nursing</b><small>ACADEMY</small></span>
+    </a>
+    <nav><a href="#subjects">المواد</a><a href="#tools">أدوات المذاكرة</a><a href="#about">عن المنصة</a></nav>
+    <button id="themeToggle" class="icon-btn" aria-label="تغيير المظهر">☼</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> منصة مذاكرة التمريض</span>
+        <h1>ذاكر بذكاء،<br><em>واتقدم كل يوم.</em></h1>
+        <p>مكان واحد يجمع محاضراتك، مراجعاتك، واختباراتك — بشكل منظم وسهل على الموبايل.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#subjects">ابدأ المذاكرة <span>←</span></a><a class="text-link" href="#tools">اكتشف الأدوات</a></div>
+        <div class="hero-stats"><div><b>8</b><span>أقسام دراسية</span></div><div><b>24/7</b><span>متاحة في أي وقت</span></div><div><b>∞</b><span>فرصة للتطور</span></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="medical-card glass"><div class="cross">+</div><span class="card-kicker">YOUR STUDY SPACE</span><h3>Small steps.<br>Big progress.</h3><div class="progress-line"><span></span></div><small>استمر، أنت بتتقدم</small></div>
+        <div class="float-chip chip-top">✦ تنظيم وتركيز</div><div class="float-chip chip-bottom">✓ مذاكرة أسهل</div>
+      </div>
+    </section>
+
+    <section class="section" id="subjects">
+      <div class="section-head"><div><span class="eyebrow">STUDY LIBRARY</span><h2>اختار القسم وابدأ</h2><p>كل موادك متقسمة عشان توصل للمعلومة بسرعة.</p></div><div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="ابحث عن مادة..." aria-label="ابحث عن مادة"></div></div>
+      <div class="filters" id="filters"><button class="filter active" data-filter="all">الكل</button><button class="filter" data-filter="children">أطفال</button><button class="filter" data-filter="women">نسا</button><button class="filter" data-filter="general">مواد عامة</button></div>
+      <div class="subject-grid" id="subjectGrid">
+        <article class="subject-card glass" data-category="children"><div class="subject-icon mint">♧</div><span class="card-number">01</span><h3>أطفال نظري</h3><p>المحاضرات والمراجعات والأسئلة النظرية.</p><button class="open-subject" data-subject="أطفال نظري">افتح القسم <span>←</span></button></article>
+        <article class="subject-card glass" data-category="children"><div class="subject-icon blue">✚</div><span class="card-number">02</span><h3>أطفال عملي</h3><p>المهارات العملية والخطوات والـ checklists.</p><button class="open-subject" data-subject="أطفال عملي">افتح القسم <span>←</span></button></article>
+        <article class="subject-card glass" data-category="women"><div class="subject-icon rose">✿</div><span class="card-number">03</span><h3>نسا نظري</h3><p>محاضرات ومفاهيم ومراجعات مادة النسا.</p><button class="open-subject" data-subject="نسا نظري">افتح القسم <span>←</span></button></article>
+        <article class="subject-card glass" data-category="women"><div class="subject-icon violet">♡</div><span class="card-number">04</span><h3>نسا عملي</h3><p>الإجراءات العملية والتطبيقات التمريضية.</p><button class="open-subject" data-subject="نسا عملي">افتح القسم <span>←</span></button></article>
+        <article class="subject-card glass" data-category="children"><div class="subject-icon amber">＋</div><span class="card-number">05</span><h3>طب أطفال</h3><p>الموضوعات الطبية المهمة وأسئلة المراجعة.</p><button class="open-subject" data-subject="طب أطفال">افتح القسم <span>←</span></button></article>
+        <article class="subject-card glass" data-category="women"><div class="subject-icon rose">✚</div><span class="card-number">06</span><h3>طب نسا</h3><p>موضوعات طب النساء والتوليد.</p><button class="open-subject" data-subject="طب نسا">افتح القسم <span>←</span></button></article>
+        <article class="subject-card glass" data-category="children"><div class="subject-icon blue">⌁</div><span class="card-number">07</span><h3>جراحة أطفال</h3><p>محتوى الجراحة والمعلومات الأساسية.</p><button class="open-subject" data-subject="جراحة أطفال">افتح القسم <span>←</span></button></article>
+        <article class="subject-card glass" data-category="general"><div class="subject-icon gold">✧</div><span class="card-number">08</span><h3>استراتيجيات وتثقيف صحي</h3><p>التثقيف الصحي ومهارات واستراتيجيات التعليم.</p><button class="open-subject" data-subject="استراتيجيات وتثقيف صحي">افتح القسم <span>←</span></button></article>
+      </div>
+      <div class="empty-state glass" id="emptyState" hidden>مفيش أقسام مطابقة للبحث ده.</div>
+    </section>
+
+    <section class="tools-section" id="tools">
+      <div class="section-head"><div><span class="eyebrow">STUDY TOOLS</span><h2>أدوات تساعدك تذاكر</h2><p>ابدأ بتنظيم مذاكرتك ومتابعة تقدمك.</p></div></div>
+      <div class="tool-grid">
+        <div class="tool-card glass"><span class="tool-symbol">▤</span><h3>مكتبة المحاضرات</h3><p>مكان مخصص لملفات PDF وPowerPoint وروابط الشرح.</p></div>
+        <div class="tool-card glass"><span class="tool-symbol">✎</span><h3>اختبر نفسك</h3><p>هنضيف أسئلة اختيار من متعدد وصح وغلط مع الإجابات والتفسير.</p></div>
+        <div class="tool-card glass"><span class="tool-symbol">◷</span><h3>تابع تقدمك</h3><p>علّم على الأقسام اللي خلصت مذاكرتها من جهازك.</p><div class="mini-progress"><span id="progressBar"></span></div><small id="progressText">0 من 8 أقسام مكتملة</small></div>
+      </div>
+    </section>
+
+    <section class="cta glass" id="about"><div><span class="eyebrow">LEARN TOGETHER</span><h2>كل خطوة صغيرة<br>بتفرق في رحلتك.</h2><p>منصة تعليمية بسيطة لطلاب التمريض — هنضيف محتواها واحدة واحدة.</p></div><div class="cta-mark">MW<span>✦</span></div></section>
+  </main>
+  <footer><span>© 2026 MW Nursing Academy</span><span>Made for nursing students <b>✦</b></span></footer>
+
+  <dialog id="subjectDialog" class="subject-dialog glass">
+    <button class="dialog-close" id="dialogClose" aria-label="إغلاق">×</button>
+    <span class="eyebrow">SUBJECT SPACE</span><h2 id="dialogTitle">اسم القسم</h2>
+    <p>القسم ده جاهز لاستقبال المحاضرات والملخصات والاختبارات.</p>
+    <div class="content-placeholder"><span>＋</span><b>المحتوى هيتضاف هنا</b><small>ارفع ملفات المحاضرات أو أضف روابطها بعد تجهيزها.</small></div>
+    <button class="primary-btn mark-done" id="markDone">✓ علّم القسم كمكتمل</button>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
