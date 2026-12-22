@@ -21,8 +21,8 @@ document.getElementById('themeToggle').addEventListener('click',()=>document.bod
 
 const completed=new Set(JSON.parse(localStorage.getItem('mwCompleted')||'[]'));
 function renderProgress(){
-  const count=completed.size;document.getElementById('progressBar').style.width=(count/8*100)+'%';
-  document.getElementById('progressText').textContent=`${count} من 8 أقسام مكتملة`;
+  const count=completed.size;document.getElementById('progressBar').style.width=(count/cards.length*100)+'%';
+  document.getElementById('progressText').textContent=`${count} من ${cards.length} أقسام مكتملة`;
 }
 const dialog=document.getElementById('subjectDialog');
 let currentSubject='';
