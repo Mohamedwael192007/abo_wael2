@@ -32,16 +32,24 @@ button:disabled{opacity:.4;cursor:not-allowed}
 .chapter{color:var(--accent);font-size:12px;font-weight:700}
 .q{font-size:18px;font-weight:700;margin:10px 0 16px;white-space:pre-line;line-height:1.75;direction:ltr;text-align:left}
 .opt{display:flex;gap:10px;align-items:flex-start;direction:ltr;text-align:left;margin:9px 0;padding:12px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.03)}
-.opt input{margin-top:8px;accent-color:var(--accent)}
+.opt input{appearance:none;-webkit-appearance:none;flex:0 0 auto;width:17px;height:17px;margin:5px 0 0;border-radius:50%;border:2px solid rgba(255,255,255,.28);background:transparent;position:relative;transition:.15s}.opt input:checked{border-color:var(--accent);background:radial-gradient(circle,var(--accent) 0 44%,transparent 45%)}.opt input:disabled{opacity:1}
 .opt.correct{border-color:rgba(140,227,183,.65);background:rgba(140,227,183,.12)}
 .opt.wrong{border-color:rgba(255,154,166,.55);background:rgba(255,154,166,.1)}
 .actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
+.actions.one{grid-template-columns:1fr}
+.chapbox{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{width:auto;flex:0 0 auto;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--muted);border-radius:999px;padding:7px 12px;font-size:11.5px;line-height:1.2;text-align:center;cursor:pointer;font-family:inherit}
+.chip.on{background:rgba(140,227,183,.16);border-color:rgba(140,227,183,.55);color:var(--accent);font-weight:700}
+.chip.all{background:rgba(216,189,120,.14);border-color:rgba(216,189,120,.5);color:var(--gold);font-weight:700}
 .feedback{margin-top:14px;padding:14px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
 .feedback.good{border-color:rgba(140,227,183,.5)}
 .feedback.bad{border-color:rgba(255,154,166,.45)}
 .ansrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;font-size:14.5px;line-height:1.7}
 .ansval{direction:ltr;unicode-bidi:isolate;font-weight:700}
-.basma{display:inline-block;padding:4px 12px;border-radius:999px;background:rgba(216,189,120,.16);border:1px solid rgba(216,189,120,.5);color:var(--gold);font-size:12px;font-weight:800;white-space:nowrap}
+.basma{display:block;flex:1 0 100%;width:100%;box-sizing:border-box;padding:9px 13px;border-radius:13px;background:rgba(216,189,120,.16);border:1px solid rgba(216,189,120,.5);color:var(--gold);font-size:12.5px;font-weight:800;line-height:1.75;direction:rtl;text-align:right}
+.basma .bk{display:block;white-space:normal;overflow-wrap:anywhere}
+.basma .ba{display:block;direction:ltr;text-align:left;color:#eaf6ef;font-weight:700;margin-top:2px}
 .sharh{font-size:13.5px;line-height:1.95;margin:6px 0 0}
 .srcline{font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.75;direction:ltr;text-align:left}
 .key{color:var(--gold);font-weight:800}
@@ -49,17 +57,17 @@ button:disabled{opacity:.4;cursor:not-allowed}
 @media(max-width:560px){.toolbar{grid-template-columns:1fr}.q{font-size:16.5px}.actions{grid-template-columns:1fr 1fr}}
 </style></head>
 <body>
-<header class="topbar"><a class="iconbtn" href="index.html" aria-label="الرئيسية" title="الرئيسية">⌂</a><a class="brand" href="index.html"><span class="brand-mark">MW</span><span><b>MW Nursing</b><small>ACADEMY</small></span></a></header>
+<header class="topbar"><a class="iconbtn" href="index.html" aria-label="الرئيسية" title="الرئيسية">⌂</a><a class="iconbtn" href="pediatric-surgery-summary.pdf" target="_blank" rel="noopener" aria-label="الملخص" title="ملخص المنهج في صفحتين" style="font-size:16px">▤</a><a class="brand" href="index.html"><span class="brand-mark">MW</span><span><b>MW Nursing</b><small>ACADEMY</small></span></a></header>
 <main class="wrap">
 <header class="hero"><h1>بنك أسئلة جراحة الأطفال</h1><div class="sub">220 سؤال MCQ في 14 فصل · تصحيح فوري · بصمة قصيرة وشرح لكل إجابة</div></header>
 <section class="toolbar">
 <div><label for="mode">طريقة عرض الأسئلة</label><select id="mode"><option value="ordered">بالترتيب (1 ← 220)</option><option value="random">عشوائي (ترتيب جديد)</option></select></div>
-<div><label for="chapter">اختار الفصل</label><select id="chapter"><option value="all">كل الفصول</option></select></div>
+<div class="chapbox"><label>اختار الفصل — تقدر تختار أكتر من فصل</label><div class="chips" id="chapters"></div></div>
 </section>
 <section class="card">
 <div class="topline"><span id="counter">السؤال 1</span><span id="score">النتيجة: 0 / 0</span></div><div class="bar"><div class="fill" id="progress"></div></div>
 <div class="chapter" id="chapterName"></div><div class="q" id="question"></div><div id="options"></div>
-<div class="actions"><button class="primary" id="check">صحّح إجابتي</button><button id="next">السؤال التالي ←</button></div>
+<div class="actions one"><button class="primary" id="next">السؤال التالي ←</button></div>
 <div class="actions"><button id="prev">→ السابق</button><button id="reshuffle">ابدأ ترتيب عشوائي جديد</button></div>
 <div id="feedback"></div><div class="small">المحتوى من ملف Pediatric Surgery MCQs المرفوع. الشرح والبصمة مبنيان على نص السؤال والإجابة والتفسير الموجودين في المصدر؛ راجع بروتوكولات الكلية/المستشفى عند التطبيق العملي.</div>
 </section></main>
@@ -68,23 +76,28 @@ const QUESTIONS=[{"number": 1, "chapter": "Esophageal atresia", "question": "A n
 const $=id=>document.getElementById(id);
 let list=[],idx=0,answers={},checked={},score=0;
 const chapters=[...new Set(QUESTIONS.map(q=>q.chapter))];
-chapters.forEach(c=>{let o=document.createElement('option');o.value=c;o.textContent=c;$('chapter').appendChild(o)});
+const picked=new Set();
+function paintChips(){const box=$('chapters');box.innerHTML='';
+ let all=document.createElement('button');all.type='button';all.className='chip all'+(picked.size?'':' on');all.textContent='كل الفصول';
+ all.onclick=()=>{picked.clear();build()};box.appendChild(all);
+ chapters.forEach(c=>{let b=document.createElement('button');b.type='button';b.className='chip'+(picked.has(c)?' on':'');b.textContent=c;
+  b.onclick=()=>{picked.has(c)?picked.delete(c):picked.add(c);build()};box.appendChild(b)})}
 function shuffle(a){let b=[...a];for(let i=b.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
-function build(){let ch=$('chapter').value;let arr=QUESTIONS.filter(q=>ch==='all'||q.chapter===ch);list=$('mode').value==='random'?shuffle(arr):arr;idx=0;answers={};checked={};score=0;render()}
+function build(){let arr=picked.size?QUESTIONS.filter(q=>picked.has(q.chapter)):QUESTIONS.slice();list=$('mode').value==='random'?shuffle(arr):arr;idx=0;answers={};checked={};score=0;paintChips();render()}
 function render(){if(!list.length)return;let q=list[idx];$('counter').textContent=`السؤال ${idx+1} من ${list.length} • رقم المصدر ${q.number}`;$('score').textContent=`النتيجة: ${score} / ${Object.keys(checked).length}`;$('progress').style.width=((idx+1)/list.length*100)+'%';$('chapterName').textContent=q.chapter;$('question').textContent=q.question;$('options').innerHTML='';
 Object.entries(q.options).forEach(([k,v])=>{let lab=document.createElement('label');lab.className='opt';if(checked[q.number]){if(k===q.answer)lab.classList.add('correct');else if(answers[q.number]===k)lab.classList.add('wrong')}
-let radio=document.createElement('input');radio.type='radio';radio.name='answer';radio.value=k;radio.checked=answers[q.number]===k;radio.disabled=!!checked[q.number];radio.onchange=()=>answers[q.number]=k;let span=document.createElement('span');span.textContent=k+'. '+v;lab.append(radio,span);$('options').append(lab)});
+let radio=document.createElement('input');radio.type='radio';radio.name='answer';radio.value=k;radio.checked=answers[q.number]===k;radio.disabled=!!checked[q.number];radio.onchange=()=>pick(k);let span=document.createElement('span');span.textContent=k+'. '+v;lab.append(radio,span);$('options').append(lab)});
 $('feedback').innerHTML='';if(checked[q.number])showFeedback(q);$('prev').disabled=idx===0;$('next').textContent=idx===list.length-1?'انتهيت ✓':'السؤال التالي ←'}
 function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 function showFeedback(q){let chosen=answers[q.number];let box=document.createElement('div');box.className='feedback '+(chosen===q.answer?'good':'bad');
 let head=(chosen===q.answer?'\u0625\u062c\u0627\u0628\u0629 \u0635\u062d\u064a\u062d\u0629 \u2713':'\u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0627\u0644\u0635\u062d\u064a\u062d\u0629');
-let html='<div class="ansrow"><b>'+esc(head)+'</b><span class="ansval">'+esc(q.answer)+'. '+esc(q.answer_text)+'</span>'+(q.basma?'<span class="basma">'+esc(q.basma)+'</span>':'')+'</div>';
+let html='<div class="ansrow"><b>'+esc(head)+'</b>'+(q.basma?'':'<span class="ansval">'+esc(q.answer)+'. '+esc(q.answer_text)+'</span>')+(q.basma?'<span class="basma"><span class="bk">بصمة: '+esc(q.basma)+' \u2190</span><span class="ba">'+esc(q.answer_text)+'</span></span>':'')+'</div>';
 if(q.sharh)html+='<div class="sharh"><span class="key">\u0627\u0644\u0634\u0631\u062d:</span> '+esc(q.sharh)+'</div>';
 if(q.explanation)html+='<div class="srcline"><span class="key">Explanation:</span> '+esc(q.explanation)+'</div>';
 box.innerHTML=html;$('feedback').append(box)}
-$('check').onclick=()=>{let q=list[idx];if(!answers[q.number]){alert('اختار إجابة الأول');return}if(!checked[q.number]){checked[q.number]=true;if(answers[q.number]===q.answer)score++}$('score').textContent=`النتيجة: ${score} / ${Object.keys(checked).length}`;render()};
+function pick(k){let q=list[idx];if(checked[q.number])return;answers[q.number]=k;checked[q.number]=true;if(k===q.answer)score++;render()}
 $('next').onclick=()=>{if(idx<list.length-1){idx++;render()}else alert(`خلصت المجموعة! نتيجتك ${score} من ${Object.keys(checked).length}`)};
 $('prev').onclick=()=>{if(idx>0){idx--;render()}};
-$('mode').onchange=build;$('chapter').onchange=build;$('reshuffle').onclick=()=>{$('mode').value='random';build()};
+$('mode').onchange=build;$('reshuffle').onclick=()=>{$('mode').value='random';build()};
 build();
 </script></body></html>
