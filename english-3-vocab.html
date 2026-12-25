@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071c19">
+<title>English 3 · Conversations Vocabulary</title>
+<meta name="description" content="أسئلة اختيار وصح/غلط ووصل على كل محاضرة">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#071c19;--text:#effaf5;--muted:#a7c2b7;--line:rgba(210,255,235,.14);--glass:rgba(255,255,255,.065);--mint:#8ce3b7;--gold:#d8bd78}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 80% 0%,#17483a 0,transparent 40%),linear-gradient(160deg,var(--bg),#09251f 55%,#061613);color:var(--text);font-family:'Cairo',system-ui,sans-serif;min-height:100vh;line-height:1.75}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;color:inherit}
+.wrap{width:min(760px,calc(100% - 24px));margin:0 auto;padding-bottom:40px}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:10px 12px;background:rgba(7,28,25,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:8px;flex:1;min-width:0}
+.bmark{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;font-weight:800;font-size:15px;flex:0 0 auto}
+.brand b{display:block;font-size:13px;line-height:1.1}
+.brand small{display:block;font-size:8px;letter-spacing:2px;color:var(--gold)}
+.iconbtn{border:1px solid var(--line);background:transparent;border-radius:11px;width:38px;height:38px;font-size:17px;display:grid;place-items:center;flex:0 0 auto}
+h1{font-size:clamp(21px,5.6vw,28px);margin:16px 0 6px;font-weight:800;letter-spacing:-.4px}
+h2{font-size:16px;margin:22px 0 8px;font-weight:800}
+.lead{color:var(--muted);font-size:12.5px;margin:0 0 14px}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.stat{flex:1 1 0;min-width:86px;background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:9px 11px}
+.stat b{display:block;font-size:18px;color:var(--mint)}
+.stat span{font-size:10px;color:var(--muted)}
+.lcards{display:grid;gap:10px}
+.lcard{background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:13px 14px;display:flex;gap:11px;align-items:flex-start;text-align:right;width:100%}
+.lnum{flex:0 0 auto;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:rgba(140,227,183,.14);color:var(--mint);font-weight:800;font-size:14px}
+.ltitle{flex:1;min-width:0}
+.ltitle b{display:block;font-size:13.5px;font-weight:700;line-height:1.5}
+.ltitle small{display:block;font-size:10px;color:var(--muted);direction:ltr;text-align:left;line-height:1.45;margin-top:3px}
+.lmeta{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:10px;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--muted)}
+.tag.mint{color:var(--mint);border-color:rgba(140,227,183,.3)}
+.tag.gold{color:var(--gold);border-color:rgba(216,189,120,.35)}
+.lhead{display:flex;align-items:center;gap:10px;margin:14px 0 4px}
+.lhead h2{font-size:15px;margin:0;font-weight:800;flex:1;min-width:0}
+.lhead .en{display:block;font-size:10px;color:var(--muted);direction:ltr;text-align:left;font-weight:400;margin-top:2px}
+.tabs{display:flex;gap:6px;margin:12px 0;position:sticky;top:58px;background:linear-gradient(180deg,rgba(7,28,25,.99),rgba(7,28,25,.9));padding:6px 0;z-index:10}
+.tab{flex:1;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:12px;padding:9px 4px;font-size:12px;font-weight:700}
+.tab.on{background:rgba(140,227,183,.16);color:var(--mint);border-color:rgba(140,227,183,.45)}
+.panel{display:none}
+.panel.on{display:block}
+.bigpdf{background:linear-gradient(160deg,rgba(216,189,120,.14),rgba(255,255,255,.04));border:1px solid rgba(216,189,120,.4);border-radius:18px;padding:18px 16px;text-align:center}
+.bigpdf .bpk{font-size:9px;letter-spacing:2px;color:var(--gold);font-weight:800}
+.bigpdf .bpt{font-size:16px;font-weight:800;margin-top:6px;line-height:1.5}
+.bigpdf .bps{font-size:11.5px;color:var(--muted);margin-top:6px;line-height:1.7}
+.bigpdf .bpbtn{display:block;margin-top:14px;background:linear-gradient(120deg,#9cebc0,#69c99c);color:#09271e;border-radius:13px;padding:13px;font-size:13px;font-weight:800}
+.bigpdf .bplink{display:block;margin-top:9px;font-size:11.5px;color:var(--muted)}
+.pdfrow{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--line);background:var(--glass);border-radius:13px;padding:11px 13px;font-size:12px;font-weight:700;margin-bottom:12px}
+.pdfrow small{display:block;font-weight:400;font-size:10px;color:var(--muted)}
+.pt{border-bottom:1px solid var(--line);padding:11px 0}
+.pt:last-child{border-bottom:0}
+.pt.l1{padding-right:14px;border-right:2px solid rgba(210,255,235,.1)}
+.pt.l2{padding-right:28px;border-right:2px solid rgba(210,255,235,.08)}
+.pt .en{direction:ltr;text-align:left;font-size:12px;color:var(--muted);line-height:1.55}
+.pt .ar{font-size:13.5px;line-height:1.8;margin-top:3px}
+.bx{font-size:11.5px;background:rgba(216,189,120,.08);border-radius:9px;padding:7px 9px;margin-top:7px;line-height:1.7;color:#e9dcb8}
+.bx b{display:block;font-size:9.5px;letter-spacing:1px;color:var(--gold);font-weight:800;margin-bottom:2px}
+.sum{background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:6px 14px;margin:0}
+.sum li{margin:11px 0;font-size:13.5px;line-height:1.85;padding-right:16px;position:relative;list-style:none}
+.ien{direction:ltr;text-align:left;font-size:11.5px;color:var(--muted);line-height:1.5}
+.iar{margin-top:3px;line-height:1.85}
+.sum li:before{content:"";position:absolute;right:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--mint)}
+.basm{background:linear-gradient(160deg,rgba(216,189,120,.1),rgba(255,255,255,.03));border:1px solid rgba(216,189,120,.3);border-radius:16px;padding:6px 14px;margin:0}
+.basm li{margin:10px 0;font-size:13.5px;line-height:1.8;list-style:none;display:flex;gap:9px;align-items:flex-start}
+.basm li i{flex:0 0 auto;width:21px;height:21px;border-radius:7px;display:grid;place-items:center;background:rgba(216,189,120,.2);color:var(--gold);font-size:10.5px;font-weight:800;font-style:normal;margin-top:3px}
+.nrow{background:var(--glass);border:1px solid var(--line);border-radius:13px;padding:10px 12px;margin-bottom:8px}
+.nrow .en{direction:ltr;text-align:left;font-size:11.5px;color:var(--muted);line-height:1.5}
+.nrow .ar{font-size:13px;margin-top:3px;line-height:1.7}
+.hint{font-size:11px;color:var(--muted);margin:0 0 12px;line-height:1.7}
+.navrow{display:flex;gap:8px;margin-top:18px}
+.btn{flex:1;border:1px solid var(--line);background:transparent;border-radius:13px;padding:11px;font-size:12.5px;font-weight:700;text-align:center}
+.btn.primary{background:linear-gradient(120deg,#9cebc0,#69c99c);color:#09271e;border:0}
+.btn:disabled{opacity:.4}
+.qrow{display:flex;gap:8px;margin-top:10px}
+.qrow .btn{font-size:11.5px;padding:9px}
+.qrow .btn.gold{border-color:rgba(216,189,120,.45);color:var(--gold)}
+.foot{text-align:center;font-size:10px;color:var(--muted);margin:26px 0 10px;line-height:1.8}
+.rcard{background:var(--glass);border:1px solid var(--line);border-radius:16px;margin-bottom:10px;overflow:hidden}
+.rhead{display:flex;align-items:center;gap:10px;padding:12px 14px;width:100%;background:transparent;border:0;text-align:right}
+.rhead b{flex:1;min-width:0;font-size:13px;line-height:1.5}
+.rhead .cnt{font-size:10px;color:var(--muted);flex:0 0 auto}
+.rbody{display:none;padding:0 14px 14px}
+.rbody.on{display:block}
+.rsec{font-size:10.5px;letter-spacing:1px;color:var(--gold);font-weight:800;margin:10px 0 6px}
+
+.qnav{position:sticky;top:58px;z-index:12;background:rgba(7,28,25,.97);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:9px 11px;margin:12px 0 10px}
+.qnrow{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:var(--muted)}
+.qnrow .qn b{color:var(--text);font-size:14px}
+.qjump{display:flex;gap:6px;margin-top:8px;align-items:center}
+.qjump input{flex:1;min-width:0;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 10px;font-size:12px;text-align:center}
+.jbtn{border:1px solid var(--line);background:transparent;color:var(--text);border-radius:10px;padding:8px 12px;font-size:12px;font-weight:700}
+.jbtn.go{background:rgba(140,227,183,.18);color:var(--mint);border-color:rgba(140,227,183,.45)}
+.jbtn:disabled{opacity:.35}
+.resume{border:1px dashed rgba(216,189,120,.5);background:rgba(216,189,120,.08);border-radius:12px;padding:9px 11px;font-size:11.5px;color:#f3e7c4;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.resume button{border:1px solid rgba(216,189,120,.5);background:transparent;color:var(--gold);border-radius:9px;padding:5px 9px;font-size:11px}
+.qhead{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin:14px 0 6px}
+.qbar{height:5px;background:rgba(255,255,255,.1);border-radius:9px;overflow:hidden;margin-bottom:12px}
+.qbar i{display:block;height:100%;background:var(--mint)}
+.qcard{background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:14px}
+.trbtn{display:block;width:100%;border:1px solid rgba(216,189,120,.5);background:rgba(216,189,120,.12);color:var(--gold);border-radius:12px;padding:11px;font-size:12.5px;font-weight:800;margin-bottom:12px}
+.trbtn.on{background:rgba(216,189,120,.22)}
+.qtext{direction:ltr;text-align:left;font-size:14px;font-weight:600;line-height:1.6}
+.qar{font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.7}
+.hid{display:none!important}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{display:flex;gap:9px;align-items:flex-start;width:100%;text-align:left;border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:12px;padding:10px 11px;font-size:12.5px;line-height:1.5}
+.opt .k{flex:0 0 21px;height:21px;border-radius:7px;display:grid;place-items:center;background:rgba(255,255,255,.09);font-weight:800;font-size:10.5px;color:var(--muted)}
+.opt .ot{flex:1;min-width:0;direction:ltr;text-align:left}
+.opt .oa{display:block;direction:rtl;text-align:right;font-size:11.5px;color:var(--muted);margin-top:3px}
+.opt.right{border-color:rgba(140,227,183,.6);background:rgba(140,227,183,.14)}
+.opt.right .k{background:var(--mint);color:#06231a}
+.opt.wrong{border-color:rgba(255,150,150,.6);background:rgba(255,120,120,.13)}
+.opt:disabled{opacity:1}
+.fb{display:none;margin-top:12px;border-radius:12px;padding:10px 12px;font-size:12.5px}
+.fb.show{display:block}
+.fb.ok{background:rgba(140,227,183,.14);border:1px solid rgba(140,227,183,.35)}
+.fb.no{background:rgba(255,120,120,.13);border:1px solid rgba(255,150,150,.35)}
+.fb b{font-size:13px}
+.fb .bsma{display:block;margin-top:8px;padding:8px 11px;border-radius:10px;background:rgba(216,189,120,.15);border:1px solid rgba(216,189,120,.45);color:#f0dca6;font-size:12px;line-height:1.8;font-weight:700;direction:rtl;text-align:right}
+.bsma .bk{color:#d8bd78}
+.bsma .bsx{display:block;unicode-bidi:plaintext;text-align:start;color:#eaf6ef;font-weight:700;margin-top:2px}
+.ref{display:block;font-size:11px;color:var(--gold);margin-top:4px}
+.fb .ans,.fb .picked{display:block;direction:ltr;text-align:left;margin-top:5px;font-size:12px}
+.fb .picked{color:var(--muted)}
+.fb .why1,.fb .why2{display:block;margin-top:8px;font-size:12px;line-height:1.85;padding:8px 10px;border-radius:9px}
+.fb .why1{background:rgba(140,227,183,.1);border-right:3px solid rgba(140,227,183,.6);color:#dff5ea}
+.fb .why2{background:rgba(255,150,150,.1);border-right:3px solid rgba(255,150,150,.6);color:#ffe4e4}
+.fb .why1 b,.fb .why2 b{display:block;font-size:10px;letter-spacing:.5px;margin-bottom:3px;opacity:.85}
+.trnote{font-size:10.5px;color:var(--muted);margin-top:6px}
+.why{margin-top:12px;border-radius:12px;padding:10px 12px;font-size:12.5px;background:rgba(216,189,120,.09);border:1px solid rgba(216,189,120,.3);line-height:1.8}
+.why b{display:block;font-size:10px;letter-spacing:1px;color:var(--gold);margin-bottom:3px}
+.rbig{font-size:40px;font-weight:800;color:var(--mint);text-align:center;line-height:1.2}
+.rsub{text-align:center;font-size:12px;color:var(--muted);margin-bottom:8px}
+.rsec{font-size:10.5px;letter-spacing:1px;color:var(--gold);font-weight:800;margin:10px 0 6px}
+.nrow{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:11px;padding:9px 11px;margin-bottom:7px}
+.nrow .en{direction:ltr;text-align:left;font-size:11.5px;color:var(--muted);line-height:1.5}
+.arlbl{font-size:9.5px;letter-spacing:1px;color:var(--gold);margin-top:5px}
+.ansl{direction:ltr;text-align:left;font-size:12.5px;line-height:1.5}
+.verse{margin-top:14px;border:1px solid rgba(216,189,120,.4);background:linear-gradient(160deg,rgba(216,189,120,.14),rgba(255,255,255,.03));border-radius:16px;padding:16px;text-align:center}
+.verse .vt{font-size:17px;font-weight:700;color:#f3e7c4;line-height:1.9}
+.verse .vplay{display:inline-block;margin-top:12px;padding:8px 16px;border-radius:11px;border:1px solid rgba(216,189,120,.55);background:rgba(216,189,120,.12);color:#f0dca6;font-size:12px;font-weight:800;font-family:inherit;cursor:pointer}
+.verse .vplay:disabled{opacity:.65}
+.verse .vr{font-size:11px;color:var(--gold);margin-top:8px}
+.conf{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
+.conf i{position:absolute;top:-14px;width:7px;height:12px;border-radius:2px;opacity:.95;animation-name:cfall;animation-timing-function:linear;animation-fill-mode:forwards}
+@keyframes cfall{0%{transform:translateY(-20px) rotate(0)}100%{transform:translateY(105vh) rotate(520deg);opacity:.15}}
+.verse .vs{font-size:11px;color:var(--muted);margin-top:6px}
+
+.qtype{display:inline-block;margin-top:7px;font-size:10px;letter-spacing:.5px;color:#0a2b20;background:rgba(140,227,183,.85);border-radius:7px;padding:2px 8px;font-weight:800}
+.qtext.mt{font-size:13px}
+.opts.tf{grid-template-columns:1fr 1fr}
+.opt.tfo{justify-content:center;font-weight:800;font-size:14px;padding:14px 10px}
+.opt.tfo .k{flex:0 0 22px}
+.mhint{font-size:11px;color:var(--muted);margin-top:8px}
+.mwrap{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:9px}
+.mcol{display:grid;gap:7px;align-content:start}
+.mpair{text-align:left;border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:11px;padding:9px 10px;font-size:11.5px;line-height:1.45;color:var(--text)}
+.mpair .ot{direction:ltr;display:block;text-align:left}
+.mpair .oa{direction:rtl;text-align:right;font-size:10.5px;color:var(--muted);margin-top:2px;display:block}
+.mpair.sel{border-color:rgba(216,189,120,.85);background:rgba(216,189,120,.16)}
+.mpair.right{border-color:rgba(140,227,183,.6);background:rgba(140,227,183,.14)}
+.mpair.wrong{border-color:rgba(255,150,150,.7);background:rgba(255,120,120,.16)}
+.mpair:disabled{opacity:1}
+.mixline{display:block;margin-top:6px;font-size:11px;color:var(--gold)}
+.nrow .ty{font-size:9.5px;letter-spacing:.5px;color:#0a2b20;background:rgba(140,227,183,.8);border-radius:6px;padding:1px 7px;display:inline-block;margin-bottom:5px;font-weight:800}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="iconbtn" href="index.html" aria-label="الرئيسية">⌂</a>
+  <div class="brand"><span class="bmark">MW</span><span><b>MW Nursing</b><small>ACADEMY</small></span></div>
+</header>
+
+<main class="wrap">
+  <h1 id="ttl">اختبر نفسك</h1>
+  <p class="lead" id="sub"></p>
+  <div id="box"></div>
+</main>
+<script type="application/json" id="data">[{"n":1,"ar":"English 3 · Conversations Vocabulary","items":[{"k":"m","q":"What does \"to take someone's blood pressure\" mean?","qa":"يعني إيه «to take someone's blood pressure»؟","u":1,"o":["a soft object that you put under your head when sleeping","(verb phrase) to check someone's blood pressure","instrument used to measure a temperature","(adjective + noun) a body temperature that is slightly higher than normal"],"oa":["حاجة طرية بتحطها تحت راسك وقت النوم","إنك تقيس ضغط دم حد","الجهاز اللي بنقيس بيه الحرارة","حرارة أعلى من الطبيعي بحاجة بسيطة"],"on":["","","",""],"a":1,"w":"to take someone's blood pressure = يقيس ضغط الدم، يعني إنك تقيس ضغط دم حد. الباقي: thermometer = ترمومتر، pillow = مخدة، slight fever = حُمّى خفيفة.","bs":["يقيس ضغط الدم","to take someone's blood pressure"],"src":"الوحدة 1 · Helping a Patient"},{"k":"m","q":"\"operation\" means:","qa":"«operation» معناها:","u":1,"o":["(verb phrase) to check someone's blood pressure","surgical procedure","(noun) temperature that is much higher than normal","the instrument that allows a patient to move the bed up or down"],"oa":["إنك تقيس ضغط دم حد","إجراء جراحي","حرارة الجسم أعلى من الطبيعي بكتير","الأداة اللي بتخلي المريض يحرك السرير فوق أو تحت"],"on":["","","",""],"a":1,"w":"operation = عملية جراحية، يعني إجراء جراحي. الباقي: to take someone's blood pressure = يقيس ضغط الدم، controls = أزرار التحكم، fever = حُمّى.","bs":["عملية جراحية","operation"],"src":"الوحدة 1 · Helping a Patient"},{"k":"m","q":"Choose the correct meaning of \"fever\":","qa":"اختار المعنى الصح لـ «fever»:","u":1,"o":["(noun) temperature that is much higher than normal","the instrument that allows a patient to move the bed up or down","(verb) to put your hand between the eyes and hair to check for a temperature","surgical procedure"],"oa":["حرارة الجسم أعلى من الطبيعي بكتير","الأداة اللي بتخلي المريض يحرك السرير فوق أو تحت","إنك تحط إيدك بين العينين والشعر عشان تشوف الحرارة","إجراء جراحي"],"on":["","","",""],"a":0,"w":"fever = حُمّى، يعني حرارة الجسم أعلى من الطبيعي بكتير. الباقي: to check someone's forehead = يتحسّس جبهة المريض، operation = عملية جراحية، controls = أزرار التحكم.","bs":["حُمّى","fever"],"src":"الوحدة 1 · Helping a Patient"},{"k":"m","q":"What does \"to check someone's forehead\" mean?","qa":"يعني إيه «to check someone's forehead»؟","u":1,"o":["surgical procedure","(verb) to put your hand between the eyes and hair to check for a temperature","the instrument that allows a patient to move the bed up or down","(noun) temperature that is much higher than normal"],"oa":["إجراء جراحي","إنك تحط إيدك بين العينين والشعر عشان تشوف الحرارة","الأداة اللي بتخلي المريض يحرك السرير فوق أو تحت","حرارة الجسم أعلى من الطبيعي بكتير"],"on":["","","",""],"a":1,"w":"to check someone's forehead = يتحسّس جبهة المريض، يعني إنك تحط إيدك بين العينين والشعر عشان تشوف الحرارة. الباقي: fever = حُمّى، controls = أزرار التحكم، operation = عملية جراحية.","bs":["يتحسّس جبهة المريض","to check someone's forehead"],"src":"الوحدة 1 · Helping a Patient"},{"k":"m","q":"\"slight fever\" means:","qa":"«slight fever» معناها:","u":1,"o":["the instrument that allows a patient to move the bed up or down","(verb) to put your hand between the eyes and hair to check for a temperature","a soft object that you put under your head when sleeping","(adjective + noun) a body temperature that is slightly higher than normal"],"oa":["الأداة اللي بتخلي المريض يحرك السرير فوق أو تحت","إنك تحط إيدك بين العينين والشعر عشان تشوف الحرارة","حاجة طرية بتحطها تحت راسك وقت النوم","حرارة أعلى من الطبيعي بحاجة بسيطة"],"on":["","","",""],"a":3,"w":"slight fever = حُمّى خفيفة، يعني حرارة أعلى من الطبيعي بحاجة بسيطة. الباقي: pillow = مخدة، to check someone's forehead = يتحسّس جبهة المريض، controls = أزرار التحكم.","bs":["حُمّى خفيفة","slight fever"],"src":"الوحدة 1 · Helping a Patient"},{"k":"m","q":"Choose the correct meaning of \"thermometer\":","qa":"اختار المعنى الصح لـ «thermometer»:","u":1,"o":["a soft object that you put under your head when sleeping","(verb) to put your hand between the eyes and hair to check for a temperature","surgical procedure","instrument used to measure a temperature"],"oa":["حاجة طرية بتحطها تحت راسك وقت النوم","إنك تحط إيدك بين العينين والشعر عشان تشوف الحرارة","إجراء جراحي","الجهاز اللي بنقيس بيه الحرارة"],"on":["","","",""],"a":3,"w":"thermometer = ترمومتر، يعني الجهاز اللي بنقيس بيه الحرارة. الباقي: operation = عملية جراحية، to check someone's forehead = يتحسّس جبهة المريض، pillow = مخدة.","bs":["ترمومتر","thermometer"],"src":"الوحدة 1 · Helping a Patient"},{"k":"m","q":"What does \"to raise / lower the bed\" mean?","qa":"يعني إيه «to raise / lower the bed»؟","u":1,"o":["(adjective + noun) a body temperature that is slightly higher than normal","(verb phrase) to check someone's blood pressure","the instrument that allows a patient to move the bed up or down","(verb) putting the bed up or down in a hospital"],"oa":["حرارة أعلى من الطبيعي بحاجة بسيطة","إنك تقيس ضغط دم حد","الأداة اللي بتخلي المريض يحرك السرير فوق أو تحت","إنك ترفع سرير المستشفى أو تنزّله"],"on":["","","",""],"a":3,"w":"to raise / lower the bed = يرفع أو ينزّل السرير، يعني إنك ترفع سرير المستشفى أو تنزّله. الباقي: slight fever = حُمّى خفيفة، to take someone's blood pressure = يقيس ضغط الدم، controls = أزرار التحكم.","bs":["يرفع أو ينزّل السرير","to raise / lower the bed"],"src":"الوحدة 1 · Helping a Patient"},{"k":"m","q":"\"controls\" means:","qa":"«controls» معناها:","u":1,"o":["(noun) temperature that is much higher than normal","the instrument that allows a patient to move the bed up or down","(verb phrase) to check someone's blood pressure","a soft object that you put under your head when sleeping"],"oa":["حرارة الجسم أعلى من الطبيعي بكتير","الأداة اللي بتخلي المريض يحرك السرير فوق أو تحت","إنك تقيس ضغط دم حد","حاجة طرية بتحطها تحت راسك وقت النوم"],"on":["","","",""],"a":1,"w":"controls = أزرار التحكم، يعني الأداة اللي بتخلي المريض يحرك السرير فوق أو تحت. الباقي: fever = حُمّى، pillow = مخدة، to take someone's blood pressure = يقيس ضغط الدم.","bs":["أزرار التحكم","controls"],"src":"الوحدة 1 · Helping a Patient"},{"k":"m","q":"Choose the correct meaning of \"pillow\":","qa":"اختار المعنى الصح لـ «pillow»:","u":1,"o":["instrument used to measure a temperature","a soft object that you put under your head when sleeping","(verb) putting the bed up or down in a hospital","(verb) to put your hand between the eyes and hair to check for a temperature"],"oa":["الجهاز اللي بنقيس بيه الحرارة","حاجة طرية بتحطها تحت راسك وقت النوم","إنك ترفع سرير المستشفى أو تنزّله","إنك تحط إيدك بين العينين والشعر عشان تشوف الحرارة"],"on":["","","",""],"a":1,"w":"pillow = مخدة، يعني حاجة طرية بتحطها تحت راسك وقت النوم. الباقي: to check someone's forehead = يتحسّس جبهة المريض، thermometer = ترمومتر، to raise / lower the bed = يرفع أو ينزّل السرير.","bs":["مخدة","pillow"],"src":"الوحدة 1 · Helping a Patient"},{"k":"m","q":"The nurse put the ___ under his tongue to measure his temperature.","qa":"الممرضة حطت الـ ___ تحت لسانه عشان تقيس حرارته.","u":1,"o":["thermometer","pillow","controls","stethoscope"],"oa":["ترمومتر","مخدة","أزرار التحكم","سماعة طبية"],"on":["","","",""],"a":0,"w":"اللي بيقيس الحرارة هو الترمومتر thermometer، والمخدة تحت الراس، والـ controls هي أزرار تحريك السرير.","bs":["بيقيس الحرارة","thermometer"],"src":"الوحدة 1 · Helping a Patient"},{"k":"m","q":"He could not sleep, so the nurse brought him an extra ___ for his head.","qa":"ما قدرش ينام، فالممرضة جابتله ___ زيادة لراسه.","u":1,"o":["pillow","slot","thermometer","protective apron"],"oa":["مخدة","ميعاد فاضي","ترمومتر","مريلة واقية"],"on":["","","",""],"a":0,"w":"الحاجة الطرية اللي بتتحط تحت الراس هي المخدة pillow.","bs":["تحت الراس","pillow"],"src":"الوحدة 1 · Helping a Patient"},{"k":"m","q":"The patient could not find the ___ to raise his bed.","qa":"المريض ما لاقاش الـ ___ عشان يرفع سريره.","u":1,"o":["gums","fillings","controls","refills"],"oa":["لثة","حشو","أزرار التحكم","إعادة صرف"],"on":["","","",""],"a":2,"w":"الأداة اللي بتحرك السرير فوق وتحت هي الـ controls، وجمعها بيجي في التعبير to raise / lower the bed.","bs":["بتحرك السرير","controls"],"src":"الوحدة 1 · Helping a Patient"},{"k":"m","q":"Please hold out your arm so I can ___.","qa":"مد إيدك عشان أقدر ___.","u":1,"o":["get your teeth cleaned","take your blood pressure","have a look at your file","take a pill"],"oa":["نضّف أسنانك","أقيس ضغط دمك","أبص على ملفك","تاخد قرص"],"on":["","","",""],"a":1,"w":"مد الإيد مع قياس الضغط = to take your blood pressure، وهي نفسها to check someone's blood pressure.","bs":["مد إيدك للقياس","blood pressure"],"src":"الوحدة 1 · Helping a Patient"},{"k":"m","q":"What does \"joint pain\" mean?","qa":"يعني إيه «joint pain»؟","u":2,"o":["(noun) inflammation","(verb phrase) to hurt","(noun) the connection points of the body where two bones connect including wrists, ankles, knees","(noun) swelling"],"oa":["التهاب وانتفاخ","إن الحاجة تكون بتوجعه","أماكن اتصال العضام في الجسم زي الرسغ والكاحل والركبة","ورم وانتفاخ"],"on":["","","",""],"a":2,"w":"joint pain = ألم المفاصل، يعني أماكن اتصال العضام في الجسم زي الرسغ والكاحل والركبة. الباقي: swelling = ورم، to have pain = يحس بألم، inflammation = التهاب.","bs":["ألم المفاصل","joint pain"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"\"knees\" means:","qa":"«knees» معناها:","u":2,"o":["(noun) the opposite of strength, feeling like you have little energy","(noun) common pain medicine that also helps reduce swelling","(noun) the connection point between your upper and lower legs","(verb phrase) not feel well, not feel as strong as usual"],"oa":["عكس القوة، إحساس إن طاقتك قليلة","مسكنات شائعة وبتقلل الورم كمان","المفصل اللي بين الفخذ والساق","مش حاسس نفسك كويس ولا قوي زي العادة"],"on":["","","",""],"a":2,"w":"knees = الرُكب، يعني المفصل اللي بين الفخذ والساق. الباقي: to feel under the weather = مش حاسس إنه كويس، weakness = ضعف، ibuprofen / aspirin = بروفين وأسبرين.","bs":["الرُكب","knees"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"Choose the correct meaning of \"weakness\":","qa":"اختار المعنى الصح لـ «weakness»:","u":2,"o":["(verb phrase) to check something or someone","(noun) the opposite of strength, feeling like you have little energy","(verb phrase) put the weight of your body onto something directly","(verb phrase) to hurt"],"oa":["إنك تفحص حاجة أو حد","عكس القوة، إحساس إن طاقتك قليلة","تحط وزن جسمك على حاجة بشكل مباشر","إن الحاجة تكون بتوجعه"],"on":["","","",""],"a":1,"w":"weakness = ضعف، يعني عكس القوة، إحساس إن طاقتك قليلة. الباقي: to have a look = يبص أو يفحص، to put your weight on something = يحط ثقله على حاجة، to have pain = يحس بألم.","bs":["ضعف","weakness"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"What does \"fatigue\" mean?","qa":"يعني إيه «fatigue»؟","u":2,"o":["(noun) swelling","(verb phrase) to hurt","(noun) a pain in your head that is steady","(noun) overall tiredness, low energy"],"oa":["ورم وانتفاخ","إن الحاجة تكون بتوجعه","وجع مستمر في الراس","تعب شامل وطاقة قليلة"],"on":["","","",""],"a":3,"w":"fatigue = إجهاد وتعب عام، يعني تعب شامل وطاقة قليلة. الباقي: headache = صداع، to have pain = يحس بألم، inflammation = التهاب.","bs":["إجهاد وتعب عام","fatigue"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"\"headache\" means:","qa":"«headache» معناها:","u":2,"o":["(noun) overall tiredness, low energy","(noun) inflammation","(noun) a pain in your head that is steady","(noun) the opposite of strength, feeling like you have little energy"],"oa":["تعب شامل وطاقة قليلة","التهاب وانتفاخ","وجع مستمر في الراس","عكس القوة، إحساس إن طاقتك قليلة"],"on":["","","",""],"a":2,"w":"headache = صداع، يعني وجع مستمر في الراس. الباقي: fatigue = إجهاد وتعب عام، weakness = ضعف، swelling = ورم.","bs":["صداع","headache"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"Choose the correct meaning of \"to feel under the weather\":","qa":"اختار المعنى الصح لـ «to feel under the weather»:","u":2,"o":["(noun) the connection points of the body where two bones connect including wrists, ankles, knees","(verb phrase) to hurt","(verb phrase) not feel well, not feel as strong as usual","(noun) common pain medicine that also helps reduce swelling"],"oa":["أماكن اتصال العضام في الجسم زي الرسغ والكاحل والركبة","إن الحاجة تكون بتوجعه","مش حاسس نفسك كويس ولا قوي زي العادة","مسكنات شائعة وبتقلل الورم كمان"],"on":["","","",""],"a":2,"w":"to feel under the weather = مش حاسس إنه كويس، يعني مش حاسس نفسك كويس ولا قوي زي العادة. الباقي: ibuprofen / aspirin = بروفين وأسبرين، joint pain = ألم المفاصل، to have pain = يحس بألم.","bs":["مش حاسس إنه كويس","to feel under the weather"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"What does \"physical activity\" mean?","qa":"يعني إيه «physical activity»؟","u":2,"o":["(verb phrase) to hurt","(noun) exercise of any kind","(noun) the connection points of the body where two bones connect including wrists, ankles, knees","(noun) common pain medicine that also helps reduce swelling"],"oa":["إن الحاجة تكون بتوجعه","أي نوع من الرياضة أو الحركة","أماكن اتصال العضام في الجسم زي الرسغ والكاحل والركبة","مسكنات شائعة وبتقلل الورم كمان"],"on":["","","",""],"a":1,"w":"physical activity = نشاط بدني، يعني أي نوع من الرياضة أو الحركة. الباقي: ibuprofen / aspirin = بروفين وأسبرين، joint pain = ألم المفاصل، to have pain = يحس بألم.","bs":["نشاط بدني","physical activity"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"\"to have a look\" means:","qa":"«to have a look» معناها:","u":2,"o":["(noun) common pain medicine that also helps reduce swelling","(noun) the connection points of the body where two bones connect including wrists, ankles, knees","(verb phrase) not feel well, not feel as strong as usual","(verb phrase) to check something or someone"],"oa":["مسكنات شائعة وبتقلل الورم كمان","أماكن اتصال العضام في الجسم زي الرسغ والكاحل والركبة","مش حاسس نفسك كويس ولا قوي زي العادة","إنك تفحص حاجة أو حد"],"on":["","","",""],"a":3,"w":"to have a look = يبص أو يفحص، يعني إنك تفحص حاجة أو حد. الباقي: ibuprofen / aspirin = بروفين وأسبرين، joint pain = ألم المفاصل، to feel under the weather = مش حاسس إنه كويس.","bs":["يبص أو يفحص","to have a look"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"Choose the correct meaning of \"to have pain\":","qa":"اختار المعنى الصح لـ «to have pain»:","u":2,"o":["(noun) inflammation","(noun) overall tiredness, low energy","(verb phrase) to hurt","(noun) the connection point between your upper and lower legs"],"oa":["التهاب وانتفاخ","تعب شامل وطاقة قليلة","إن الحاجة تكون بتوجعه","المفصل اللي بين الفخذ والساق"],"on":["","","",""],"a":2,"w":"to have pain = يحس بألم، يعني إن الحاجة تكون بتوجعه. الباقي: knees = الرُكب، swelling = ورم، fatigue = إجهاد وتعب عام.","bs":["يحس بألم","to have pain"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"What does \"to put your weight on something\" mean?","qa":"يعني إيه «to put your weight on something»؟","u":2,"o":["(noun) inflammation","(noun) a pain in your head that is steady","(verb phrase) put the weight of your body onto something directly","(verb phrase) to check something or someone"],"oa":["التهاب وانتفاخ","وجع مستمر في الراس","تحط وزن جسمك على حاجة بشكل مباشر","إنك تفحص حاجة أو حد"],"on":["","","",""],"a":2,"w":"to put your weight on something = يحط ثقله على حاجة، يعني تحط وزن جسمك على حاجة بشكل مباشر. الباقي: swelling = ورم، headache = صداع، to have a look = يبص أو يفحص.","bs":["يحط ثقله على حاجة","to put your weight on something"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"\"inflammation\" means:","qa":"«inflammation» معناها:","u":2,"o":["(noun) the connection points of the body where two bones connect including wrists, ankles, knees","(verb phrase) to hurt","(noun) exercise of any kind","(noun) swelling"],"oa":["أماكن اتصال العضام في الجسم زي الرسغ والكاحل والركبة","إن الحاجة تكون بتوجعه","أي نوع من الرياضة أو الحركة","ورم وانتفاخ"],"on":["","","",""],"a":3,"w":"inflammation = التهاب، يعني ورم وانتفاخ. الباقي: physical activity = نشاط بدني، to have pain = يحس بألم، joint pain = ألم المفاصل.","bs":["التهاب","inflammation"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"Choose the correct meaning of \"ibuprofen / aspirin\":","qa":"اختار المعنى الصح لـ «ibuprofen / aspirin»:","u":2,"o":["(verb phrase) put the weight of your body onto something directly","(noun) the connection points of the body where two bones connect including wrists, ankles, knees","(noun) common pain medicine that also helps reduce swelling","(noun) the connection point between your upper and lower legs"],"oa":["تحط وزن جسمك على حاجة بشكل مباشر","أماكن اتصال العضام في الجسم زي الرسغ والكاحل والركبة","مسكنات شائعة وبتقلل الورم كمان","المفصل اللي بين الفخذ والساق"],"on":["","","",""],"a":2,"w":"ibuprofen / aspirin = بروفين وأسبرين، يعني مسكنات شائعة وبتقلل الورم كمان. الباقي: joint pain = ألم المفاصل، knees = الرُكب، to put your weight on something = يحط ثقله على حاجة.","bs":["بروفين وأسبرين","ibuprofen / aspirin"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"What does \"swelling\" mean?","qa":"يعني إيه «swelling»؟","u":2,"o":["(noun) common pain medicine that also helps reduce swelling","(verb phrase) to check something or someone","(noun) the connection points of the body where two bones connect including wrists, ankles, knees","(noun) inflammation"],"oa":["مسكنات شائعة وبتقلل الورم كمان","إنك تفحص حاجة أو حد","أماكن اتصال العضام في الجسم زي الرسغ والكاحل والركبة","التهاب وانتفاخ"],"on":["","","",""],"a":3,"w":"swelling = ورم، يعني التهاب وانتفاخ. الباقي: ibuprofen / aspirin = بروفين وأسبرين، joint pain = ألم المفاصل، to have a look = يبص أو يفحص.","bs":["ورم","swelling"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"She sleeps nine hours but still has ___ and no energy all day.","qa":"بتنام تسع ساعات وبرضه عندها ___ وطاقة قليلة طول اليوم.","u":2,"o":["indigestion","a slight fever","fatigue","a headache"],"oa":["عُسر هضم","حُمّى خفيفة","إجهاد وتعب عام","صداع"],"on":["","","",""],"a":2,"w":"تعب عام وطاقة قليلة = fatigue، ولو كانت ضعف عضلي تحديدًا فهي weakness.","bs":["تعب عام وطاقة قليلة","fatigue"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"The doctor said the ___ in his knee should go down with ibuprofen.","qa":"الدكتور قال إن الـ ___ في ركبته المفروض تنزل بالبروفين.","u":2,"o":["fatigue","cough","allergy","swelling"],"oa":["إجهاد","كحة","حساسية","ورم"],"on":["","","",""],"a":3,"w":"اللي بينزل بالبروفين هو الورم swelling، والكتاب بيقول إن swelling = inflammation.","bs":["بينزل بالبروفين","swelling"],"src":"الوحدة 2 · Joint Pain"},{"k":"m","q":"\"to make an appointment\" means:","qa":"«to make an appointment» معناها:","u":3,"o":["used to check if there is an available time for an appointment","(noun) partial payment of your medical bill","schedule a time to see the doctor","(noun) a form of insurance in the US for people over 65"],"oa":["سؤال بيتأكد إن فيه وقت متاح للحجز","جزء من فاتورة العلاج المريض بيدفعه","تحدد وقت لمقابلة الدكتور","تأمين أمريكي للناس فوق 65 سنة"],"on":["","","",""],"a":2,"w":"to make an appointment = يحجز ميعاد، يعني تحدد وقت لمقابلة الدكتور. الباقي: Medicare = ميديكير، co-payment / co-pay = مشاركة في دفع الفاتورة، Is there anything open? = فيه ميعاد فاضي؟.","bs":["يحجز ميعاد","to make an appointment"],"src":"الوحدة 3 · Making a Doctor's Appointment"},{"k":"m","q":"Choose the correct meaning of \"Have you been in before?\":","qa":"اختار المعنى الصح لـ «Have you been in before?»:","u":3,"o":["(noun) a form of insurance in the US for people over 65","yearly check-up to see if everything is okay","to schedule an appointment","used to ask if the patient has seen the doctor before"],"oa":["تأمين أمريكي للناس فوق 65 سنة","كشف سنوي للتأكد إن كل حاجة تمام","إنك تحجز ميعاد لشخص","سؤال بيتأكد إن المريض شاف الدكتور قبل كده"],"on":["","","",""],"a":3,"w":"Have you been in before? = هل زرته قبل كده؟، يعني سؤال بيتأكد إن المريض شاف الدكتور قبل كده. الباقي: to pencil someone in = يحجز لحد ميعاد، Medicare = ميديكير، physical (examination) = فحص شامل سنوي.","bs":["هل زرته قبل كده؟","Have you been in before?"],"src":"الوحدة 3 · Making a Doctor's Appointment"},{"k":"m","q":"What does \"physical (examination)\" mean?","qa":"يعني إيه «physical (examination)»؟","u":3,"o":["yearly check-up to see if everything is okay","(noun) a form of insurance in the US for people over 65","(noun) medicine","an available time to make an appointment"],"oa":["كشف سنوي للتأكد إن كل حاجة تمام","تأمين أمريكي للناس فوق 65 سنة","الدوا والعلاج","وقت متاح تعمل فيه حجز"],"on":["","","",""],"a":0,"w":"physical (examination) = فحص شامل سنوي، يعني كشف سنوي للتأكد إن كل حاجة تمام. الباقي: medication = دوا، a slot = ميعاد فاضي، Medicare = ميديكير.","bs":["فحص شامل سنوي","physical (examination)"],"src":"الوحدة 3 · Making a Doctor's Appointment"},{"k":"m","q":"\"to pull up a file\" means:","qa":"«to pull up a file» معناها:","u":3,"o":["schedule a time to see the doctor","yearly check-up to see if everything is okay","similar to an emergency room, but for everyday problems","find a patient's information"],"oa":["تحدد وقت لمقابلة الدكتور","كشف سنوي للتأكد إن كل حاجة تمام","زي الطوارئ بس للمشاكل اليومية","إنك تلاقي معلومات المريض"],"on":["","","",""],"a":3,"w":"to pull up a file = يفتح ملف المريض، يعني إنك تلاقي معلومات المريض. الباقي: physical (examination) = فحص شامل سنوي، to make an appointment = يحجز ميعاد، urgent care = رعاية عاجلة.","bs":["يفتح ملف المريض","to pull up a file"],"src":"الوحدة 3 · Making a Doctor's Appointment"},{"k":"m","q":"Choose the correct meaning of \"not feeling very well\":","qa":"اختار المعنى الصح لـ «not feeling very well»:","u":3,"o":["to schedule an appointment","(noun) a form of insurance in the US for people over 65","feel ill or sick","(noun) medicine"],"oa":["إنك تحجز ميعاد لشخص","تأمين أمريكي للناس فوق 65 سنة","حاسس بتعب أو مرض","الدوا والعلاج"],"on":["","","",""],"a":2,"w":"not feeling very well = مش حاسس إنه كويس، يعني حاسس بتعب أو مرض. الباقي: medication = دوا، Medicare = ميديكير، to pencil someone in = يحجز لحد ميعاد.","bs":["مش حاسس إنه كويس","not feeling very well"],"src":"الوحدة 3 · Making a Doctor's Appointment"},{"k":"m","q":"What does \"urgent care\" mean?","qa":"يعني إيه «urgent care»؟","u":3,"o":["to schedule an appointment","(noun) a form of insurance in the US for people over 65","similar to an emergency room, but for everyday problems","used to ask if the patient has seen the doctor before"],"oa":["إنك تحجز ميعاد لشخص","تأمين أمريكي للناس فوق 65 سنة","زي الطوارئ بس للمشاكل اليومية","سؤال بيتأكد إن المريض شاف الدكتور قبل كده"],"on":["","","",""],"a":2,"w":"urgent care = رعاية عاجلة، يعني زي الطوارئ بس للمشاكل اليومية. الباقي: Medicare = ميديكير، to pencil someone in = يحجز لحد ميعاد، Have you been in before? = هل زرته قبل كده؟.","bs":["رعاية عاجلة","urgent care"],"src":"الوحدة 3 · Making a Doctor's Appointment"},{"k":"m","q":"\"a slot\" means:","qa":"«a slot» معناها:","u":3,"o":["used to ask if the patient has seen the doctor before","schedule a time to see the doctor","an available time to make an appointment","find a patient's information"],"oa":["سؤال بيتأكد إن المريض شاف الدكتور قبل كده","تحدد وقت لمقابلة الدكتور","وقت متاح تعمل فيه حجز","إنك تلاقي معلومات المريض"],"on":["","","",""],"a":2,"w":"a slot = ميعاد فاضي، يعني وقت متاح تعمل فيه حجز. الباقي: Have you been in before? = هل زرته قبل كده؟، to make an appointment = يحجز ميعاد، to pull up a file = يفتح ملف المريض.","bs":["ميعاد فاضي","a slot"],"src":"الوحدة 3 · Making a Doctor's Appointment"},{"k":"m","q":"Choose the correct meaning of \"Is there anything open?\":","qa":"اختار المعنى الصح لـ «Is there anything open?»:","u":3,"o":["used to check if there is an available time for an appointment","yearly check-up to see if everything is okay","(noun) partial payment of your medical bill","similar to an emergency room, but for everyday problems"],"oa":["سؤال بيتأكد إن فيه وقت متاح للحجز","كشف سنوي للتأكد إن كل حاجة تمام","جزء من فاتورة العلاج المريض بيدفعه","زي الطوارئ بس للمشاكل اليومية"],"on":["","","",""],"a":0,"w":"Is there anything open? = فيه ميعاد فاضي؟، يعني سؤال بيتأكد إن فيه وقت متاح للحجز. الباقي: co-payment / co-pay = مشاركة في دفع الفاتورة، physical (examination) = فحص شامل سنوي، urgent care = رعاية عاجلة.","bs":["فيه ميعاد فاضي؟","Is there anything open?"],"src":"الوحدة 3 · Making a Doctor's Appointment"},{"k":"m","q":"What does \"to pencil someone in\" mean?","qa":"يعني إيه «to pencil someone in»؟","u":3,"o":["to schedule an appointment","similar to an emergency room, but for everyday problems","(noun) a form of insurance in the US for people over 65","(noun) a person who processes charges to insurance companies"],"oa":["إنك تحجز ميعاد لشخص","زي الطوارئ بس للمشاكل اليومية","تأمين أمريكي للناس فوق 65 سنة","الشخص اللي بيجهز الفواتير لشركات التأمين"],"on":["","","",""],"a":0,"w":"to pencil someone in = يحجز لحد ميعاد، يعني إنك تحجز ميعاد لشخص. الباقي: medical billing specialist = أخصائي فواتير طبية، Medicare = ميديكير، urgent care = رعاية عاجلة.","bs":["يحجز لحد ميعاد","to pencil someone in"],"src":"الوحدة 3 · Making a Doctor's Appointment"},{"k":"m","q":"\"medical billing specialist\" means:","qa":"«medical billing specialist» معناها:","u":3,"o":["similar to an emergency room, but for everyday problems","to schedule an appointment","(noun) a person who processes charges to insurance companies","feel ill or sick"],"oa":["زي الطوارئ بس للمشاكل اليومية","إنك تحجز ميعاد لشخص","الشخص اللي بيجهز الفواتير لشركات التأمين","حاسس بتعب أو مرض"],"on":["","","",""],"a":2,"w":"medical billing specialist = أخصائي فواتير طبية، يعني الشخص اللي بيجهز الفواتير لشركات التأمين. الباقي: to pencil someone in = يحجز لحد ميعاد، urgent care = رعاية عاجلة، not feeling very well = مش حاسس إنه كويس.","bs":["أخصائي فواتير طبية","medical billing specialist"],"src":"الوحدة 3 · Making a Doctor's Appointment"},{"k":"m","q":"Choose the correct meaning of \"insurance provider\":","qa":"اختار المعنى الصح لـ «insurance provider»:","u":3,"o":["(noun) company that insures people for their health care needs","an available time to make an appointment","(noun) a form of insurance in the US for people over 65","find a patient's information"],"oa":["شركة بتأمّن الناس على احتياجاتهم الصحية","وقت متاح تعمل فيه حجز","تأمين أمريكي للناس فوق 65 سنة","إنك تلاقي معلومات المريض"],"on":["","","",""],"a":0,"w":"insurance provider = شركة تأمين، يعني شركة بتأمّن الناس على احتياجاتهم الصحية. الباقي: Medicare = ميديكير، to pull up a file = يفتح ملف المريض، a slot = ميعاد فاضي.","bs":["شركة تأمين","insurance provider"],"src":"الوحدة 3 · Making a Doctor's Appointment"},{"k":"m","q":"What does \"Medicare\" mean?","qa":"يعني إيه «Medicare»؟","u":3,"o":["used to check if there is an available time for an appointment","schedule a time to see the doctor","(noun) a form of insurance in the US for people over 65","to schedule an appointment"],"oa":["سؤال بيتأكد إن فيه وقت متاح للحجز","تحدد وقت لمقابلة الدكتور","تأمين أمريكي للناس فوق 65 سنة","إنك تحجز ميعاد لشخص"],"on":["","","",""],"a":2,"w":"Medicare = ميديكير، يعني تأمين أمريكي للناس فوق 65 سنة. الباقي: to make an appointment = يحجز ميعاد، to pencil someone in = يحجز لحد ميعاد، Is there anything open? = فيه ميعاد فاضي؟.","bs":["ميديكير","Medicare"],"src":"الوحدة 3 · Making a Doctor's Appointment"},{"k":"m","q":"\"co-payment / co-pay\" means:","qa":"«co-payment / co-pay» معناها:","u":3,"o":["(noun) partial payment of your medical bill","(noun) a person who processes charges to insurance companies","(noun) medicine","similar to an emergency room, but for everyday problems"],"oa":["جزء من فاتورة العلاج المريض بيدفعه","الشخص اللي بيجهز الفواتير لشركات التأمين","الدوا والعلاج","زي الطوارئ بس للمشاكل اليومية"],"on":["","","",""],"a":0,"w":"co-payment / co-pay = مشاركة في دفع الفاتورة، يعني جزء من فاتورة العلاج المريض بيدفعه. الباقي: urgent care = رعاية عاجلة، medication = دوا، medical billing specialist = أخصائي فواتير طبية.","bs":["مشاركة في دفع الفاتورة","co-payment / co-pay"],"src":"الوحدة 3 · Making a Doctor's Appointment"},{"k":"m","q":"Choose the correct meaning of \"medication\":","qa":"اختار المعنى الصح لـ «medication»:","u":3,"o":["(noun) a person who processes charges to insurance companies","to schedule an appointment","(noun) medicine","(noun) partial payment of your medical bill"],"oa":["الشخص اللي بيجهز الفواتير لشركات التأمين","إنك تحجز ميعاد لشخص","الدوا والعلاج","جزء من فاتورة العلاج المريض بيدفعه"],"on":["","","",""],"a":2,"w":"medication = دوا، يعني الدوا والعلاج. الباقي: co-payment / co-pay = مشاركة في دفع الفاتورة، medical billing specialist = أخصائي فواتير طبية، to pencil someone in = يحجز لحد ميعاد.","bs":["دوا","medication"],"src":"الوحدة 3 · Making a Doctor's Appointment"},{"k":"m","q":"What does \"gums\" mean?","qa":"يعني إيه «gums»؟","u":4,"o":["the pink tissue connecting your teeth to your jaw","to use a special tool to remove bacteria from a cavity in order to prepare it for filling and prevent more decay","shallow; not deep","worn by a patient during an X-ray to keep them safe from the rays emitted by imaging equipment"],"oa":["النسيج الوردي اللي بيوصل الضرس بالفك","يستخدم أداة خاصة يشيل البكتيريا من التسوس قبل الحشو","مش عميق، على السطح","حاجة بتتلبس وقت الأشعة تحمي من الإشعاع"],"on":["","","",""],"a":0,"w":"gums = اللثة، يعني النسيج الوردي اللي بيوصل الضرس بالفك. الباقي: to drill = يحفر الضرس، protective apron = مريلة واقية، superficial = سطحي.","bs":["اللثة","gums"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"\"to recline\" means:","qa":"«to recline» معناها:","u":4,"o":["to find or locate","to use a special tool to remove bacteria from a cavity in order to prepare it for filling and prevent more decay","to lie or lean back","an imaging procedure that allows a dentist to see a patient's bones/teeth"],"oa":["إنك تلاقي حاجة أو تحددها","يستخدم أداة خاصة يشيل البكتيريا من التسوس قبل الحشو","إنك تتكئ أو تستلقي لورا","أشعة بتخلي الدكتور يشوف العضم والأسنان"],"on":["","","",""],"a":2,"w":"to recline = يتكئ لورا، يعني إنك تتكئ أو تستلقي لورا. الباقي: to drill = يحفر الضرس، to identify = يحدد أو يلاقي، X-rays = أشعة سينية.","bs":["يتكئ لورا","to recline"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"Choose the correct meaning of \"open your mouth\":","qa":"اختار المعنى الصح لـ «open your mouth»:","u":4,"o":["a hole in the tooth resulting from decay","common practice; normal","(at the dentist) to open your mouth as wide as you comfortably can and leave it open until told otherwise","signs that the tooth is rotting more"],"oa":["خرم في الضرس بسبب التسوس","حاجة معتادة وطبيعية","تفتح بقك على الآخر وتسيبه فاتح لحد ما يقولك","علامات إن الضرس بيتسوس أكتر"],"on":["","","",""],"a":2,"w":"open your mouth = افتح بقك، يعني تفتح بقك على الآخر وتسيبه فاتح لحد ما يقولك. الباقي: standard procedure = إجراء معتاد، evidence of further decay = دليل على تسوس زيادة، cavities = تسوس وتجاويف.","bs":["افتح بقك","open your mouth"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"What does \"X-rays\" mean?","qa":"يعني إيه «X-rays»؟","u":4,"o":["an imaging procedure that allows a dentist to see a patient's bones/teeth","rotting of the teeth","to find or locate","signs that the tooth is rotting more"],"oa":["أشعة بتخلي الدكتور يشوف العضم والأسنان","تعفن الضرس","إنك تلاقي حاجة أو تحددها","علامات إن الضرس بيتسوس أكتر"],"on":["","","",""],"a":0,"w":"X-rays = أشعة سينية، يعني أشعة بتخلي الدكتور يشوف العضم والأسنان. الباقي: tooth decay = تسوس الأسنان، to identify = يحدد أو يلاقي، evidence of further decay = دليل على تسوس زيادة.","bs":["أشعة سينية","X-rays"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"\"standard procedure\" means:","qa":"«standard procedure» معناها:","u":4,"o":["to use a special tool to remove bacteria from a cavity in order to prepare it for filling and prevent more decay","common practice; normal","an imaging procedure that allows a dentist to see a patient's bones/teeth","to find or locate"],"oa":["يستخدم أداة خاصة يشيل البكتيريا من التسوس قبل الحشو","حاجة معتادة وطبيعية","أشعة بتخلي الدكتور يشوف العضم والأسنان","إنك تلاقي حاجة أو تحددها"],"on":["","","",""],"a":1,"w":"standard procedure = إجراء معتاد، يعني حاجة معتادة وطبيعية. الباقي: to drill = يحفر الضرس، to identify = يحدد أو يلاقي، X-rays = أشعة سينية.","bs":["إجراء معتاد","standard procedure"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"Choose the correct meaning of \"cavities\":","qa":"اختار المعنى الصح لـ «cavities»:","u":4,"o":["the pink tissue connecting your teeth to your jaw","an imaging procedure that allows a dentist to see a patient's bones/teeth","a hole in the tooth resulting from decay","worn by a patient during an X-ray to keep them safe from the rays emitted by imaging equipment"],"oa":["النسيج الوردي اللي بيوصل الضرس بالفك","أشعة بتخلي الدكتور يشوف العضم والأسنان","خرم في الضرس بسبب التسوس","حاجة بتتلبس وقت الأشعة تحمي من الإشعاع"],"on":["","","",""],"a":2,"w":"cavities = تسوس وتجاويف، يعني خرم في الضرس بسبب التسوس. الباقي: protective apron = مريلة واقية، X-rays = أشعة سينية، gums = اللثة.","bs":["تسوس وتجاويف","cavities"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"What does \"fillings\" mean?","qa":"يعني إيه «fillings»؟","u":4,"o":["to fix or correct a problem","signs that the tooth is rotting more","used to fill cavities","the pink tissue connecting your teeth to your jaw"],"oa":["إنك تصلح مشكلة","علامات إن الضرس بيتسوس أكتر","المادة اللي بتتحط في خرم التسوس","النسيج الوردي اللي بيوصل الضرس بالفك"],"on":["","","",""],"a":2,"w":"fillings = حشو، يعني المادة اللي بتتحط في خرم التسوس. الباقي: evidence of further decay = دليل على تسوس زيادة، to take care of = يعالج أو يظبط، gums = اللثة.","bs":["حشو","fillings"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"\"superficial\" means:","qa":"«superficial» معناها:","u":4,"o":["to use a special tool to remove bacteria from a cavity in order to prepare it for filling and prevent more decay","shallow; not deep","an imaging procedure that allows a dentist to see a patient's bones/teeth","rotting of the teeth"],"oa":["يستخدم أداة خاصة يشيل البكتيريا من التسوس قبل الحشو","مش عميق، على السطح","أشعة بتخلي الدكتور يشوف العضم والأسنان","تعفن الضرس"],"on":["","","",""],"a":1,"w":"superficial = سطحي، يعني مش عميق، على السطح. الباقي: to drill = يحفر الضرس، X-rays = أشعة سينية، tooth decay = تسوس الأسنان.","bs":["سطحي","superficial"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"Choose the correct meaning of \"to identify\":","qa":"اختار المعنى الصح لـ «to identify»:","u":4,"o":["the pink tissue connecting your teeth to your jaw","to lie or lean back","to find or locate","signs that the tooth is rotting more"],"oa":["النسيج الوردي اللي بيوصل الضرس بالفك","إنك تتكئ أو تستلقي لورا","إنك تلاقي حاجة أو تحددها","علامات إن الضرس بيتسوس أكتر"],"on":["","","",""],"a":2,"w":"to identify = يحدد أو يلاقي، يعني إنك تلاقي حاجة أو تحددها. الباقي: to recline = يتكئ لورا، gums = اللثة، evidence of further decay = دليل على تسوس زيادة.","bs":["يحدد أو يلاقي","to identify"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"What does \"tooth decay\" mean?","qa":"يعني إيه «tooth decay»؟","u":4,"o":["rotting of the teeth","an imaging procedure that allows a dentist to see a patient's bones/teeth","to use a special tool to remove bacteria from a cavity in order to prepare it for filling and prevent more decay","to go to the dentist where they remove plaque (a material coating the teeth) in order to prevent cavities and gum diseases"],"oa":["تعفن الضرس","أشعة بتخلي الدكتور يشوف العضم والأسنان","يستخدم أداة خاصة يشيل البكتيريا من التسوس قبل الحشو","تروح للدكتور يشيل الجير عشان يمنع التسوس وأمراض اللثة"],"on":["","","",""],"a":0,"w":"tooth decay = تسوس الأسنان، يعني تعفن الضرس. الباقي: X-rays = أشعة سينية، to get your teeth cleaned = تنضيف الأسنان، to drill = يحفر الضرس.","bs":["تسوس الأسنان","tooth decay"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"\"evidence of further decay\" means:","qa":"«evidence of further decay» معناها:","u":4,"o":["to go to the dentist where they remove plaque (a material coating the teeth) in order to prevent cavities and gum diseases","to fix or correct a problem","signs that the tooth is rotting more","rotting of the teeth"],"oa":["تروح للدكتور يشيل الجير عشان يمنع التسوس وأمراض اللثة","إنك تصلح مشكلة","علامات إن الضرس بيتسوس أكتر","تعفن الضرس"],"on":["","","",""],"a":2,"w":"evidence of further decay = دليل على تسوس زيادة، يعني علامات إن الضرس بيتسوس أكتر. الباقي: to get your teeth cleaned = تنضيف الأسنان، tooth decay = تسوس الأسنان، to take care of = يعالج أو يظبط.","bs":["دليل على تسوس زيادة","evidence of further decay"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"Choose the correct meaning of \"protective apron\":","qa":"اختار المعنى الصح لـ «protective apron»:","u":4,"o":["to use a special tool to remove bacteria from a cavity in order to prepare it for filling and prevent more decay","worn by a patient during an X-ray to keep them safe from the rays emitted by imaging equipment","to go to the dentist where they remove plaque (a material coating the teeth) in order to prevent cavities and gum diseases","shallow; not deep"],"oa":["يستخدم أداة خاصة يشيل البكتيريا من التسوس قبل الحشو","حاجة بتتلبس وقت الأشعة تحمي من الإشعاع","تروح للدكتور يشيل الجير عشان يمنع التسوس وأمراض اللثة","مش عميق، على السطح"],"on":["","","",""],"a":1,"w":"protective apron = مريلة واقية، يعني حاجة بتتلبس وقت الأشعة تحمي من الإشعاع. الباقي: to get your teeth cleaned = تنضيف الأسنان، superficial = سطحي، to drill = يحفر الضرس.","bs":["مريلة واقية","protective apron"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"What does \"to drill\" mean?","qa":"يعني إيه «to drill»؟","u":4,"o":["(at the dentist) to open your mouth as wide as you comfortably can and leave it open until told otherwise","to use a special tool to remove bacteria from a cavity in order to prepare it for filling and prevent more decay","common practice; normal","signs that the tooth is rotting more"],"oa":["تفتح بقك على الآخر وتسيبه فاتح لحد ما يقولك","يستخدم أداة خاصة يشيل البكتيريا من التسوس قبل الحشو","حاجة معتادة وطبيعية","علامات إن الضرس بيتسوس أكتر"],"on":["","","",""],"a":1,"w":"to drill = يحفر الضرس، يعني يستخدم أداة خاصة يشيل البكتيريا من التسوس قبل الحشو. الباقي: standard procedure = إجراء معتاد، evidence of further decay = دليل على تسوس زيادة، open your mouth = افتح بقك.","bs":["يحفر الضرس","to drill"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"\"to take care of\" means:","qa":"«to take care of» معناها:","u":4,"o":["shallow; not deep","to use a special tool to remove bacteria from a cavity in order to prepare it for filling and prevent more decay","to go to the dentist where they remove plaque (a material coating the teeth) in order to prevent cavities and gum diseases","to fix or correct a problem"],"oa":["مش عميق، على السطح","يستخدم أداة خاصة يشيل البكتيريا من التسوس قبل الحشو","تروح للدكتور يشيل الجير عشان يمنع التسوس وأمراض اللثة","إنك تصلح مشكلة"],"on":["","","",""],"a":3,"w":"to take care of = يعالج أو يظبط، يعني إنك تصلح مشكلة. الباقي: to get your teeth cleaned = تنضيف الأسنان، superficial = سطحي، to drill = يحفر الضرس.","bs":["يعالج أو يظبط","to take care of"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"Choose the correct meaning of \"to get your teeth cleaned\":","qa":"اختار المعنى الصح لـ «to get your teeth cleaned»:","u":4,"o":["to go to the dentist where they remove plaque (a material coating the teeth) in order to prevent cavities and gum diseases","(at the dentist) to open your mouth as wide as you comfortably can and leave it open until told otherwise","worn by a patient during an X-ray to keep them safe from the rays emitted by imaging equipment","used to fill cavities"],"oa":["تروح للدكتور يشيل الجير عشان يمنع التسوس وأمراض اللثة","تفتح بقك على الآخر وتسيبه فاتح لحد ما يقولك","حاجة بتتلبس وقت الأشعة تحمي من الإشعاع","المادة اللي بتتحط في خرم التسوس"],"on":["","","",""],"a":0,"w":"to get your teeth cleaned = تنضيف الأسنان، يعني تروح للدكتور يشيل الجير عشان يمنع التسوس وأمراض اللثة. الباقي: protective apron = مريلة واقية، open your mouth = افتح بقك، fillings = حشو.","bs":["تنضيف الأسنان","to get your teeth cleaned"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"The dentist found two small holes in his teeth, which are ___.","qa":"الدكتور لقى خرمين صغيرين في ضروسه، ودي اسمها ___.","u":4,"o":["cavities","fillings","X-rays","gums"],"oa":["تسوس وتجاويف","حشو","أشعة","لثة"],"on":["","","",""],"a":0,"w":"الخرم الناتج عن التسوس = cavity وجمعها cavities، والحشو filling هو اللي بيملا الخرم.","bs":["خرم في الضرس","cavities"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"The dentist will clean the holes and put ___ in them.","qa":"الدكتور هينضف الخروم ويحط فيها ___.","u":4,"o":["fillings","refills","protective aprons","cavities"],"oa":["حشو","إعادة صرف","مرايل واقية","تسوس"],"on":["","","",""],"a":0,"w":"اللي بيتحط جوه خرم التسوس هو الحشو fillings.","bs":["بيتحط في الخرم","fillings"],"src":"الوحدة 4 · Dental Check-up"},{"k":"m","q":"What does \"symptom\" mean?","qa":"يعني إيه «symptom»؟","u":5,"o":["pain in the throat","a physical or mental feature indicating a disease","to expel air from the lungs with a sudden sharp sound","pain or discomfort in the stomach"],"oa":["وجع في الزور","علامة جسدية أو نفسية بتدل على مرض","تطلع هوا من الرئة بصوت مفاجئ حاد","وجع أو عدم راحة في المعدة"],"on":["","","",""],"a":1,"w":"symptom = عَرَض، يعني علامة جسدية أو نفسية بتدل على مرض. الباقي: indigestion = عُسر هضم، sore throat = وجع في الزور، to cough = يكح.","bs":["عَرَض","symptom"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"\"to feel ill\" means:","qa":"«to feel ill» معناها:","u":5,"o":["an open wound","mucus; the thick substance secreted by membranes of the respiratory passages","to feel sick; to feel like vomiting","an injury caused by heat or flame"],"oa":["جرح مفتوح","مادة تخينة بتطلع من الجهاز التنفسي","حاسس إنه عيان أو نفسه يترجع","إصابة بسبب حرارة أو لهب"],"on":["","","",""],"a":2,"w":"to feel ill = يحس بالمرض، يعني حاسس إنه عيان أو نفسه يترجع. الباقي: phlegm = بلغم، cut = جرح قطعي، burn = حرق.","bs":["يحس بالمرض","to feel ill"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"Choose the correct meaning of \"to cough\":","qa":"اختار المعنى الصح لـ «to cough»:","u":5,"o":["pain or discomfort in the stomach","to expel air from the lungs with a sudden sharp sound","to feel sick; to feel like vomiting","a condition in which feces are discharged from the bowels frequently and in a liquid form"],"oa":["وجع أو عدم راحة في المعدة","تطلع هوا من الرئة بصوت مفاجئ حاد","حاسس إنه عيان أو نفسه يترجع","خروج براز سائل ومتكرر"],"on":["","","",""],"a":1,"w":"to cough = يكح، يعني تطلع هوا من الرئة بصوت مفاجئ حاد. الباقي: diarrhea = إسهال، to feel ill = يحس بالمرض، indigestion = عُسر هضم.","bs":["يكح","to cough"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"What does \"cough\" mean?","qa":"يعني إيه «cough»؟","u":5,"o":["difficulty emptying the bowels","an act of coughing; expression: to have a cough","mucus; the thick substance secreted by membranes of the respiratory passages","a condition in which feces are discharged from the bowels frequently and in a liquid form"],"oa":["صعوبة في التبرز","فعل الكحة نفسه، والتعبير to have a cough","مادة تخينة بتطلع من الجهاز التنفسي","خروج براز سائل ومتكرر"],"on":["","","",""],"a":1,"w":"cough = كحة، يعني فعل الكحة نفسه، والتعبير to have a cough. الباقي: constipation = إمساك، phlegm = بلغم، diarrhea = إسهال.","bs":["كحة","cough"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"\"diarrhea\" means:","qa":"«diarrhea» معناها:","u":5,"o":["pain in the throat","a condition in which feces are discharged from the bowels frequently and in a liquid form","an injury caused by heat or flame","to feel sick; to feel like vomiting"],"oa":["وجع في الزور","خروج براز سائل ومتكرر","إصابة بسبب حرارة أو لهب","حاسس إنه عيان أو نفسه يترجع"],"on":["","","",""],"a":1,"w":"diarrhea = إسهال، يعني خروج براز سائل ومتكرر. الباقي: burn = حرق، to feel ill = يحس بالمرض، sore throat = وجع في الزور.","bs":["إسهال","diarrhea"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"Choose the correct meaning of \"phlegm\":","qa":"اختار المعنى الصح لـ «phlegm»:","u":5,"o":["mucus; the thick substance secreted by membranes of the respiratory passages","an open wound","a condition in which feces are discharged from the bowels frequently and in a liquid form","suffering or discomfort"],"oa":["مادة تخينة بتطلع من الجهاز التنفسي","جرح مفتوح","خروج براز سائل ومتكرر","وجع أو عدم راحة"],"on":["","","",""],"a":0,"w":"phlegm = بلغم، يعني مادة تخينة بتطلع من الجهاز التنفسي. الباقي: pain = ألم، cut = جرح قطعي، diarrhea = إسهال.","bs":["بلغم","phlegm"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"What does \"allergy\" mean?","qa":"يعني إيه «allergy»؟","u":5,"o":["suffering or discomfort","(of a nose) blocked up and making breathing difficult; expression: to feel stuffy","to feel sick; to feel like vomiting","hypersensitivity to a substance"],"oa":["وجع أو عدم راحة","المناخير مسدودة والتنفس صعب","حاسس إنه عيان أو نفسه يترجع","حساسية مفرطة تجاه مادة معينة"],"on":["","","",""],"a":3,"w":"allergy = حساسية، يعني حساسية مفرطة تجاه مادة معينة. الباقي: to feel ill = يحس بالمرض، stuffy = مزكوم، pain = ألم.","bs":["حساسية","allergy"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"\"stuffy\" means:","qa":"«stuffy» معناها:","u":5,"o":["(of a nose) blocked up and making breathing difficult; expression: to feel stuffy","an open wound","an injury caused by heat or flame","mucus; the thick substance secreted by membranes of the respiratory passages"],"oa":["المناخير مسدودة والتنفس صعب","جرح مفتوح","إصابة بسبب حرارة أو لهب","مادة تخينة بتطلع من الجهاز التنفسي"],"on":["","","",""],"a":0,"w":"stuffy = مزكوم، يعني المناخير مسدودة والتنفس صعب. الباقي: burn = حرق، cut = جرح قطعي، phlegm = بلغم.","bs":["مزكوم","stuffy"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"Choose the correct meaning of \"pain\":","qa":"اختار المعنى الصح لـ «pain»:","u":5,"o":["(of a nose) blocked up and making breathing difficult; expression: to feel stuffy","difficulty emptying the bowels","suffering or discomfort","a condition in which feces are discharged from the bowels frequently and in a liquid form"],"oa":["المناخير مسدودة والتنفس صعب","صعوبة في التبرز","وجع أو عدم راحة","خروج براز سائل ومتكرر"],"on":["","","",""],"a":2,"w":"pain = ألم، يعني وجع أو عدم راحة. الباقي: diarrhea = إسهال، stuffy = مزكوم، constipation = إمساك.","bs":["ألم","pain"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"What does \"indigestion\" mean?","qa":"يعني إيه «indigestion»؟","u":5,"o":["difficulty emptying the bowels","an act of coughing; expression: to have a cough","pain or discomfort in the stomach","suffering or discomfort"],"oa":["صعوبة في التبرز","فعل الكحة نفسه، والتعبير to have a cough","وجع أو عدم راحة في المعدة","وجع أو عدم راحة"],"on":["","","",""],"a":2,"w":"indigestion = عُسر هضم، يعني وجع أو عدم راحة في المعدة. الباقي: pain = ألم، cough = كحة، constipation = إمساك.","bs":["عُسر هضم","indigestion"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"\"constipation\" means:","qa":"«constipation» معناها:","u":5,"o":["difficulty emptying the bowels","a physical or mental feature indicating a disease","suffering or discomfort","a condition in which feces are discharged from the bowels frequently and in a liquid form"],"oa":["صعوبة في التبرز","علامة جسدية أو نفسية بتدل على مرض","وجع أو عدم راحة","خروج براز سائل ومتكرر"],"on":["","","",""],"a":0,"w":"constipation = إمساك، يعني صعوبة في التبرز. الباقي: pain = ألم، symptom = عَرَض، diarrhea = إسهال.","bs":["إمساك","constipation"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"Choose the correct meaning of \"sore throat\":","qa":"اختار المعنى الصح لـ «sore throat»:","u":5,"o":["pain in the throat","pain or discomfort in the stomach","an injury caused by heat or flame","a physical or mental feature indicating a disease"],"oa":["وجع في الزور","وجع أو عدم راحة في المعدة","إصابة بسبب حرارة أو لهب","علامة جسدية أو نفسية بتدل على مرض"],"on":["","","",""],"a":0,"w":"sore throat = وجع في الزور، يعني وجع في الزور. الباقي: symptom = عَرَض، indigestion = عُسر هضم، burn = حرق.","bs":["وجع في الزور","sore throat"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"What does \"cut\" mean?","qa":"يعني إيه «cut»؟","u":5,"o":["(of a nose) blocked up and making breathing difficult; expression: to feel stuffy","an open wound","a condition in which feces are discharged from the bowels frequently and in a liquid form","pain in the throat"],"oa":["المناخير مسدودة والتنفس صعب","جرح مفتوح","خروج براز سائل ومتكرر","وجع في الزور"],"on":["","","",""],"a":1,"w":"cut = جرح قطعي، يعني جرح مفتوح. الباقي: diarrhea = إسهال، sore throat = وجع في الزور، stuffy = مزكوم.","bs":["جرح قطعي","cut"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"\"burn\" means:","qa":"«burn» معناها:","u":5,"o":["an injury caused by heat or flame","difficulty emptying the bowels","an act of coughing; expression: to have a cough","a physical or mental feature indicating a disease"],"oa":["إصابة بسبب حرارة أو لهب","صعوبة في التبرز","فعل الكحة نفسه، والتعبير to have a cough","علامة جسدية أو نفسية بتدل على مرض"],"on":["","","",""],"a":0,"w":"burn = حرق، يعني إصابة بسبب حرارة أو لهب. الباقي: constipation = إمساك، cough = كحة، symptom = عَرَض.","bs":["حرق","burn"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"He has been passing liquid stools all night; the doctor said it is ___.","qa":"طول الليل بيروح الحمام براز سائل، الدكتور قال ده ___.","u":5,"o":["diarrhea","phlegm","indigestion","constipation"],"oa":["إسهال","بلغم","عُسر هضم","إمساك"],"on":["","","",""],"a":0,"w":"براز سائل ومتكرر = diarrhea، أما constipation فصعوبة في التبرز.","bs":["براز سائل متكرر","diarrhea"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"He coughs up thick yellow ___ every morning.","qa":"بيكح كل صباح وتطلع منه مادة صفرا تخينة اسمها ___.","u":5,"o":["symptom","burn","cut","phlegm"],"oa":["عَرَض","حرق","جرح قطعي","بلغم"],"on":["","","",""],"a":3,"w":"المادة التخينة اللي بتطلع من الجهاز التنفسي = phlegm، وهي نفسها mucus.","bs":["مادة تخينة من الصدر","phlegm"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"She has not emptied her bowels in four days; that is ___.","qa":"بقالها أربع أيام ما تبرزتش، وده اسمه ___.","u":5,"o":["indigestion","allergy","constipation","diarrhea"],"oa":["عُسر هضم","حساسية","إمساك","إسهال"],"on":["","","",""],"a":2,"w":"صعوبة إفراغ الأمعاء = constipation، وضدها diarrhea.","bs":["صعوبة التبرز","constipation"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"It hurts every time he swallows; he has a ___.","qa":"بيوجعه كل ما يبلع، عنده ___.","u":5,"o":["stuffy nose","sore throat","headache","tooth decay"],"oa":["مناخير مسدودة","وجع في الزور","صداع","تسوس أسنان"],"on":["","","",""],"a":1,"w":"وجع وقت البلع = sore throat، وهو pain in the throat.","bs":["وجع وقت البلع","sore throat"],"src":"الوحدة 5 · Troubling Symptoms"},{"k":"m","q":"Choose the correct meaning of \"amount\":","qa":"اختار المعنى الصح لـ «amount»:","u":6,"o":["information that identifies a patient","order from a doctor for medicine","doctor","how much"],"oa":["معلومات بتعرّف المريض","طلب من الدكتور لدوا","الدكتور","قد إيه، كمية قد إيه"],"on":["","","",""],"a":3,"w":"amount = الكمية، يعني قد إيه، كمية قد إيه. الباقي: physician = طبيب، patient identifier = بيانات تعريف المريض، prescription = روشتة.","bs":["الكمية","amount"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"What does \"chronic\" mean?","qa":"يعني إيه «chronic»؟","u":6,"o":["to make regular","to provide medicine again based on a prescription","information that identifies a patient","recurring, happening again and again"],"oa":["يخلي الحالة منتظمة","تصرف الدوا تاني بناءً على الروشتة","معلومات بتعرّف المريض","بيتكرر ويحصل تاني وتاني"],"on":["","","",""],"a":3,"w":"chronic = مزمن، يعني بيتكرر ويحصل تاني وتاني. الباقي: to stabilize = يثبّت الحالة، to refill = يعيد صرف الدوا، patient identifier = بيانات تعريف المريض.","bs":["مزمن","chronic"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"\"drug\" means:","qa":"«drug» معناها:","u":6,"o":["idiomatic term used to refer to medicine","placed on the skin","how strong the medicine is","doctor"],"oa":["كلمة بتستخدم للإشارة للدوا","بيتحط على الجلد","قد إيه الدوا قوي","الدكتور"],"on":["","","",""],"a":0,"w":"drug = عقار، يعني كلمة بتستخدم للإشارة للدوا. الباقي: topical = موضعي على الجلد، physician = طبيب، strength = تركيز الدوا.","bs":["عقار","drug"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"Choose the correct meaning of \"easier said than done\":","qa":"اختار المعنى الصح لـ «easier said than done»:","u":6,"o":["to be relaxed","under the tongue","not easy to do","person who has a license to prepare medications for patients"],"oa":["يفضل مرتاح وهادي","تحت اللسان","مش سهل إنك تنفذه","الشخص المرخّص له يجهز الأدوية للمرضى"],"on":["","","",""],"a":2,"w":"easier said than done = الكلام سهل والتنفيذ صعب، يعني مش سهل إنك تنفذه. الباقي: pharmacist = صيدلي، sublingual = تحت اللسان، to stay calm = يفضل هادي.","bs":["الكلام سهل والتنفيذ صعب","easier said than done"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"What does \"frequency\" mean?","qa":"يعني إيه «frequency»؟","u":6,"o":["to make easier, to relieve","recurring, happening again and again","person who has a license to prepare medications for patients","how often something is done"],"oa":["يخفف الألم أو العَرَض","بيتكرر ويحصل تاني وتاني","الشخص المرخّص له يجهز الأدوية للمرضى","كل قد إيه الحاجة بتتعمل"],"on":["","","",""],"a":3,"w":"frequency = عدد المرات، يعني كل قد إيه الحاجة بتتعمل. الباقي: chronic = مزمن، to alleviate = يخفف، pharmacist = صيدلي.","bs":["عدد المرات","frequency"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"\"medical condition\" means:","qa":"«medical condition» معناها:","u":6,"o":["how much","illness, sickness, disease","under the tongue","doctor"],"oa":["قد إيه، كمية قد إيه","مرض أو حالة صحية","تحت اللسان","الدكتور"],"on":["","","",""],"a":1,"w":"medical condition = حالة مرضية، يعني مرض أو حالة صحية. الباقي: sublingual = تحت اللسان، amount = الكمية، physician = طبيب.","bs":["حالة مرضية","medical condition"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"Choose the correct meaning of \"patient identifier\":","qa":"اختار المعنى الصح لـ «patient identifier»:","u":6,"o":["placed on the skin","order from a doctor for medicine","information that identifies a patient","to be relaxed"],"oa":["بيتحط على الجلد","طلب من الدكتور لدوا","معلومات بتعرّف المريض","يفضل مرتاح وهادي"],"on":["","","",""],"a":2,"w":"patient identifier = بيانات تعريف المريض، يعني معلومات بتعرّف المريض. الباقي: prescription = روشتة، to stay calm = يفضل هادي، topical = موضعي على الجلد.","bs":["بيانات تعريف المريض","patient identifier"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"What does \"pharmacist\" mean?","qa":"يعني إيه «pharmacist»؟","u":6,"o":["person who has a license to prepare medications for patients","how often something is done","to provide medicine again based on a prescription","how strong the medicine is"],"oa":["الشخص المرخّص له يجهز الأدوية للمرضى","كل قد إيه الحاجة بتتعمل","تصرف الدوا تاني بناءً على الروشتة","قد إيه الدوا قوي"],"on":["","","",""],"a":0,"w":"pharmacist = صيدلي، يعني الشخص المرخّص له يجهز الأدوية للمرضى. الباقي: to refill = يعيد صرف الدوا، strength = تركيز الدوا، frequency = عدد المرات.","bs":["صيدلي","pharmacist"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"\"pharmacy\" means:","qa":"«pharmacy» معناها:","u":6,"o":["how often something is done","how much","licensed store which sells medicine that requires a prescription","to provide medicine again based on a prescription"],"oa":["كل قد إيه الحاجة بتتعمل","قد إيه، كمية قد إيه","مكان مرخّص بيبيع دوا بوصفة","تصرف الدوا تاني بناءً على الروشتة"],"on":["","","",""],"a":2,"w":"pharmacy = صيدلية، يعني مكان مرخّص بيبيع دوا بوصفة. الباقي: frequency = عدد المرات، amount = الكمية، to refill = يعيد صرف الدوا.","bs":["صيدلية","pharmacy"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"Choose the correct meaning of \"physician\":","qa":"اختار المعنى الصح لـ «physician»:","u":6,"o":["doctor","placed on the skin","recurring, happening again and again","not easy to do"],"oa":["الدكتور","بيتحط على الجلد","بيتكرر ويحصل تاني وتاني","مش سهل إنك تنفذه"],"on":["","","",""],"a":0,"w":"physician = طبيب، يعني الدكتور. الباقي: easier said than done = الكلام سهل والتنفيذ صعب، chronic = مزمن، topical = موضعي على الجلد.","bs":["طبيب","physician"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"What does \"prescription\" mean?","qa":"يعني إيه «prescription»؟","u":6,"o":["recurring, happening again and again","order from a doctor for medicine","information that identifies a patient","to provide medicine again based on a prescription"],"oa":["بيتكرر ويحصل تاني وتاني","طلب من الدكتور لدوا","معلومات بتعرّف المريض","تصرف الدوا تاني بناءً على الروشتة"],"on":["","","",""],"a":1,"w":"prescription = روشتة، يعني طلب من الدكتور لدوا. الباقي: to refill = يعيد صرف الدوا، chronic = مزمن، patient identifier = بيانات تعريف المريض.","bs":["روشتة","prescription"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"\"to refill\" means:","qa":"«to refill» معناها:","u":6,"o":["under the tongue","to provide medicine again based on a prescription","to make easier, to relieve","placed on the skin"],"oa":["تحت اللسان","تصرف الدوا تاني بناءً على الروشتة","يخفف الألم أو العَرَض","بيتحط على الجلد"],"on":["","","",""],"a":1,"w":"to refill = يعيد صرف الدوا، يعني تصرف الدوا تاني بناءً على الروشتة. الباقي: to alleviate = يخفف، sublingual = تحت اللسان، topical = موضعي على الجلد.","bs":["يعيد صرف الدوا","to refill"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"Choose the correct meaning of \"route\":","qa":"اختار المعنى الصح لـ «route»:","u":6,"o":["idiomatic term used to refer to medicine","doctor","to be relaxed","how medicine should be taken"],"oa":["كلمة بتستخدم للإشارة للدوا","الدكتور","يفضل مرتاح وهادي","إزاي الدوا يتاخد، فم أو جلد أو تحت اللسان"],"on":["","","",""],"a":3,"w":"route = طريقة أخذ الدوا، يعني إزاي الدوا يتاخد، فم أو جلد أو تحت اللسان. الباقي: to stay calm = يفضل هادي، physician = طبيب، drug = عقار.","bs":["طريقة أخذ الدوا","route"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"What does \"strength\" mean?","qa":"يعني إيه «strength»؟","u":6,"o":["person who has a license to prepare medications for patients","order from a doctor for medicine","how strong the medicine is","information that identifies a patient"],"oa":["الشخص المرخّص له يجهز الأدوية للمرضى","طلب من الدكتور لدوا","قد إيه الدوا قوي","معلومات بتعرّف المريض"],"on":["","","",""],"a":2,"w":"strength = تركيز الدوا، يعني قد إيه الدوا قوي. الباقي: pharmacist = صيدلي، prescription = روشتة، patient identifier = بيانات تعريف المريض.","bs":["تركيز الدوا","strength"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"\"sublingual\" means:","qa":"«sublingual» معناها:","u":6,"o":["under the tongue","order from a doctor for medicine","placed on the skin","how often something is done"],"oa":["تحت اللسان","طلب من الدكتور لدوا","بيتحط على الجلد","كل قد إيه الحاجة بتتعمل"],"on":["","","",""],"a":0,"w":"sublingual = تحت اللسان، يعني تحت اللسان. الباقي: prescription = روشتة، frequency = عدد المرات، topical = موضعي على الجلد.","bs":["تحت اللسان","sublingual"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"Choose the correct meaning of \"to alleviate\":","qa":"اختار المعنى الصح لـ «to alleviate»:","u":6,"o":["person who has a license to prepare medications for patients","how strong the medicine is","to make easier, to relieve","to make regular"],"oa":["الشخص المرخّص له يجهز الأدوية للمرضى","قد إيه الدوا قوي","يخفف الألم أو العَرَض","يخلي الحالة منتظمة"],"on":["","","",""],"a":2,"w":"to alleviate = يخفف، يعني يخفف الألم أو العَرَض. الباقي: to stabilize = يثبّت الحالة، pharmacist = صيدلي، strength = تركيز الدوا.","bs":["يخفف","to alleviate"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"What does \"to get a good night's sleep\" mean?","qa":"يعني إيه «to get a good night's sleep»؟","u":6,"o":["recurring, happening again and again","to sleep enough to feel rested","person who has a license to prepare medications for patients","to provide medicine again based on a prescription"],"oa":["بيتكرر ويحصل تاني وتاني","تنام كفاية وتصحى مرتاح","الشخص المرخّص له يجهز الأدوية للمرضى","تصرف الدوا تاني بناءً على الروشتة"],"on":["","","",""],"a":1,"w":"to get a good night's sleep = ينام نومة كويسة، يعني تنام كفاية وتصحى مرتاح. الباقي: to refill = يعيد صرف الدوا، chronic = مزمن، pharmacist = صيدلي.","bs":["ينام نومة كويسة","to get a good night's sleep"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"\"topical\" means:","qa":"«topical» معناها:","u":6,"o":["person who has a license to prepare medications for patients","placed on the skin","licensed store which sells medicine that requires a prescription","to provide medicine again based on a prescription"],"oa":["الشخص المرخّص له يجهز الأدوية للمرضى","بيتحط على الجلد","مكان مرخّص بيبيع دوا بوصفة","تصرف الدوا تاني بناءً على الروشتة"],"on":["","","",""],"a":1,"w":"topical = موضعي على الجلد، يعني بيتحط على الجلد. الباقي: pharmacy = صيدلية، pharmacist = صيدلي، to refill = يعيد صرف الدوا.","bs":["موضعي على الجلد","topical"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"Choose the correct meaning of \"to stabilize\":","qa":"اختار المعنى الصح لـ «to stabilize»:","u":6,"o":["not easy to do","illness, sickness, disease","how often something is done","to make regular"],"oa":["مش سهل إنك تنفذه","مرض أو حالة صحية","كل قد إيه الحاجة بتتعمل","يخلي الحالة منتظمة"],"on":["","","",""],"a":3,"w":"to stabilize = يثبّت الحالة، يعني يخلي الحالة منتظمة. الباقي: frequency = عدد المرات، medical condition = حالة مرضية، easier said than done = الكلام سهل والتنفيذ صعب.","bs":["يثبّت الحالة","to stabilize"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"What does \"to stay calm\" mean?","qa":"يعني إيه «to stay calm»؟","u":6,"o":["how often something is done","person who has a license to prepare medications for patients","to be relaxed","doctor"],"oa":["كل قد إيه الحاجة بتتعمل","الشخص المرخّص له يجهز الأدوية للمرضى","يفضل مرتاح وهادي","الدكتور"],"on":["","","",""],"a":2,"w":"to stay calm = يفضل هادي، يعني يفضل مرتاح وهادي. الباقي: frequency = عدد المرات، pharmacist = صيدلي، physician = طبيب.","bs":["يفضل هادي","to stay calm"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"\"to take a pill\" means:","qa":"«to take a pill» معناها:","u":6,"o":["to sleep enough to feel rested","to make easier, to relieve","to take medicine by mouth","to be relaxed"],"oa":["تنام كفاية وتصحى مرتاح","يخفف الألم أو العَرَض","تاخد دوا عن طريق الفم","يفضل مرتاح وهادي"],"on":["","","",""],"a":2,"w":"to take a pill = ياخد قرص، يعني تاخد دوا عن طريق الفم. الباقي: to get a good night's sleep = ينام نومة كويسة، to stay calm = يفضل هادي، to alleviate = يخفف.","bs":["ياخد قرص","to take a pill"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"The doctor wrote a ___ so he could get his medicine at any pharmacy.","qa":"الدكتور كتب ___ عشان يقدر يصرف الدوا من أي صيدلية.","u":6,"o":["route","refill","prescription","physical examination"],"oa":["طريقة الاستخدام","إعادة صرف","روشتة","فحص شامل"],"on":["","","",""],"a":2,"w":"الورقة اللي الدكتور بيكتب فيها الدوا = prescription، والـ refill إعادة صرفها.","bs":["ورقة الدكتور للدوا","prescription"],"src":"الوحدة 6 · Getting a Prescription"},{"k":"m","q":"The ___ prepared the medicine and explained how to take it.","qa":"الـ ___ جهّز الدوا وشرح إزاي يتاخد.","u":6,"o":["pharmacy","pharmacist","billing specialist","physician"],"oa":["صيدلية","صيدلي","أخصائي فواتير","طبيب"],"on":["","","",""],"a":1,"w":"الشخص اللي بيجهز الدوا = pharmacist، والمكان اللي بيبيع الدوا = pharmacy.","bs":["الشخص اللي بيجهز الدوا","pharmacist"],"src":"الوحدة 6 · Getting a Prescription"}],"c":{"m":100,"t":0,"x":0}}]</script>
+<script>var DATA = JSON.parse(document.getElementById('data').textContent);
+var VERSES=[
+ {t:'وَقُل رَّبِّ زِدْنِي عِلْمًا',r:'سورة طه: 114',a:['020114']},
+ {t:'يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ',r:'سورة المجادلة: 11',a:['058011']},
+ {t:'هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ',r:'سورة الزمر: 9',a:['039009']},
+ {t:'إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ',r:'سورة فاطر: 28',a:['035028']},
+ {t:'اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ',r:'سورة العلق: 1',a:['096001']},
+ {t:'يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ',r:'سورة البقرة: 153',a:['002153']},
+ {t:'وَبَشِّرِ الصَّابِرِينَ الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ',r:'سورة البقرة: 155-156',a:['002155','002156']},
+ {t:'فَإِنَّ مَعَ الْعُسْرِ يُسْرًا إِنَّ مَعَ الْعُسْرِ يُسْرًا',r:'سورة الشرح: 5-6',a:['094005','094006']},
+ {t:'وَمَن يَصْبِرْ وَيَغْفِرْ إِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ',r:'سورة الشورى: 43',a:['042043']},
+ {t:'إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ',r:'سورة الزمر: 10',a:['039010']},
+ {t:'وَاصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ',r:'سورة هود: 115',a:['011115']},
+ {t:'رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي',r:'سورة طه: 25-26',a:['020025','020026']}
+];
+function esc(s){return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+var AC=null, NOTES=[];
+var VKEY='mwq-verse';
+function nextVerse(){var i=0;try{i=parseInt(localStorage.getItem(VKEY)||'-1',10)}catch(e){} i=(i+1)%VERSES.length; try{localStorage.setItem(VKEY,String(i))}catch(e){} return VERSES[i]}
+var AYAH_BASE='https://everyayah.com/data/Minshawy_Murattal_128kbps/';
+var VAUD=null;
+function stopVerse(){try{if(VAUD){VAUD.pause();VAUD=null}}catch(e){}}
+function playVerse(v){
+ var btn=document.getElementById('vplay'); if(!btn) return;
+ var list=v.a||[]; if(!list.length){btn.textContent='مفيش تسجيل للسورة دي';return}
+ stopVerse(); var i=0; btn.disabled=true; btn.textContent='بيتشغّل…';
+ function fail(){btn.disabled=false;btn.textContent='مش قادر يشغّل الصوت'}
+ function step(){
+  if(i>=list.length){btn.disabled=false;btn.textContent='\u25b8 اسمعها بصوت المنشاوي';return}
+  var a=new Audio(AYAH_BASE+list[i]+'.mp3'); VAUD=a; i++;
+  a.onended=step; a.onerror=fail;
+  var p=a.play(); if(p&&p.catch) p.catch(fail);
+ }
+ step();
+}
+function buzz(kind){try{if(navigator.vibrate) navigator.vibrate(kind==='ok'?[35]:[70,60,90])}catch(e){}}
+function tone(kind){
+  try{
+    AC = AC || new (window.AudioContext||window.webkitAudioContext)();
+    if(AC.state==='suspended') AC.resume();
+    var seq = kind==='ok' ? [[523.25,0,0.16],[659.25,0.10,0.16],[783.99,0.21,0.24]]
+                          : [[196,0,0.26],[164.81,0.14,0.30]];
+    seq.forEach(function(p){
+      var o=AC.createOscillator(), g=AC.createGain(), t=AC.currentTime+p[1];
+      o.type='sine'; o.frequency.setValueAtTime(p[0],t);
+      g.gain.setValueAtTime(0.0001,t);
+      g.gain.exponentialRampToValueAtTime(p[2],t+0.03);
+      g.gain.exponentialRampToValueAtTime(0.0001,t+0.34);
+      o.connect(g); g.connect(AC.destination);
+      o.start(t); o.stop(t+0.36);
+      NOTES.push([kind,p[0],p[2]]);
+    });
+  }catch(e){}
+}
+function confetti(){
+  var c=document.createElement('div'); c.className='conf';
+  var cols=['#8ce3b7','#d8bd78','#a0edc5','#f3e7c4','#69c99c'], h='';
+  for(var k=0;k<22;k++){h+='<i style="left:'+Math.round(Math.random()*96)+'%;background:'+cols[k%cols.length]+';animation-delay:'+(Math.random()*0.35).toFixed(2)+'s;animation-duration:'+(0.9+Math.random()*0.7).toFixed(2)+'s"></i>';}
+  c.innerHTML=h; document.body.appendChild(c);
+  setTimeout(function(){ if(c.parentNode) c.parentNode.removeChild(c); }, 2200);
+}
+var TYPE={m:'اختيار من متعدد',t:'صح / غلط',x:'وصل'};
+var par=new URLSearchParams(location.search), n=parseInt(par.get('lec')||'1',10);
+var lec=DATA.filter(function(x){return x.n===n})[0];
+var box=document.getElementById('box');
+function stripSlide(t){ return (t||'').replace(/^سلايد\s*[0-9\u0660-\u0669]+\s*[:：]\s*/,'').trim(); }
+function refOf(it){ return it.p ? 'مكان الإجابة: سلايد '+it.p : (it.src ? it.src : 'من الفصل'); }
+function whyOf(it){ return stripSlide(it.w)||'راجع النقطة دي في المحاضرة'; }
+  function ansText(it){
+    if(it.k==='m') return it.o[it.a];
+    if(it.k==='t') return it.a===0?'صح':'غلط';
+    return '';
+  }
+  function bsOf(it){ return it.bs ? [it.bs[0], it.bs[1]||ansText(it)] : null; }
+if(!lec){
+  document.getElementById('ttl').textContent='English 3';
+  document.getElementById('sub').textContent='100 سؤال';
+  box.innerHTML=DATA.map(function(x){return '<a class="lcard" href="quiz.html?lec='+x.n+'" style="margin-bottom:9px"><span class="lnum">'+x.n+'</span><span class="ltitle"><b>'+esc(x.ar)+'</b><small>'+x.items.length+' سؤال · '+x.c.m+' اختيار · '+x.c.t+' صح/غلط · '+x.c.x+' وصل</small></span></a>'}).join('');
+} else {
+  document.getElementById('ttl').textContent='English 3 · Conversations Vocabulary';
+  document.getElementById('sub').innerHTML='100 سؤال · كلمات Chapter 2 · تصحيح فوري مع الشرح والبصمة';
+  var KEY='mwen3v-v1-'+lec.n+'-'+lec.items.length, S, resumed=false;
+  function fresh(){ return {i:0,right:0,wrong:[],pick:{},mt:{},q:lec.items.map(function(_,k){return k})}; }
+  function load(){
+    try{ var raw=localStorage.getItem(KEY);
+      if(raw){ var o=JSON.parse(raw); if(o&&typeof o.i==='number'){ S=o; S.mt=S.mt||{}; S.pick=S.pick||{}; if(!S.q||!S.q.length) S.q=lec.items.map(function(_,k){return k}); resumed=(o.i>0||Object.keys(S.pick).length>0); return; } }
+    }catch(e){}
+    S=fresh();
+  }
+  function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+  function clearState(){ try{ localStorage.removeItem(KEY); }catch(e){} S=fresh(); resumed=false; }
+  function total(){ return S.q.length; }
+  function nav(){
+    var it=lec.items[S.q[Math.min(S.i,total()-1)]];
+    return '<div class="qnav"><div class="qnrow"><span class="qn">سؤال <b>'+(Math.min(S.i,total()-1)+1)+'</b> من '+total()+'</span><span class="qn2">صح '+S.right+' · غلط '+S.wrong.length+'</span></div>'+
+      '<div class="qtype">'+TYPE[it.k]+'</div>'+
+      '<div class="qjump"><button class="jbtn" id="jprev"'+(S.i===0?' disabled':'')+'>→</button>'+
+      '<input id="jnum" type="number" min="1" max="'+total()+'" inputmode="numeric" placeholder="رقم السؤال" value="'+(Math.min(S.i,total()-1)+1)+'">'+
+      '<button class="jbtn go" id="jgo">روح</button>'+
+      '<button class="jbtn" id="jnext"'+(S.i>=total()-1?' disabled':'')+'>←</button></div></div>';
+  }
+  function bindNav(){
+    var pv=document.getElementById('jprev'), nx=document.getElementById('jnext'), go=document.getElementById('jgo'), num=document.getElementById('jnum');
+    if(pv) pv.addEventListener('click',function(){ if(S.i>0){ S.i--; save(); render(); } });
+    if(nx) nx.addEventListener('click',function(){ if(S.i<total()-1){ S.i++; save(); render(); } });
+    if(go) go.addEventListener('click',function(){ jump(parseInt(num.value,10)); });
+    if(num) num.addEventListener('keydown',function(e){ if(e.key==='Enter') jump(parseInt(num.value,10)); });
+  }
+  function jump(v){
+    if(!v||isNaN(v)) return;
+    S.i=Math.max(1,Math.min(total(),v))-1; save(); render(); window.scrollTo(0,0);
+  }
+  function trHead(){
+    return '<button class="trbtn" id="tr">اشرح وترجم</button>'+
+      '<div class="trnote hid" id="trnote">الترجمة تحت كل سطر. الإجابة والشرح بيظهروا بعد ما تجاوب.</div>';
+  }
+  function bindTr(){
+    var tr=document.getElementById('tr'); if(!tr) return;
+    tr.addEventListener('click',function(){
+      var on=!tr.classList.contains('on'); tr.classList.toggle('on',on);
+      tr.textContent = on?'اقفل الترجمة':'اشرح وترجم';
+      document.querySelectorAll('.oa').forEach(function(x){x.classList.toggle('hid',!on)});
+      var tn=document.getElementById('trnote'); if(tn) tn.classList.toggle('hid',!on);
+    });
+  }
+  function nextBtn(){
+    return '<div class="navrow"><button class="btn primary" id="nx">'+(S.i>=total()-1?'خلصت · شوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+  }
+  function bindNext(){
+    var nx=document.getElementById('nx');
+    if(nx) nx.addEventListener('click',function(){ S.i++; save(); render(); window.scrollTo(0,0); });
+  }
+  function fbHtml(it,ok,extraWrong){
+    var h='<b>'+(ok?'صح':'غلط')+'</b><span class="ref">'+esc(refOf(it))+'</span>';
+    if(!ok && extraWrong) h+='<span class="why2"><b>ليه اختيارك غلط</b>'+esc(extraWrong)+'</span>';
+    h+='<span class="why1"><b>ليه دي صح</b>'+esc(whyOf(it))+'</span>';
+    var bs=bsOf(it); if(bs){ h+='<span class="bsma"><span class="bk">بصمة: <bdi>'+esc(bs[0])+'</bdi> ←</span><span class="bsx">'+esc(bs[1])+'</span></span>'; }
+    return h;
+  }
+  function render(){
+    if(S.i>=total()){ result(); return; }
+    var it=lec.items[S.q[S.i]];
+    var banner=resumed?'<div class="resume">كملت من حيث وقفت · سؤال '+(S.i+1)+' من '+total()+' <button id="rst">ابدأ من الأول</button></div>':'';
+    var inner = it.k==='m'? cardMcq(it) : (it.k==='t'? cardTf(it) : cardMt(it));
+    box.innerHTML = banner + nav() + inner;
+    bindNav(); bindTr(); bindNext();
+    var rs=document.getElementById('rst'); if(rs) rs.addEventListener('click',function(){ clearState(); render(); window.scrollTo(0,0); });
+    if(it.k==='m') bindMcq(it); else if(it.k==='t') bindTf(it); else bindMt(it);
+  }
+  function cardMcq(it){
+    var picked=S.pick[S.i], answered=(picked!==undefined);
+    var h='<div class="qcard"><div class="qtext">'+esc(it.q)+'</div>'+
+      '<div class="qar" id="qar">'+esc(it.qa||'')+'</div>'+
+      '<div class="opts" id="opts">'+it.o.map(function(o,k){return '<button class="opt" data-k="'+k+'"><span class="k">'+'ABCD'[k]+'</span><span class="ot">'+esc(o)+'<span class="oa">'+esc((it.oa&&it.oa[k])||'')+'</span></span></button>'}).join('')+'</div>'+
+      '<div class="fb" id="fb"></div>'+nextBtn()+'</div>';
+    return h;
+  }
+  function bindMcq(it){
+    var picked=S.pick[S.i];
+    document.querySelectorAll('.opt').forEach(function(b){ b.addEventListener('click',function(){ pickMcq(it,+b.dataset.k); }); });
+    var tr=document.getElementById('tr');
+    if(tr) tr.addEventListener('click',function(){ document.getElementById('qar').classList.toggle('hid',!tr.classList.contains('on')); });
+    if(picked!==undefined) paintMcq(it,picked,false);
+  }
+  function paintMcq(it,picked,animate){
+    var ok=(picked===it.a);
+    document.querySelectorAll('.opt').forEach(function(b,idx){
+      b.disabled=true;
+      if(idx===it.a) b.classList.add('right');
+      if(idx===picked&&!ok) b.classList.add('wrong');
+    });
+    var note=(it.on&&it.on[picked])?String(it.on[picked]).trim():'';
+    var fb=document.getElementById('fb');
+    fb.className='fb show '+(ok?'ok':'no');
+    fb.innerHTML=fbHtml(it,ok,ok?'':(note||('«'+it.o[picked]+'» مش هي اللي بتوصف اللي السؤال بيسأل عنه، والإجابة اللي توصفه صح هي «'+it.o[it.a]+'».')));
+    if(animate){ tone(ok?'ok':'no'); buzz(ok?'ok':'no'); if(ok) confetti(); }
+  }
+  function pickMcq(it,k){
+    if(S.pick[S.i]!==undefined) return;
+    S.pick[S.i]=k;
+    if(k===it.a) S.right++; else S.wrong.push(S.i);
+    resumed=false; save(); paintMcq(it,k,true);
+  }
+  function cardTf(it){
+    var picked=S.pick[S.i], answered=(picked!==undefined);
+    return '<div class="qcard"><div class="qtext">'+esc(it.q)+'</div>'+
+      '<div class="qar" id="qar">'+esc(it.qa||'')+'</div>'+
+      '<div class="opts tf" id="opts"><button class="opt tfo" data-k="0"><span class="k">✓</span><span class="ot">صح</span></button>'+
+      '<button class="opt tfo" data-k="1"><span class="k">✕</span><span class="ot">غلط</span></button></div>'+
+      '<div class="fb" id="fb"></div>'+nextBtn()+'</div>';
+  }
+  function bindTf(it){
+    document.querySelectorAll('.tfo').forEach(function(b){ b.addEventListener('click',function(){ pickTf(it,+b.dataset.k); }); });
+    if(S.pick[S.i]!==undefined) paintTf(it,S.pick[S.i],false);
+  }
+  function paintTf(it,picked,animate){
+    var ok=(picked===it.a);
+    document.querySelectorAll('.tfo').forEach(function(b,idx){
+      b.disabled=true;
+      if(idx===it.a) b.classList.add('right');
+      if(idx===picked&&!ok) b.classList.add('wrong');
+    });
+    var fb=document.getElementById('fb');
+    fb.className='fb show '+(ok?'ok':'no');
+    fb.innerHTML=fbHtml(it,ok,ok?'':('الجملة دي '+(it.a===0?'صح':'غلط')+'، واللي إنت اخترته '+(picked===0?'صح':'غلط')+'.'));
+    if(animate){ tone(ok?'ok':'no'); buzz(ok?'ok':'no'); if(ok) confetti(); }
+  }
+  function pickTf(it,k){
+    if(S.pick[S.i]!==undefined) return;
+    S.pick[S.i]=k;
+    if(k===it.a) S.right++; else S.wrong.push(S.i);
+    resumed=false; save(); paintTf(it,k,true);
+  }
+  function mtState(){
+    var k=String(S.i);
+    if(!S.mt[k]) S.mt[k]={m:{},w:0,done:false,sel:null};
+    return S.mt[k];
+  }
+  function cardMt(it){
+    var st=mtState(), pairs=it.pairs, ro=it.ro;
+    var left=pairs.map(function(p,i){
+      var done=st.m[i]!==undefined;
+      return '<button class="mpair'+(done?' right':'')+(st.sel===i?' sel':'')+'" data-l="'+i+'"'+(done?' disabled':'')+'><span class="ot">'+esc(p[0])+'<span class="oa">'+esc(p[1])+'</span></span></button>';
+    }).join('');
+    var right=ro.map(function(ri){
+      var done=st.m[ri]!==undefined;
+      return '<button class="mpair'+(done?' right':'')+'" data-r="'+ri+'"'+(done?' disabled':'')+'><span class="ot">'+esc(pairs[ri][2])+'<span class="oa">'+esc(pairs[ri][3])+'</span></span></button>';
+    }).join('');
+    return '<div class="qcard">'+trHead()+'<div class="qtext mt">'+esc(it.title)+'</div>'+
+      '<div class="qar" id="qar">'+esc(it.title_ar||'')+'</div>'+
+      '<div class="mhint">دوس على اللي شمال وبعدين على اللي بيقابله يمين.</div>'+
+      '<div class="mwrap"><div class="mcol" id="ml">'+left+'</div><div class="mcol" id="mr">'+right+'</div></div>'+
+      '<div class="fb" id="fb"></div>'+nextBtn()+'</div>';
+  }
+  function bindMt(it){
+    var st=mtState();
+    document.querySelectorAll('[data-l]').forEach(function(b){ b.addEventListener('click',function(){
+      if(st.done) return;
+      st.sel=+b.dataset.l; save(); repaintSel();
+    }); });
+    document.querySelectorAll('[data-r]').forEach(function(b){ b.addEventListener('click',function(){
+      if(st.done||st.sel===null) return;
+      var l=st.sel, r=+b.dataset.r;
+      if(it.pairs[l][2]===it.pairs[r][2]){
+        st.m[r]=l; st.sel=null; save();
+        b.classList.add('right'); b.disabled=true;
+        var lb=document.querySelector('[data-l="'+l+'"]'); if(lb){lb.classList.add('right');lb.disabled=true;lb.classList.remove('sel');}
+        tone('ok');
+        if(Object.keys(st.m).length===it.pairs.length) finishMt(it);
+        else repaintSel();
+      } else {
+        st.w++; st.sel=null; save();
+        b.classList.add('wrong');
+        tone('no');
+        setTimeout(function(){ b.classList.remove('wrong'); }, 650);
+        repaintSel();
+      }
+    }); });
+    if(st.done) paintMt(it,false);
+  }
+  function repaintSel(){
+    var st=mtState();
+    document.querySelectorAll('[data-l]').forEach(function(b){ b.classList.toggle('sel', !b.disabled && st.sel===+b.dataset.l); });
+  }
+  function finishMt(it){
+    var st=mtState(); st.done=true;
+    var ok=(st.w===0);
+    if(ok) S.right++; else S.wrong.push(S.i);
+    resumed=false; save(); paintMt(it,true);
+  }
+  function paintMt(it,animate){
+    var st=mtState(), ok=(st.w===0);
+    var fb=document.getElementById('fb');
+    if(!fb) return;
+    fb.className='fb show '+(ok?'ok':'no');
+    fb.innerHTML='<b>'+(ok?'صح':'خلصتها بعد '+st.w+' محاولة غلط')+'</b><span class="ref">'+esc(refOf(it))+'</span>'+
+      '<span class="why1"><b>ليه دي صح</b>'+esc(whyOf(it))+'</span>';
+    if(animate){ tone(ok?'ok':'no'); buzz(ok?'ok':'no'); if(ok) confetti(); }
+  }
+  function result(){
+    var T=total(), pct=Math.round(S.right/T*100), v=nextVerse();
+    var wq=S.wrong.map(function(ix){ return {ix:ix, it:lec.items[S.q[ix]]}; });
+    box.innerHTML = nav() + '<div class="qcard"><div class="rbig">'+pct+'%</div><div class="rsub">'+S.right+' صح من '+T+'</div>'+
+      (wq.length?'<div class="rsec">نقاط ضعفك · '+wq.length+'</div>'+wq.map(function(o){
+        var it=o.it;
+        if(it.k==='m') return '<div class="nrow"><div class="ty">اختيار من متعدد</div><div class="en">'+esc(it.q)+'</div><div class="arlbl">الإجابة</div><div class="ansl">'+'ABCD'[it.a]+' · '+esc(it.o[it.a])+'</div>'+(it.p?'<div class="arlbl">سلايد '+it.p+'</div>':'')+'</div>';
+        if(it.k==='t') return '<div class="nrow"><div class="ty">صح / غلط</div><div class="en">'+esc(it.q)+'</div><div class="arlbl">الإجابة</div><div class="ansl">'+(it.a===0?'صح':'غلط')+'</div>'+(it.p?'<div class="arlbl">سلايد '+it.p+'</div>':'')+'</div>';
+        return '<div class="nrow"><div class="ty">وصل</div><div class="en">'+esc(it.title)+'</div><div class="arlbl">الأزواج الصح</div>'+it.pairs.map(function(p){return '<div class="ansl">'+esc(p[0])+' = '+esc(p[2])+'</div>'}).join('')+(it.p?'<div class="arlbl">سلايد '+it.p+'</div>':'')+'</div>';
+      }).join(''):'<div class="rsec">مفيش غلط</div>')+
+      '<div class="qrow" style="margin-top:14px">'+(wq.length?'<button class="btn primary" id="onlywrong">افتح الغلط بس ('+wq.length+')</button>':'')+'<button class="btn" id="again">أعد الأسئلة</button></div>'+
+      '<div class="qrow"><a class="btn" href="index.html">رجوع للرئيسية</a></div></div>'+
+      '<div class="verse"><div class="vt">'+v.t+'</div><div class="vr">'+v.r+'</div><div class="vs">صدقة على روح بابا حبيبي</div><button class="vplay" id="vplay" type="button">\u25b8 اسمعها بصوت المنشاوي</button></div>';
+    bindNav();
+    var vp=document.getElementById('vplay'); if(vp) vp.onclick=function(){ playVerse(v) };
+    var ow=document.getElementById('onlywrong');
+    if(ow) ow.addEventListener('click',function(){ stopVerse(); S={i:0,right:0,wrong:[],pick:{},mt:{},q:S.wrong.slice()}; save(); render(); window.scrollTo(0,0); });
+    document.getElementById('again').addEventListener('click',function(){ stopVerse(); clearState(); render(); window.scrollTo(0,0); });
+    window.scrollTo(0,0);
+  }
+  load();
+  render();
+}
+</script>
+<div class="foot">MW Nursing Academy · English 3<br>الكلمات من Chapter 2 · English Conversations for Nurses، والشرح والبصمة إعداد إضافي للمراجعة.</div>
+</body>
+</html>
