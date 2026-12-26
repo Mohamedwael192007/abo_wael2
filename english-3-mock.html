@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071c19">
+<title>امتحان شامل · ٤٠ سؤال · ٨٠ درجة</title>
+<meta name="description" content="امتحان English 3 الشامل: ٤٠ سؤال، كل سؤال درجتين من ٨٠، تصحيح فوري وشرح وترجمة وبصمة لكل سؤال.">
+<style>
+html{background:#071c19}
+:root{--bg:#071c19;--text:#effaf5;--muted:#a7c2b7;--line:rgba(210,255,235,.14);--glass:rgba(255,255,255,.055);--mint:#8ce3b7;--gold:#d8bd78;--red:#ff9b9b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{display:flex;flex-direction:column;margin:0;background:radial-gradient(ellipse at 80% 0%,#17483a 0,transparent 42%),linear-gradient(160deg,#071c19,#09251f 55%,#061613);color:var(--text);font-family:'Cairo','Noto Sans Arabic','Noto Kufi Arabic',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;min-height:100vh;line-height:1.7;font-size:15px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:9px 13px;background:rgba(7,28,25,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:9px;flex:1;min-width:0}
+.bmark{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;font-weight:800;font-size:14px;letter-spacing:-.5px}
+.brand b{display:block;font-size:12.5px;line-height:1.15}
+.brand small{display:block;font-size:7.5px;letter-spacing:1.8px;color:var(--gold)}
+.hud{display:flex;gap:7px;align-items:center}
+.hud div{background:var(--glass);border:1px solid var(--line);border-radius:11px;padding:4px 9px;text-align:center;min-width:52px}
+.hud b{display:block;font-size:12.5px;color:var(--mint);line-height:1.3;white-space:nowrap}
+.hud div{padding:4px 10px}
+.hud span{display:block;font-size:8.5px;color:var(--muted)}
+.pbar{height:3px;background:rgba(255,255,255,.07)}
+.pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4aa980,#a0edc5);transition:width .3s}
+.wrap{width:min(680px,100% - 22px);margin:0 auto;padding:14px 0 20px;flex:1}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:12px 13px 13px}
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+.chip{font-size:10px;font-weight:700;color:var(--gold);border:1px solid rgba(216,189,120,.4);background:rgba(216,189,120,.1);border-radius:9px;padding:2px 8px}
+.qidx{font-size:10.5px;color:var(--muted)}
+.stem{direction:ltr;text-align:left;font-size:17px;font-weight:700;line-height:1.42;letter-spacing:-.2px;margin:2px 0 11px;unicode-bidi:isolate}
+.opt{display:flex;align-items:center;gap:10px;width:100%;text-align:right;background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:13px;padding:9px 11px;margin-bottom:7px;transition:background .15s,border-color .15s}
+.opt:last-child{margin-bottom:0}
+.opt .lt{flex:0 0 25px;height:25px;border-radius:8px;display:grid;place-items:center;background:rgba(140,227,183,.13);color:var(--mint);font-weight:800;font-size:11.5px}
+.opt .ot{flex:1;direction:ltr;text-align:left;unicode-bidi:isolate;font-size:14px;line-height:1.35}
+.opt .mk{flex:0 0 auto;font-size:14px;font-weight:800}
+.opt.correct{border-color:rgba(140,227,183,.65);background:rgba(140,227,183,.13)}
+.opt.correct .lt{background:rgba(140,227,183,.3)}
+.opt.wrong{border-color:rgba(255,140,140,.6);background:rgba(255,110,110,.11)}
+.opt.wrong .lt{background:rgba(255,140,140,.25);color:#ffd0d0}
+.opt:disabled{opacity:1}
+.fb{border-radius:14px;padding:9px 11px;margin-top:8px;font-size:13px;line-height:1.8}
+.fb.bad{border:1px solid rgba(255,140,140,.35);background:rgba(255,110,110,.08)}
+.fb.good{border:1px solid rgba(140,227,183,.35);background:rgba(140,227,183,.08)}
+.fb.note{border:1px dashed rgba(216,189,120,.5);background:rgba(216,189,120,.07)}
+.fb h4{margin:0 0 3px;font-size:11.5px;font-weight:800;letter-spacing:.2px}
+.fb.bad h4{color:#ffbcbc}.fb.good h4{color:var(--mint)}.fb.note h4{color:var(--gold)}
+.fb p{margin:0}
+.row{display:flex;gap:8px;margin-top:9px}
+.btn{flex:1;border-radius:13px;padding:11px 10px;font-size:13px;font-weight:800;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--text)}
+.btn.on{border-color:rgba(140,227,183,.55);background:rgba(140,227,183,.13);color:var(--mint)}
+.btn.primary{background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;border:0;font-size:14px}
+.panel{margin-top:8px;border:1px solid var(--line);background:rgba(0,0,0,.18);border-radius:14px;padding:10px 11px;font-size:13px;line-height:1.85}
+.panel .pt{font-size:10.5px;font-weight:800;color:var(--gold);margin-bottom:5px;letter-spacing:.3px}
+.tr{margin-bottom:4px;padding-right:2px}
+.tr b{display:inline-block;min-width:16px;color:var(--gold);font-size:11.5px;font-weight:800;margin-left:6px}
+.hint{color:var(--muted);font-size:11.5px;text-align:center;margin-top:13px;line-height:1.9;opacity:.9}
+.panel.gold{border-color:rgba(216,189,120,.4);background:rgba(216,189,120,.09)}
+.bsline{font-size:14px;font-weight:700;color:#f3e7c4}
+.bsline em{font-style:normal;color:var(--gold);font-weight:800}
+.done{text-align:center}
+.big{font-size:52px;font-weight:800;line-height:1;color:var(--mint);letter-spacing:-2px}
+.big span{font-size:19px;color:var(--muted);letter-spacing:0;font-weight:700}
+.dmsg{margin:9px 0 3px;font-size:14px}
+.dsub{color:var(--muted);font-size:12px;margin:0 0 14px}
+.verse{margin-top:16px;border:1px solid rgba(216,189,120,.4);background:linear-gradient(160deg,rgba(216,189,120,.14),rgba(255,255,255,.03));border-radius:16px;padding:15px;text-align:center}
+.verse .vt{font-size:16px;font-weight:700;color:#f3e7c4;line-height:1.95}
+.verse .vr{font-size:11px;color:var(--gold);margin-top:7px}
+.verse .vs{font-size:11px;color:var(--muted);margin-top:5px}
+.verse .vplay{display:inline-block;margin-top:11px;padding:8px 15px;border-radius:11px;border:1px solid rgba(216,189,120,.55);background:rgba(216,189,120,.12);color:#f0dca6;font-size:12px;font-weight:800}
+.verse .vplay:disabled{opacity:.65}
+.home{display:block;text-align:center;margin-top:13px;font-size:12px;color:var(--muted);text-decoration:none;border-bottom:1px dashed rgba(210,255,235,.25);padding-bottom:2px;width:fit-content;margin-left:auto;margin-right:auto}
+.foot{text-align:center;color:var(--muted);font-size:10.5px;padding:12px 0 14px;border-top:1px solid var(--line)}
+
+.hbtn{flex:0 0 auto;width:35px;height:35px;border-radius:11px;display:grid;place-items:center;border:1px solid var(--line);background:var(--glass);color:var(--mint);font-size:17px;text-decoration:none;line-height:1}
+.hbtn:active{background:rgba(140,227,183,.14)}
+.row .btn.back{flex:0 0 94px;color:var(--muted);font-size:12.5px}
+.btn:disabled{opacity:.38}
+.chip.set{color:#bfe9d4;border-color:rgba(140,227,183,.35);background:rgba(140,227,183,.09)}
+.mstem{font-size:14px;font-weight:700;line-height:1.5;margin:2px 0 10px;direction:ltr;text-align:left}
+.mstem .msa{display:block;direction:rtl;text-align:right;font-size:12px;color:var(--muted);font-weight:600;margin-top:4px;line-height:1.7}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;direction:ltr}
+.mcol{display:flex;flex-direction:column;gap:7px}
+.mitem{flex:1;border:1px solid var(--line);background:rgba(255,255,255,.045);border-radius:12px;padding:8px 9px;font-size:12px;line-height:1.35;text-align:left;direction:ltr;unicode-bidi:isolate;transition:background .15s,border-color .15s}
+.mitem.sel{border-color:rgba(216,189,120,.7);background:rgba(216,189,120,.14)}
+.mitem.ok{border-color:rgba(140,227,183,.8);background:rgba(140,227,183,.2);color:#dcfaec}
+.mitem.ok::after{content:"✓";float:right;color:#8ce3b7;font-weight:800;margin-left:6px}
+.mitem.bad{border-color:rgba(255,140,140,.75);background:rgba(255,110,110,.14)}
+.mitem .mar{display:block;direction:rtl;text-align:right;font-size:10.5px;color:var(--muted);margin-top:3px;line-height:1.6}
+.mitem:disabled{opacity:1}
+.mstat{margin-top:9px;font-size:11px;color:var(--muted);text-align:center;line-height:1.7}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="brand"><div class="bmark">MW</div><div><b>محمد وائل</b><small>ENGLISH 3 · MOCK · 40 Q</small></div></div>
+ <div class="hud"><div><b id="scnum">0</b><span>درجة</span></div><div><b id="pnum" dir="ltr">1 / 40</b><span>سؤال</span></div></div>
+ <a class="hbtn" href="index.html" aria-label="الرئيسية" title="الرئيسية">&#8962;</a>
+</header>
+<div class="pbar"><i id="pfill"></i></div>
+<main class="wrap" id="app"></main>
+<div class="foot">محمد وائل فؤاد حلمي · 01033567285</div>
+<script id="data" type="application/json">[{"st": "Medical Vocabulary · كتاب", "s": "A sign that appears at the very beginning of a disease is ______.", "sa": "علامة بتظهر في أول المرض خالص تكون ______.", "o": ["incipient", "acute", "latent", "persistent"], "oa": ["بادئ/مبكر", "حاد", "كامن", "مستمر"], "a": 0, "w": "incipient = بادئ في أول المرض (incipient diabetes)، و latent = كامن مستتر.", "x": {"C": "latent معناها كامن مش باين أصلًا، مش بداية ظاهرة.", "D": "persistent معناها مستمر فترة طويلة، مش بداية.", "B": "acute بتوصف الشدة (حاد) مش البداية."}, "bs": ["بداية المرض", "incipient"], "nt": "", "n": 1}, {"st": "Linking Words · روابط", "s": "Which sentence is most appropriate in formal academic writing?", "sa": "إيه الجملة الأنسب في الكتابة الأكاديمية الرسمية؟", "o": ["The intervention improved motivation. And stuff like that.", "The intervention improved motivation. Furthermore, students demonstrated greater engagement.", "The intervention improved motivation. Plus, students enjoyed it.", "The intervention improved motivation. What’s more, students enjoyed it."], "oa": ["التدخل حسّن الدافعية. And stuff like that.", "التدخل حسّن الدافعية. Furthermore، الطلبة أظهروا تفاعل أكبر.", "التدخل حسّن الدافعية. Plus، الطلبة حبوه.", "التدخل حسّن الدافعية. What’s more، الطلبة حبوه."], "a": 1, "w": "furthermore رسمية ومناسبة للأكاديمي، أما plus و what’s more و and stuff like that فعامية.", "x": {"C": "plus عامية ومش مناسبة للكتابة الأكاديمية.", "D": "what's more عامية نسبيًا.", "A": "and stuff like that عامية جدًا ومش مناسبة خالص."}, "bs": ["رسمي أكاديمي", "B"], "nt": "", "n": 2}, {"st": "Giving Reasons · تعليل", "s": "_______ the poor road conditions, the journey took longer than expected.", "sa": "بسبب حالة الطريق الوحشة، الرحلة خدت وقت أطول من المتوقع.", "o": ["For", "Because", "Due to", "Since"], "oa": ["لأن (رسمي)", "لأن", "بسبب", "بما إن"], "a": 2, "w": "بعدها اسم (the poor road conditions) ← Due to.", "x": {"D": "Since لازم بعدها جملة كاملة.", "A": "For بحاجة لجملة كاملة.", "B": "Because لازم بعدها فاعل وفعل."}, "bs": ["اسم في أول الجملة", "Due to"], "nt": "", "n": 3}, {"st": "Conversations · كلمات", "s": "\"to refill\" means:", "sa": "«to refill» معناها:", "o": ["placed on the skin", "under the tongue", "to make easier, to relieve", "to provide medicine again based on a prescription"], "oa": ["بيتحط على الجلد", "تحت اللسان", "يخفف الألم أو العَرَض", "تصرف الدوا تاني بناءً على الروشتة"], "a": 3, "w": "to refill = يعيد صرف الدوا، يعني تصرف الدوا تاني بناءً على الروشتة. الباقي: to alleviate = يخفف، sublingual = تحت اللسان، topical = موضعي على الجلد.", "x": {"B": "sublingual = تحت اللسان، دي طريقة أخذ الدوا مش إعادة صرفه.", "C": "to alleviate = يخفف الوجع.", "A": "topical = بيتحط على الجلد."}, "bs": ["يعيد صرف الدوا", "to refill"], "nt": "", "n": 4}, {"st": "Future Forms · مستقبل", "s": "I promise I _______ tell anyone your secret.", "sa": "أوعدك مش هقول سرك لحد.", "o": ["won’t", "am not telling", "am not going to", "don’t"], "oa": ["مش هقول", "مش بقول (دلوقتي)", "مش ناوي أقول", "مش بقول"], "a": 0, "w": "وعد صريح بـ I promise ← will (won’t).", "x": {"C": "مش نية، ده وعد لحظي في نفس الجملة، والوعد بياخد will.", "B": "المضارع المستمر معناه إنك مش بتقول السر دلوقتي، وده مش وعد بالمستقبل.", "D": "مضارع بسيط، ومش بيدي وعد."}, "bs": ["وعد", "won’t"], "nt": "", "n": 5}, {"st": "Linking Words · روابط", "s": "The school offers three foreign languages, _____ French, German, and Spanish.", "sa": "المدرسة بتقدّم تلات لغات أجنبية، _____ الفرنساوي والألماني والإسباني.", "o": ["although", "namely", "whereas", "such as"], "oa": ["رغم إن", "أي بالتحديد", "بينما", "زي"], "a": 1, "w": "التلات لغات كلهم مذكورين، فبنستخدم namely مش such as.", "x": {"D": "بتدي بعض الأمثلة مش كلهم.", "A": "للتعارض.", "C": "للمقارنة بين جملتين."}, "bs": ["كل العناصر", "namely"], "nt": "", "n": 6}, {"st": "Future Forms · مستقبل", "s": "“I forgot to send the email.” “I _______ send it for you.”", "sa": "«نسيت أبعت الإيميل». «أنا هبعته لك».", "o": ["am going to", "send", "will", "am sending"], "oa": ["هبعته", "أبعته", "هبعته", "ببعته"], "a": 2, "w": "قرار لحظي بعد كلامه ← will.", "x": {"A": "be going to لنية سابقة، والقرار اتاخد دلوقتي.", "D": "المضارع المستمر معناه إنك بتبعته دلوقتي فعلًا.", "B": "مضارع بسيط، ومش بيدي قرار في اللحظة."}, "bs": ["قرار لحظي", "will"], "nt": "", "n": 7}, {"st": "Medical Vocabulary · كتاب", "s": "Which prefix makes the opposite of 'legal'?", "sa": "أنهي بادئة بتعمل عكس legal؟", "o": ["in-", "ir-", "im-", "il-"], "oa": ["in-", "ir-", "im-", "il-"], "a": 3, "w": "il- قبل l: legal ← illegal، literate ← illiterate.", "x": {"C": "im- قبل p/b/m: pure ← impure، mature ← immature.", "A": "in- هي العامة (active ← inactive)، بس legal بتضاعف الـ l فتبقى il-.", "B": "ir- قبل r: regular ← irregular."}, "bs": ["l ← il-", "illegal"], "nt": "", "n": 8}, {"st": "Medical Vocabulary · كتاب", "s": "The noun of the verb 'obstruct' is ______.", "sa": "اسم الفعل obstruct هو ______.", "o": ["obstruction", "obstructs", "obstructing", "obstructive"], "oa": ["انسداد (اسم)", "بيعيق (فعل)", "بيعيق (فعل + ing)", "انسدادي (صفة)"], "a": 0, "w": "obstruct ← obstruction بلاحقة -tion، زي infect ← infection و operate ← operation.", "x": {"D": "obstructive صفة بـ -ive مش اسم.", "C": "obstructing صيغة ing، مش الاسم اللي الورقة بتطلبه.", "B": "obstructs فعل مضارع مع he/she/it."}, "bs": ["-tion = اسم", "obstruction"], "nt": "", "n": 9}, {"ty": "m", "st": "توصيل · Linking Words", "s": "Match each connector with its job.", "sa": "وصّل كل رابط بوظيفته.", "pr": [["In addition", "adds a further point", "كمان نقطة", "بيضيف نقطة كمان"], ["However", "introduces contrast", "لكن / مع ذلك", "بيعمل تعارض بين الفكرتين"], ["Such as", "introduces some examples, not necessarily all", "زي / على سبيل المثال", "بيدي أمثلة، مش بالضروري كل الحالات"], ["In conclusion", "introduces a summary", "في الختام", "بيفتح الخلاصة"], ["Namely", "names all the items referred to", "بالتحديد", "بيسمّي كل العناصر المقصودة"]], "ord": [2, 1, 3, 0, 4], "w": "كل رابط وله شغلة واحدة: in addition بتزيد، however بتعارض، such as بتدي أمثلة مش كل الحالات، in conclusion بتخلص، namely بتعدّ العناصر كلها.", "bs": ["شغلة كل رابط", "التوصيل"], "n": 10}, {"st": "Medical Vocabulary · كتاب", "s": "The doctor _______ a drug to the patient.", "sa": "الدكتور _______ دوا للمريض.", "o": ["detects", "eases", "administers", "arranges"], "oa": ["يكتشف", "يخفّف", "يعطي", "يرتّب"], "a": 2, "w": "administer a drug = يعطي دواء (الورقة: doctor administers a drug).", "x": {"D": "arrange بتاخد appointment: arrange an appointment.", "A": "detect بتاخد improvement: detect an improvement.", "B": "ease بتاخد pain: ease the pain."}, "bs": ["فعل + دواء", "administer"], "nt": "", "n": 11}, {"st": "Medical Vocabulary · كتاب", "s": "Which instrument is a tube with a plunger, for forcing contents out or sucking liquid in?", "sa": "أنهي أداة: أنبوبة فيها مكبس بتدفع المحتوى برة أو تشفط سائل؟", "o": ["pipette", "drain", "catheter", "syringe"], "oa": ["ماصة", "أنبوبة تصريف", "قسطرة", "سرنجة"], "a": 3, "w": "syringe = سرنجة، فيها مكبس (plunger) بتدفع أو تشفط.", "x": {"C": "catheter أنبوبة بتدخل الجسم في ممر طبيعي، وملهاش مكبس.", "A": "pipette ماصة زجاج رفيعة بتاخد عينة سائل وتقيسها، مش بتدفع.", "B": "drain أنبوبة لتصريف السائل، مش بتشفط بمكبس."}, "bs": ["مكبس = سرنجة", "syringe"], "nt": "", "n": 12}, {"st": "Linking Words · روابط", "s": "Which expression introduces only some examples, rather than necessarily all the examples?", "sa": "إيه التعبير اللي بيدخل بعض الأمثلة بس، مش كلها؟", "o": ["Such as", "Namely", "In conclusion", "The latter"], "oa": ["Such as", "Namely", "In conclusion", "The latter"], "a": 0, "w": "such as بيدخل أمثلة على سبيل المثال لا الحصر، أما namely فبيعدّد المجموعة كلها.", "x": {"B": "بتعدد كل عناصر المجموعة، مش بعضها.", "C": "للخلاصة.", "D": "بتشير لآخر حاجة اتذكرت، مش بتدي أمثلة."}, "bs": ["بعض الأمثلة", "Such as"], "nt": "", "n": 13}, {"st": "Conversations · كلمات", "s": "\"sublingual\" means:", "sa": "«sublingual» معناها:", "o": ["placed on the skin", "under the tongue", "how often something is done", "order from a doctor for medicine"], "oa": ["بيتحط على الجلد", "تحت اللسان", "كل قد إيه الحاجة بتتعمل", "طلب من الدكتور لدوا"], "a": 1, "w": "sublingual = تحت اللسان، يعني تحت اللسان. الباقي: prescription = روشتة، frequency = عدد المرات، topical = موضعي على الجلد.", "x": {"D": "prescription = روشتة، طلب الدكتور للدوا.", "A": "topical = بيتحط على الجلد.", "C": "frequency = كل قد إيه الحاجة بتتعمل."}, "bs": ["تحت اللسان", "sublingual"], "nt": "", "n": 14}, {"st": "Future Forms · مستقبل", "s": "“The phone is ringing.” “I _______ answer it.”", "sa": "«التليفون بيرن». «أنا هرد عليه».", "o": ["am answering", "answer", "will", "am going to"], "oa": ["برد عليه (دلوقتي)", "برد عليه", "هرد عليه", "هرد عليه"], "a": 2, "w": "قرار لحظي في نفس الثانية ← will.", "x": {"D": "be going to لنية اتقررت قبل الكلام، مش لقرار لحظي.", "A": "المضارع المستمر معناه إنك بترد فعلًا دلوقتي، والجملة رد على رنة.", "B": "مضارع بسيط، ومش بيوصف قرار في اللحظة."}, "bs": ["قرار لحظي", "will"], "nt": "", "n": 15}, {"st": "Medical Vocabulary · كتاب", "s": "Which one word links all four: metacarpal · graft · cancellous · marrow?", "sa": "أنهي كلمة واحدة تربط: metacarpal · graft · cancellous · marrow؟", "o": ["muscle", "nerve", "joint", "bone"], "oa": ["العضلة", "العصب", "المفصل", "العظم"], "a": 3, "w": "bone: metacarpal bone (عظمة المشط) · bone graft (ترقيع عظم) · cancellous bone (عظم إسفنجي) · bone marrow (نخاع العظم).", "x": {"A": "muscle بتعمل cardiac muscle و muscle spasm، ومفيش metacarpal muscle.", "C": "joint بتعمل joint pain، ومفيش cancellous joint.", "B": "nerve مش في التمرين، ومفيش marrow nerve."}, "bs": ["حوالين العظم", "bone"], "nt": "", "n": 16}, {"st": "Linking Words · روابط", "s": "Which word is used to contrast two people or things and is typically followed by a noun phrase?", "sa": "إيه الكلمة اللي بتقارن بين شخصين أو حاجتين وبيجي بعدها اسم؟", "o": ["Unlike", "Finally", "Namely", "Moreover"], "oa": ["على عكس", "أخيرًا", "أي بالتحديد", "علاوة على ذلك"], "a": 0, "w": "unlike بيجي بعدها اسم أو عبارة اسمية زي unlike my brother.", "x": {"D": "للإضافة.", "B": "لآخر نقطة في سلسلة.", "C": "لتعداد عناصر مجموعة معيّنة."}, "bs": ["على عكس + اسم", "Unlike"], "nt": "", "n": 17}, {"st": "Medical Vocabulary · كتاب", "s": "Which one word links all four: ciliary · foreign · temperature · fat?", "sa": "أنهي كلمة واحدة تربط الأربعة: ciliary · foreign · temperature · fat؟", "o": ["cell", "body", "bone", "tissue"], "oa": ["الخلية", "الجسم", "العظم", "النسيج"], "a": 1, "w": "body: ciliary body (الجسم الهدبي) · foreign body (جسم غريب) · body temperature (حرارة الجسم) · body fat (دهون الجسم).", "x": {"A": "cell بتعمل cell membrane و blood cell، ومفيش cell temperature.", "C": "bone بتعمل bone marrow و bone graft، ومفيش bone temperature.", "D": "tissue مش من كلمات التمرين، ومفيش tissue temperature بالمصطلح ده."}, "bs": ["أربع كلمات حوالين الجسم", "body"], "nt": "", "n": 18}, {"st": "Giving Reasons · تعليل", "s": "_______ she was feeling tired, she went to bed early.", "sa": "بما إنها كانت تعبانة، نامت بدري.", "o": ["Because of", "Owing to", "Since", "Due to"], "oa": ["بسبب", "بسبب", "بما إن", "بسبب"], "a": 2, "w": "في أول الجملة وبعدها جملة كاملة ← Since.", "x": {"B": "Owing to بياخد اسم مش جملة.", "A": "Because of بياخد اسم مش جملة.", "D": "Due to بياخد اسم مش جملة."}, "bs": ["أول الجملة + جملة", "Since"], "nt": "", "n": 19}, {"st": "Conversations · كلمات", "s": "What does \"to pencil someone in\" mean?", "sa": "يعني إيه «to pencil someone in»؟", "o": ["(noun) a form of insurance in the US for people over 65", "(noun) a person who processes charges to insurance companies", "similar to an emergency room, but for everyday problems", "to schedule an appointment"], "oa": ["تأمين أمريكي للناس فوق 65 سنة", "الشخص اللي بيجهز الفواتير لشركات التأمين", "زي الطوارئ بس للمشاكل اليومية", "إنك تحجز ميعاد لشخص"], "a": 3, "w": "to pencil someone in = يحجز لحد ميعاد، يعني إنك تحجز ميعاد لشخص. الباقي: medical billing specialist = أخصائي فواتير طبية، Medicare = ميديكير، urgent care = رعاية عاجلة.", "x": {"C": "دي معنى urgent care (رعاية عاجلة).", "A": "دي Medicare، تأمين أمريكي لكبار السن.", "B": "دي medical billing specialist، أخصائي فواتير."}, "bs": ["يحجز لحد ميعاد", "to pencil someone in"], "nt": "", "n": 20}, {"st": "Conversations · كلمات", "s": "She sleeps nine hours but still has ___ and no energy all day.", "sa": "بتنام تسع ساعات وبرضه عندها ___ وطاقة قليلة طول اليوم.", "o": ["fatigue", "a headache", "indigestion", "a slight fever"], "oa": ["إجهاد وتعب عام", "صداع", "عُسر هضم", "حُمّى خفيفة"], "a": 0, "w": "تعب عام وطاقة قليلة = fatigue، ولو كانت ضعف عضلي تحديدًا فهي weakness.", "x": {"C": "indigestion عُسر هضم في المعدة، مش تعب عام.", "D": "slight fever حُمّى خفيفة، ومفيش كلام عن حرارة هنا.", "B": "headache صداع، والسطر بيتكلم عن طاقة قليلة مش وجع في الدماغ."}, "bs": ["تعب عام وطاقة قليلة", "fatigue"], "nt": "", "n": 21}, {"st": "Irregular Verbs · أفعال شاذة", "s": "Which group contains verbs with identical past simple and past participle forms?", "sa": "إيه المجموعة اللي الماضي والتالت فيها زي بعض؟", "o": ["Write, take, break", "Keep, feel, sell", "Go, do, see", "Buy, teach, bring"], "oa": ["Write, take, break", "Keep, feel, sell", "Go, do, see", "Buy, teach, bring"], "a": 1, "w": "كل الأفعال دي ماضيها = تصريفها التالت (kept/kept، felt/felt، sold/sold) زي كمان buy و teach و bring في الاختيار C، والمفتاح الرسمي للورقة بيختار D.", "x": {"C": "go – went – gone و do – did – done و see – saw – seen، كلهم التالت مختلف.", "A": "write – wrote – written و take – took – taken و break – broke – broken، التالت مختلف.", "D": "buy – bought – bought و teach – taught – taught و bring – brought – brought، ودي كمان ماضيها = تصريفها التالت، فالسؤال ده متعتبرهوش مقياس."}, "bs": ["الماضي = التالت", "Keep, feel, sell"], "nt": "خد بالك: السؤال ده فيه لبس: الاختيار C كمان بيحقق الشرط (bought/bought، taught/taught، brought/brought). الإجابة الرسمية D، لكن لو شفت C في الامتحان فهو صح برضه، فمتعتبرهوش مقياس.", "n": 22}, {"ty": "m", "st": "توصيل · Conversations", "s": "Match each word with its meaning.", "sa": "وصّل كل كلمة بمعناها.", "pr": [["a slot", "an available time to make an appointment", "ميعاد فاضي", "وقت متاح تعمل فيه حجز"], ["co-payment", "partial payment of your medical bill", "مشاركة في الدفع", "جزء من فاتورة العلاج المريض بيدفعه"], ["urgent care", "similar to an emergency room, but for everyday problems", "رعاية عاجلة", "زي الطوارئ بس للمشاكل اليومية"], ["insurance provider", "a company that insures people for their health care needs", "شركة تأمين", "شركة بتأمّن الناس على احتياجاتهم الصحية"], ["physical examination", "a yearly check-up to see if everything is okay", "فحص شامل", "كشف سنوي للتأكد إن كل حاجة تمام"]], "ord": [3, 4, 1, 0, 2], "w": "كل كلمة وليها معناها في العيادة: slot ميعاد فاضي، co-pay الجزء اللي المريض بيدفعه، urgent care طوارئ خفيفة، insurance provider شركة التأمين، physical الكشف السنوي.", "bs": ["كلمة العيادة", "التوصيل"], "n": 23}, {"st": "Future Forms · مستقبل", "s": "Look at those dark clouds! It _______ rain.", "sa": "بص على السحاب الأسود ده! الدنيا هتمطر.", "o": ["is raining", "will", "rains", "is going to"], "oa": ["بتمطر (دلوقتي)", "هتمطر", "بتمطر (كل يوم)", "هتمطر"], "a": 3, "w": "فيه دليل قدام عينك (سحاب أسود) ← be going to للتوقع المبني على دليل حاضر.", "x": {"B": "will للتوقع من غير دليل، وهنا الدليل ظاهر.", "A": "دي حاجة بتحصل دلوقتي بالظبط، مش توقع.", "C": "مضارع بسيط لعادة متكررة، ومفيش عادة هنا."}, "bs": ["دليل قدام عينك", "is going to"], "nt": "", "n": 24}, {"st": "Conversations · كلمات", "s": "\"superficial\" means:", "sa": "«superficial» معناها:", "o": ["shallow; not deep", "an imaging procedure that allows a dentist to see a patient's bones/teeth", "to use a special tool to remove bacteria from a cavity in order to prepare it for filling and prevent more decay", "rotting of the teeth"], "oa": ["مش عميق، على السطح", "أشعة بتخلي الدكتور يشوف العضم والأسنان", "يستخدم أداة خاصة يشيل البكتيريا من التسوس قبل الحشو", "تعفن الضرس"], "a": 0, "w": "superficial = سطحي، يعني مش عميق، على السطح. الباقي: to drill = يحفر الضرس، X-rays = أشعة سينية، tooth decay = تسوس الأسنان.", "x": {"C": "دي معنى to drill (يحفر الضرس).", "B": "دي X-rays، الأشعة.", "D": "دي tooth decay، تسوس الأسنان."}, "bs": ["سطحي", "superficial"], "nt": "", "n": 25}, {"st": "Linking Words · روابط", "s": "Which expression is followed by a noun or a gerund?", "sa": "إيه التعبير اللي بيجي بعده اسم أو gerund؟", "o": ["Although", "Despite", "Whereas", "Even though"], "oa": ["Although", "Despite", "Whereas", "Even though"], "a": 1, "w": "despite + اسم أو gerund، أما although و even though فبيحتاجوا فاعل وفعل.", "x": {"A": "لازم بعدها فاعل وفعل كاملين.", "D": "برضه لازم بعدها جملة كاملة.", "C": "بتقارن بين جملتين كاملتين."}, "bs": ["despite + اسم", "Despite"], "nt": "", "n": 26}, {"st": "Irregular Verbs · أفعال شاذة", "s": "What is the past simple form of fly?", "sa": "الماضي البسيط من fly؟", "o": ["Flown", "Flied", "Flew", "Flyed"], "oa": ["Flown (التالت)", "Flied", "Flew", "Flyed"], "a": 2, "w": "fly – flew – flown، فالماضي flew.", "x": {"A": "هي التصريف التالت.", "D": "غلط، لأن fly شاذ.", "B": "مستخدمة في البيسبول بس، ومش تصريف fly العادي."}, "bs": ["fly", "flew"], "nt": "", "n": 27}, {"st": "Giving Reasons · تعليل", "s": "She couldn’t attend the meeting _______ having a doctor’s appointment.", "sa": "ماقدرتش تحضر الاجتماع بسبب إن عندها ميعاد عند الدكتور.", "o": ["because", "since", "for", "because of"], "oa": ["لأن", "بما إن", "لأن (رسمي)", "بسبب"], "a": 3, "w": "بعدها gerund (having) ← because of.", "x": {"A": "because لازم بعدها جملة كاملة.", "B": "since لازم بعدها جملة كاملة.", "C": "for بحاجة لجملة كاملة."}, "bs": ["gerund -ing", "because of"], "nt": "", "n": 28}, {"st": "Linking Words · روابط", "s": "Which expression is followed by a subject and a verb?", "sa": "إيه التعبير اللي بيجي بعده فاعل وفعل؟", "o": ["Although", "In spite of", "Unlike", "Despite"], "oa": ["Although", "In spite of", "Unlike", "Despite"], "a": 0, "w": "although بتحتاج فاعل وفعل بعدها، أما in spite of و despite فبياخدوا اسم.", "x": {"B": "of بعدها اسم أو gerund.", "D": "بعدها اسم أو gerund.", "C": "بعدها اسم للمقارنة."}, "bs": ["بعدها فاعل وفعل", "Although"], "nt": "", "n": 29}, {"st": "Giving Reasons · تعليل", "s": "We stayed at home _______ it was raining heavily.", "sa": "قعدنا في البيت لأن الدنيا كانت بتمطر بغزارة.", "o": ["owing to", "because", "due to", "because of"], "oa": ["بسبب", "لأن", "بسبب", "بسبب"], "a": 1, "w": "بعدها جملة كاملة (it was raining) فيها فاعل وفعل ← because.", "x": {"D": "because of بيتحرك مع اسم أو gerund، مش جملة كاملة.", "A": "owing to بياخد اسم، مش جملة.", "C": "due to بياخد اسم، مش جملة."}, "bs": ["جملة كاملة", "because"], "nt": "", "n": 30}, {"st": "Irregular Verbs · أفعال شاذة", "s": "Which verb follows the pattern sing – sang – sung?", "sa": "إيه الفعل اللي بيمشي على نمط sing – sang – sung؟", "o": ["Sleep – slept – slept", "Bring – brought – brought", "Begin – began – begun", "Sell – sold – sold"], "oa": ["Sleep – slept – slept", "Bring – brought – brought", "Begin – began – begun", "Sell – sold – sold"], "a": 2, "w": "النمط i – a – u زي sing/sang/sung، و begin/began/begun.", "x": {"B": "bring – brought – brought، مفيش تغيير في الحرف المتحرك زي sing/sang/sung.", "A": "sleep – slept – slept، التصريفين التانيين زي بعض.", "D": "sell – sold – sold، التاني والتالت زي بعض."}, "bs": ["نمط i-a-u", "Begin – began – begun"], "nt": "", "n": 31}, {"st": "Future Forms · مستقبل", "s": "Be careful! You _______ break that glass.", "sa": "خد بالك! هتكسر الكوباية دي.", "o": ["break", "are breaking", "will", "are going to"], "oa": ["بتكسر (كل مرة)", "بتكسر (دلوقتي)", "هتكسر", "هتكسر"], "a": 3, "w": "دليل قدام عينك (خطر قريب) ← be going to.", "x": {"C": "will للتوقع المجرد، والدليل هنا واضح.", "B": "الكسر لسه هيحصل، مش بيحصل دلوقتي.", "A": "مضارع بسيط لعادة، ومفيش عادة هنا."}, "bs": ["تحذير + دليل", "are going to"], "nt": "", "n": 32}, {"st": "Irregular Verbs · أفعال شاذة", "s": "Which sentence uses the past simple and past participle correctly?", "sa": "إيه الجملة اللي بتستخدم الماضي والتالت صح؟", "o": ["He has taken the book and returned it.", "He has took the book and returned it yesterday.", "He took the book and has returned it.", "He has take the book and returned it."], "oa": ["He has taken the book and returned it.", "He has took the book and returned it yesterday.", "He took the book and has returned it.", "He has take the book and returned it."], "a": 0, "w": "بعد has لازم taken، والفعل التاني returned ماضي بسيط صح.", "x": {"B": "بعد has لازم taken، مش took.", "C": "بتخلط الماضي البسيط مع المضارع التام في نفس الجملة، والمطلوب استخدام الاتنين بشكل متسق.", "D": "بعد has لازم taken، مش take."}, "bs": ["has + taken", "A"], "nt": "خد بالك: الجملة B مش خطأ نحوي صارخ، لكن C هي الأنضف والأوضح لأنها بتحافظ على زمن واحد متسق.", "n": 33}, {"st": "Conversations · كلمات", "s": "What does \"chronic\" mean?", "sa": "يعني إيه «chronic»؟", "o": ["to make regular", "recurring, happening again and again", "information that identifies a patient", "to provide medicine again based on a prescription"], "oa": ["يخلي الحالة منتظمة", "بيتكرر ويحصل تاني وتاني", "معلومات بتعرّف المريض", "تصرف الدوا تاني بناءً على الروشتة"], "a": 1, "w": "chronic = مزمن، يعني بيتكرر ويحصل تاني وتاني. الباقي: to stabilize = يثبّت الحالة، to refill = يعيد صرف الدوا، patient identifier = بيانات تعريف المريض.", "x": {"A": "دي to stabilize (يثبّت الحالة).", "D": "دي to refill (يعيد صرف الدوا).", "C": "دي patient identifier (بيانات المريض)."}, "bs": ["مزمن", "chronic"], "nt": "", "n": 34}, {"st": "Irregular Verbs · أفعال شاذة", "s": "Which sentence contains an irregular verb used incorrectly?", "sa": "إيه الجملة اللي فيها فعل شاذ مستخدم غلط؟", "o": ["We bought new books last week.", "They have written a detailed report.", "He has ate his lunch.", "She went to the library yesterday."], "oa": ["We bought new books last week.", "They have written a detailed report.", "He has ate his lunch.", "She went to the library yesterday."], "a": 2, "w": "بعد has لازم التصريف التالت eaten مش ate.", "x": {"B": "دي جملة صح: have + written، التصريف التالت مظبوط.", "D": "دي جملة صح: went مع yesterday ماضي بسيط مظبوط.", "A": "دي جملة صح: bought مع last week ماضي بسيط مظبوط."}, "bs": ["has + eaten", "C"], "nt": "", "n": 35}, {"ty": "m", "st": "توصيل · Instruments", "s": "Match each instrument with its definition.", "sa": "وصّل كل أداة بتعريفها.", "pr": [["scalpel", "a small sharp-pointed knife used in surgery", "مشرط", "سكينة صغيرة حادة بتستخدم في الجراحة"], ["tourniquet", "a tight bandage round a limb to constrict the artery and stop bleeding", "رباط ضاغط", "رباط محكم حوالين الطرف بيضيّق الشريان ويوقف النزيف"], ["curette", "a spoon-like instrument used for scraping the inside of an organ", "مكشطة", "أداة زي الملعقة الصغيرة بتكشط جوه العضو"], ["stethoscope", "two earpieces connected to a tube and a metal disc, to listen inside the body", "سماعة", "سماعتين متوصلين بأنبوبة وقرص معدني للسمع جوه الجسم"], ["wheelchair", "a chair with wheels in which someone can sit and move around", "كرسي متحرك", "كرسي بعجل يقدر المريض يقعد فيه ويتحرك"]], "ord": [2, 0, 3, 1, 4], "w": "الكتاب بيربط الأداة بشكلها واستخدامها: سكينة صغيرة ← scalpel، رباط بيوقف النزيف ← tourniquet، ملعقة بتكشط ← curette، سماعة ← stethoscope، كرسي بعجل ← wheelchair.", "bs": ["شكل الأداة", "التوصيل"], "n": 36}, {"st": "Medical Vocabulary · كتاب", "s": "The noun 'deficiency' becomes the adjective ______.", "sa": "الاسم deficiency بيتحول لصفة ______.", "o": ["deficient", "deficiently", "deficiency", "defective"], "oa": ["ناقص", "بشكل ناقص (ظرف)", "نقص (اسم)", "معطوب"], "a": 0, "w": "deficiency ← deficient (ناقص)، والكتاب بيقول calcium-deficient = نقص كالسيوم.", "x": {"D": "defective جاية من defect (عيب) مش من deficiency، ودي أقرب حاجة تلبّكك.", "C": "deficiency نفسها اسم، والسؤال عايز صفة.", "B": "deficiently ظرف، مش صفة."}, "bs": ["-ency ← -ent", "deficient"], "nt": "", "n": 37}, {"st": "Irregular Verbs · أفعال شاذة", "s": "What is the past simple form of buy?", "sa": "الماضي البسيط من buy؟", "o": ["Buying", "Bought", "Brought", "Buyed"], "oa": ["Buying", "Bought", "Brought (من bring)", "Buyed"], "a": 1, "w": "buy – bought – bought، و brought دي من bring.", "x": {"D": "غلط، لأن buy شاذ.", "C": "bring تصريفها bring – brought – brought (يجيب)، مش buy (يشتري).", "A": "صيغة الـ -ing."}, "bs": ["buy", "bought"], "nt": "", "n": 38}, {"st": "Medical Vocabulary · كتاب", "s": "The plural of 'stratum' is ______.", "sa": "جمع stratum هو ______.", "o": ["strati", "strates", "strata", "stratums"], "oa": ["صيغة غلط", "صيغة غلط", "طبقات", "صيغة غلط"], "a": 2, "w": "-um في الأسماء اللاتينية بتبقى -a: stratum ← strata، زي ovum ← ova و septum ← septa.", "x": {"D": "-ums مش القاعدة اللاتينية اللي في الكتاب.", "B": "-ates مش قاعدة هنا خالص.", "A": "-i للاسم المذكر المنتهي بـ -us (fungus ← fungi)، مش لـ -um."}, "bs": ["-um ← -a", "strata"], "nt": "", "n": 39}, {"st": "Linking Words · روابط", "s": "A company has factories in Cairo and Alexandria. Cairo is more productive than Alexandria. Which sentence uses the former correctly?", "sa": "شركة عندها مصانع في القاهرة والإسكندرية، والقاهرة أكتر إنتاجًا. إيه الجملة اللي بتستخدم the former صح؟", "o": ["The former refers to both factories.", "The former is Alexandria.", "The latter is Cairo.", "The former is Cairo."], "oa": ["The former refers to both factories.", "The former is Alexandria.", "The latter is Cairo.", "The former is Cairo."], "a": 3, "w": "the former = الأول المذكور، والقاهرة هي الأولى في الجملة.", "x": {"B": "the former = الأول المذكور (القاهرة)، مش الإسكندرية.", "C": "the latter = الأخير المذكور (الإسكندرية)، مش القاهرة.", "A": "the former بتشير لحاجة واحدة بس، مش للاتنين."}, "bs": ["الأول = former", "D"], "nt": "", "n": 40}]</script>
+<script>
+var DATA=JSON.parse(document.getElementById('data').textContent);
+var KEY='mw-en3-mock-v1', VKEY='mw-en3-verse';
+var S={q:[],i:0,picks:{},stage:0,vi:null,mt:{}};
+var REV={ar:0,bs:0}, SEL={l:null,r:null};
+var ALL=DATA.map(function(_,i){return i});
+function esc(s){return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function load(){try{var r=localStorage.getItem(KEY);if(!r)return;var o=JSON.parse(r);if(o&&o.q&&o.q.length){S=o;S.picks=S.picks||{};S.mt=S.mt||{};S.stage=S.stage||0;if(S.i>S.q.length-1)S.i=S.q.length-1}}catch(e){}}
+function okItem(idx){var q=DATA[idx];
+ if(q.ty==='m'){var st=S.mt[idx];return !!(st&&Object.keys(st.pairs).length===q.pr.length&&st.wrong===0)}
+ var p=S.picks[idx];return !!p&&p==='ABCD'[q.a]}
+function answered(idx){var q=DATA[idx];
+ if(q.ty==='m'){var st=S.mt[idx];return !!(st&&Object.keys(st.pairs).length===q.pr.length)}
+ return !!S.picks[idx]}
+function score(){var c=0;S.q.forEach(function(i){if(okItem(i))c++});return c*2}
+function maxMarks(){return (S.q.length||DATA.length)*2}
+function tone(kind){
+ try{
+  var AC=window.__ac||(window.__ac=new (window.AudioContext||window.webkitAudioContext)());
+  if(AC.state==='suspended')AC.resume();
+  var seq=kind==='ok'?[[523.25,0,.15],[659.25,.1,.15],[783.99,.2,.22]]:[[196,0,.25],[164.81,.14,.28]];
+  seq.forEach(function(p){
+   var o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+p[1];
+   o.type='sine';o.frequency.setValueAtTime(p[0],t);
+   g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(p[2],t+.03);
+   g.gain.exponentialRampToValueAtTime(.0001,t+p[2]+.16);
+   o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+p[2]+.2);
+  });
+ }catch(e){}
+}
+function buzz(k){try{if(navigator.vibrate)navigator.vibrate(k==='ok'?[28]:[60,50,80])}catch(e){}}
+function optHTML(L,txt,q,pick){
+ var corr='ABCD'[q.a],cls='',mk='';
+ if(pick){
+  if(L===corr){cls=' correct';mk='<span class="mk" style="color:#8ce3b7">✓</span>'}
+  else if(L===pick){cls=' wrong';mk='<span class="mk" style="color:#ff9b9b">✕</span>'}
+ }
+ return '<button class="opt'+cls+'" data-l="'+L+'"'+(pick?' disabled':'')+'>'+
+  '<span class="lt">'+L+'</span><span class="ot" dir="ltr">'+esc(txt)+'</span>'+mk+'</button>';
+}
+
+function render(){
+ var app=document.getElementById('app'), total=S.q.length||DATA.length;
+ document.getElementById('pnum').textContent=(S.stage>0?total:(S.i+1))+' / '+total;
+ document.getElementById('scnum').textContent=score();
+ document.getElementById('pfill').style.width=((S.stage>0?1:S.i/total)*100)+'%';
+ if(S.stage===1){app.innerHTML=verseHTML();bindVerse();window.scrollTo(0,0);return}
+ if(S.stage===2){app.innerHTML=doneHTML();bindDone();window.scrollTo(0,0);return}
+ var idx=S.q[S.i],q=DATA[idx];
+ if(q.ty==='m'){matchRender(app,idx,q,total);return}
+ var pick=S.picks[idx]||null;
+ var h='<section class="card"><div class="qhead"><span class="chip set">'+esc(q.st)+'</span><span class="qidx">سؤال '+(S.i+1)+' من '+total+'</span></div>'+
+  '<div class="stem" dir="ltr">'+esc(q.s)+'</div><div class="opts">';
+ q.o.forEach(function(t,i){h+=optHTML('ABCD'[i],t,q,pick)});
+ h+='</div></section>';
+ if(pick){
+  var corr='ABCD'[q.a];
+  if(pick!==corr){
+   h+='<div class="fb bad"><h4>ليه اختيارك «'+pick+'» غلط</h4><p>'+esc(q.x[pick]||'')+'</p></div>';
+   h+='<div class="fb good"><h4>وليه «'+corr+'» هي الصح</h4><p>'+esc(q.w)+'</p></div>';
+  }else{
+   h+='<div class="fb good"><h4>صح</h4><p>'+esc(q.w)+'</p></div>';
+  }
+  if(q.nt)h+='<div class="fb note"><h4>خد بالك</h4><p>'+esc(q.nt)+'</p></div>';
+ }
+ h+=panels(q);
+ h+='<div class="row"><button class="btn back" id="back"'+(S.i===0?' disabled':'')+'>→ رجوع</button><button class="btn primary" id="next">'+(S.i+1>=total?'خلّص وشوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+ if(!pick)h+='<div class="hint">اختار إجابة من الأربعة، وهتعرف على طول ليه هي صح أو غلط.<br>«اشرح وترجم» يفتح الترجمة، و«البصمجة» تفتح بصمة السؤال.</div>';
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('.opt'),function(b){b.onclick=function(){pickOpt(b.getAttribute('data-l'))}});
+ bindCommon(idx);
+}
+function panels(q){
+ var h='<div class="row"><button class="btn'+(REV.ar?' on':'')+'" id="bar">اشرح وترجم</button><button class="btn'+(REV.bs?' on':'')+'" id="bbs">البصمجة</button></div>';
+ if(REV.ar){
+  h+='<div class="panel"><div class="pt">ترجمة السؤال</div><div style="margin-bottom:8px">'+esc(q.sa)+'</div>';
+  if(q.ty==='m'){
+   h+='<div class="pt">ترجمة العمودين</div>';
+   q.pr.forEach(function(p,i){h+='<div class="tr"><b>'+(i+1)+'</b>'+esc(p[2])+' = '+esc(p[3])+'</div>'});
+  }else{
+   h+='<div class="pt">ترجمة الاختيارات</div>';
+   q.o.forEach(function(t,i){h+='<div class="tr"><b>'+'ABCD'[i]+'</b>'+esc(q.oa[i])+'</div>'});
+  }
+  h+='</div>';
+ }
+ if(REV.bs){
+  var ans=q.bs[1], ansTxt=/^[A-D]$/.test(ans)?('الاختيار '+ans):ans;
+  h+='<div class="panel gold"><div class="pt">بصمة السؤال</div><div class="bsline">'+esc(q.bs[0])+' ← <em>'+esc(ansTxt)+'</em></div></div>';
+ }
+ return h;
+}
+function bindCommon(idx){
+ document.getElementById('bar').onclick=function(){REV.ar=REV.ar?0:1;render()};
+ document.getElementById('bbs').onclick=function(){REV.bs=REV.bs?0:1;render()};
+ document.getElementById('back').onclick=function(){if(S.i<=0)return;S.i--;REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0)};
+ document.getElementById('next').onclick=function(){
+  if(!answered(S.q[S.i])){var c=document.querySelector('.card');c.style.transition='transform .12s';c.style.transform='translateX(-4px)';setTimeout(function(){c.style.transform='none'},120);return}
+  if(S.i+1>=S.q.length){S.stage=1;save();render();return}
+  S.i++;REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0);
+ };
+}
+function pickOpt(L){
+ var idx=S.q[S.i];if(S.picks[idx])return;
+ S.picks[idx]=L;save();
+ var ok=L==='ABCD'[DATA[idx].a];tone(ok?'ok':'no');buzz(ok?'ok':'no');
+ render();
+}
+
+function matchRender(app,idx,q,total){
+ var st=S.mt[idx]||(S.mt[idx]={pairs:{},wrong:0});
+ var done=Object.keys(st.pairs).length===q.pr.length;
+ var h='<section class="card"><div class="qhead"><span class="chip set">'+esc(q.st)+'</span><span class="qidx">سؤال '+(S.i+1)+' من '+total+'</span></div>';
+ h+='<div class="mstem">'+esc(q.s)+'<span class="msa">'+esc(q.sa)+'</span></div><div class="mgrid"><div class="mcol">';
+ q.pr.forEach(function(p,i){
+  var m=st.pairs[i]!==undefined;
+  h+='<button class="mitem'+(m?' ok':'')+(SEL.l===i?' sel':'')+'" data-side="l" data-i="'+i+'"'+(m?' disabled':'')+'>'+esc(p[0])+(REV.ar?'<span class="mar">'+esc(p[2])+'</span>':'')+'</button>';
+ });
+ h+='</div><div class="mcol">';
+ q.ord.forEach(function(j){
+  var m=false;for(var k in st.pairs){if(st.pairs[k]===j){m=true;break}}
+  h+='<button class="mitem'+(m?' ok':'')+(SEL.r===j?' sel':'')+'" data-side="r" data-i="'+j+'"'+(m?' disabled':'')+'>'+esc(q.pr[j][1])+(REV.ar?'<span class="mar">'+esc(q.pr[j][3])+'</span>':'')+'</button>';
+ });
+ h+='</div></div><div class="mstat">'+(done?(st.wrong?('خلّصت الخمسة، بس وقعت في '+st.wrong+' غلط'):'الخمسة كلهم صح'):('اتوصّل '+Object.keys(st.pairs).length+' من '+q.pr.length+' · دوس على كلمة من الشمال وبعدها معناها من اليمين'))+'</div>';
+ h+='</section>';
+ if(done){
+  h+=st.wrong?'<div class="fb bad"><h4>السؤال ده محسوب غلط</h4><p>كل غلطة في التوصيل بتلغيه، لأن كل جزء بيتقاس لوحده.</p></div>':'<div class="fb good"><h4>صح</h4><p>'+esc(q.w)+'</p></div>';
+ }
+ h+=panels(q);
+ h+='<div class="row"><button class="btn back" id="back"'+(S.i===0?' disabled':'')+'>→ رجوع</button><button class="btn primary" id="next">'+(S.i+1>=total?'خلّص وشوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('.mitem'),function(b){
+  b.onclick=function(){
+   var side=b.getAttribute('data-side'),i=parseInt(b.getAttribute('data-i'),10);
+   if(side==='l')SEL.l=(SEL.l===i?null:i);else SEL.r=(SEL.r===i?null:i);
+   if(SEL.l!==null&&SEL.r!==null)checkPair(idx,q);else render();
+  };
+ });
+ bindCommon(idx);
+}
+function checkPair(idx,q){
+ var st=S.mt[idx];
+ if(SEL.l===SEL.r){
+  st.pairs[SEL.l]=SEL.r;SEL={l:null,r:null};tone('ok');buzz('ok');save();render();
+ }else{
+  st.wrong++;tone('no');buzz('no');save();
+  [].forEach.call(document.querySelectorAll('.mitem.sel'),function(b){b.classList.add('bad')});
+  SEL={l:null,r:null};
+  setTimeout(function(){render()},430);
+ }
+}
+function verseHTML(){
+ var v=verseOf();
+ return '<section class="card"><div class="qhead"><span class="chip set">قبل النتيجة</span><span class="qidx">'+S.q.length+' / '+S.q.length+'</span></div>'+
+  '<div class="verse" style="margin-top:2px"><div class="vt">'+esc(v.t)+'</div><div class="vr">'+esc(v.r)+'</div><div class="vs">صدقة على روح بابا حبيبي</div></div>'+
+  '<div class="row"><button class="btn primary" id="vgo">اسمع الآية على روح بابا محمد وائل</button></div>'+
+  '</section>';
+}
+function bindVerse(){
+ var v=verseOf(),btn=document.getElementById('vgo');
+ btn.onclick=function(){playVerse(v,btn);S.stage=2;save();render();window.scrollTo(0,0)};
+}
+function doneHTML(){
+ var total=S.q.length,mk=score(),max=total*2,pct=max?Math.round(mk/max*100):0;
+ var wrong=S.q.filter(function(i){return !okItem(i)});
+ var msg=pct>=90?'ممتاز، إنت جاهز للامتحان.':pct>=75?'كويس جدًا، باقي حاجات صغيرة تراجعها.':pct>=50?'مقبول، راجع الغلط وبعدين أعد.':'محتاج مراجعة، ابدأ بالغلط وبعدين أعد الامتحان.';
+ var h='<section class="card done"><div class="big" dir="ltr">'+mk+'<span> / '+max+'</span></div><p class="dmsg">'+msg+'</p><p class="dsub">'+pct+'% · غلط '+wrong.length+' · كل سؤال درجتين</p>';
+ h+='<div class="row">'+(wrong.length?'<button class="btn" id="onlywrong">افتح الغلط بس ('+wrong.length+')</button>':'')+'<button class="btn primary" id="again">أعد من الأول</button></div>';
+ h+='<a class="home" href="index.html">رجوع للرئيسية</a></section>';
+ return h;
+}
+function bindDone(){
+ var ow=document.getElementById('onlywrong');
+ if(ow)ow.onclick=function(){
+  var w=S.q.filter(function(i){return !okItem(i)});
+  S.q=w;S.i=0;S.stage=0;REV.ar=0;REV.bs=0;SEL={l:null,r:null};S.mt={};
+  S.picks={};save();render();window.scrollTo(0,0);
+ };
+ document.getElementById('again').onclick=function(){
+  S={q:ALL.slice(),i:0,picks:{},stage:0,vi:null,mt:{}};REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0);
+ };
+}
+
+var VERSES=[
+ {t:'وَقُل رَّبِّ زِدْنِي عِلْمًا',r:'سورة طه: 114',a:['020114']},
+ {t:'يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ',r:'سورة المجادلة: 11',a:['058011']},
+ {t:'هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ',r:'سورة الزمر: 9',a:['039009']},
+ {t:'إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ',r:'سورة فاطر: 28',a:['035028']},
+ {t:'اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ',r:'سورة العلق: 1',a:['096001']},
+ {t:'يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ',r:'سورة البقرة: 153',a:['002153']},
+ {t:'وَبَشِّرِ الصَّابِرِينَ الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ',r:'سورة البقرة: 155-156',a:['002155','002156']},
+ {t:'فَإِنَّ مَعَ الْعُسْرِ يُسْرًا إِنَّ مَعَ الْعُسْرِ يُسْرًا',r:'سورة الشرح: 5-6',a:['094005','094006']},
+ {t:'وَمَن يَصْبِرْ وَيَغْفِرْ إِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ',r:'سورة الشورى: 43',a:['042043']},
+ {t:'إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ',r:'سورة الزمر: 10',a:['039010']},
+ {t:'وَاصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ',r:'سورة هود: 115',a:['011115']},
+ {t:'رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي',r:'سورة طه: 25-26',a:['020025','020026']}
+];
+
+var AYAH='https://everyayah.com/data/Minshawy_Murattal_128kbps/';
+var VAUD=null;
+function nextVerseIndex(){var i=-1;try{i=parseInt(localStorage.getItem(VKEY)||'-1',10)}catch(e){}i=(i+1)%VERSES.length;try{localStorage.setItem(VKEY,String(i))}catch(e){}return i}
+function playVerse(v,btn){
+ btn=btn||document.getElementById('vplay');
+ var list=v.a||[];if(!list.length){if(btn)btn.textContent='مفيش تسجيل للسورة دي';return}
+ try{if(VAUD)VAUD.pause()}catch(e){}
+ var i=0;if(btn){btn.disabled=true;btn.textContent='بيتشغّل…'}
+ function fail(){if(btn){btn.disabled=false;btn.textContent='مش قادر يشغّل الصوت'}}
+ function step(){
+  if(i>=list.length){if(btn){btn.disabled=false;btn.textContent='اسمع الآية على روح بابا محمد وائل'}return}
+  var a=new Audio(AYAH+list[i]+'.mp3');VAUD=a;i++;
+  a.onended=step;a.onerror=fail;
+  var p=a.play();if(p&&p.catch)p.catch(fail);
+ }
+ step();
+}
+
+
+
+function verseOf(){if(S.vi===null||S.vi===undefined){S.vi=nextVerseIndex();save()}return VERSES[S.vi%VERSES.length]}
+load();
+if(!S.q.length)S.q=ALL.slice();
+render();
+
+</script>
+</body>
+</html>
