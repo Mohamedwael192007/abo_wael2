@@ -79,75 +79,113 @@
       body.light .peds-card .g{color:#0f6b4f}
       body.light .peds-card:nth-child(even) .g{color:#7d5b12}
       body.light .peds-card small{color:#58766a}
+
+      .peds-main{display:flex;align-items:center;gap:14px;flex:1;min-width:0;text-decoration:none;color:inherit}
+      .peds-main:active{opacity:.85}
+      .peds-pdf{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:46px;min-height:44px;padding:0 8px;border-radius:13px;border:1px solid rgba(140,227,183,.42);background:rgba(140,227,183,.10);color:#8ce3b7;text-decoration:none;line-height:1;transition:background .15s ease,transform .12s ease}
+      .peds-pdf b{display:block;margin:0;font-size:11px;font-weight:800;letter-spacing:.6px;line-height:1}
+      .peds-pdf span{font-size:9px;font-weight:700;opacity:.85;line-height:1}
+      .peds-pdf:hover{background:rgba(140,227,183,.18)}
+      .peds-pdf:active{transform:scale(.95)}
+      .peds-card:nth-child(even) .peds-pdf{border-color:rgba(216,189,120,.42);background:rgba(216,189,120,.10);color:#e6d29a}
+      .peds-card:nth-child(even) .peds-pdf:hover{background:rgba(216,189,120,.18)}
+      body.light .peds-pdf{border-color:rgba(18,110,80,.30);background:rgba(18,110,80,.08);color:#0f6b4f}
+      body.light .peds-card:nth-child(even) .peds-pdf{border-color:rgba(160,120,30,.36);background:rgba(180,140,50,.10);color:#7d5b12}
     </style>
     <section class="section" id="peds-medicine" style="margin:26px auto 44px">
-      <div class="section-head"><div><span class="eyebrow">PEDIATRIC MEDICINE · 13 LECTURES</span><h2>طب أطفال</h2><p>١٣ محاضرة، كل محاضرة بكويزها — ٣٨٠ سؤال في المجموع. امتحان طب الأطفال ٣٠ ديسمبر.</p></div></div>
+      <div class="section-head"><div><span class="eyebrow">PEDIATRIC MEDICINE · 13 LECTURES</span><h2>طب أطفال</h2><p>١٣ محاضرة، كل محاضرة بكويزها — ٥١٠ سؤال في المجموع. امتحان طب الأطفال ٣٠ ديسمبر.</p></div></div>
       <div class="peds-grid">
-        <a class="peds-card glass" href="peds-anemia.html">
-          <span class="n">01</span>
-          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Anemia</b><small>الأنيميا: أنواعها وأسبابها وعلاماتها</small></span>
-          <span class="g">←</span>
-        </a>
-        <a class="peds-card glass" href="peds-thalassemia.html">
-          <span class="n">02</span>
-          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Thalassemia</b><small>الثلاسيميا (أنيميا البحر المتوسط)</small></span>
-          <span class="g">←</span>
-        </a>
-        <a class="peds-card glass" href="peds-g6pd.html">
-          <span class="n">03</span>
-          <span class="t"><span class="k">PEDIATRIC MEDICINE · 17 Q</span><b>G6PD Deficiency</b><small>نقص إنزيم G6PD وتكسر الدم</small></span>
-          <span class="g">←</span>
-        </a>
-        <a class="peds-card glass" href="peds-hemostasis.html">
-          <span class="n">04</span>
-          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Hemostasis</b><small>تخثر الدم: خطواته وفحوصاته</small></span>
-          <span class="g">←</span>
-        </a>
-        <a class="peds-card glass" href="peds-hemophilia.html">
-          <span class="n">05</span>
-          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Hemophilia</b><small>الهيموفيليا (سيولة الدم)</small></span>
-          <span class="g">←</span>
-        </a>
-        <a class="peds-card glass" href="peds-jaundice.html">
-          <span class="n">06</span>
-          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Neonatal Jaundice</b><small>الصفراء عند المولود</small></span>
-          <span class="g">←</span>
-        </a>
-        <a class="peds-card glass" href="peds-nephrotic.html">
-          <span class="n">07</span>
-          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Nephrotic Syndrome</b><small>المتلازمة الكلائية (الزلال في البول)</small></span>
-          <span class="g">←</span>
-        </a>
-        <a class="peds-card glass" href="peds-gn.html">
-          <span class="n">08</span>
-          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Glomerulonephritis</b><small>التهاب الكبيبات الكلوية</small></span>
-          <span class="g">←</span>
-        </a>
-        <a class="peds-card glass" href="peds-uti.html">
-          <span class="n">09</span>
-          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Urinary Tract Infection</b><small>التهاب المسالك البولية</small></span>
-          <span class="g">←</span>
-        </a>
-        <a class="peds-card glass" href="peds-nosocomial.html">
-          <span class="n">10</span>
-          <span class="t"><span class="k">PEDIATRIC MEDICINE · 33 Q</span><b>Nosocomial Infection</b><small>العدوى المكتسبة داخل المستشفى</small></span>
-          <span class="g">←</span>
-        </a>
-        <a class="peds-card glass" href="peds-cardiology.html">
-          <span class="n">11</span>
-          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Cardiology</b><small>أمراض القلب عند الأطفال</small></span>
-          <span class="g">←</span>
-        </a>
-        <a class="peds-card glass" href="peds-newborn.html">
-          <span class="n">12</span>
-          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Newborn</b><small>رعاية المولود الجديد</small></span>
-          <span class="g">←</span>
-        </a>
-        <a class="peds-card glass" href="peds-resuscitation.html">
-          <span class="n">13</span>
-          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Resuscitation</b><small>إنعاش المولود الجديد</small></span>
-          <span class="g">←</span>
-        </a>
+        <div class="peds-card glass">
+          <a class="peds-main" href="peds-anemia.html" aria-label="ابدأ كويز Anemia">
+            <span class="n">01</span>
+            <span class="t"><span class="k">PEDIATRIC MEDICINE · 40 Q</span><b>Anemia</b><small>الأنيميا: أنواعها وأسبابها وعلاماتها</small></span>
+          </a>
+          <a class="peds-pdf" href="peds-anemia.pdf" target="_blank" rel="noopener" aria-label="شرح Anemia (PDF)"><b>PDF</b><span>الشرح</span></a>
+        </div>
+        <div class="peds-card glass">
+          <a class="peds-main" href="peds-thalassemia.html" aria-label="ابدأ كويز Thalassemia">
+            <span class="n">02</span>
+            <span class="t"><span class="k">PEDIATRIC MEDICINE · 40 Q</span><b>Thalassemia</b><small>الثلاسيميا (أنيميا البحر المتوسط)</small></span>
+          </a>
+          <a class="peds-pdf" href="peds-thalassemia.pdf" target="_blank" rel="noopener" aria-label="شرح Thalassemia (PDF)"><b>PDF</b><span>الشرح</span></a>
+        </div>
+        <div class="peds-card glass">
+          <a class="peds-main" href="peds-g6pd.html" aria-label="ابدأ كويز G6PD Deficiency">
+            <span class="n">03</span>
+            <span class="t"><span class="k">PEDIATRIC MEDICINE · 27 Q</span><b>G6PD Deficiency</b><small>نقص إنزيم G6PD وتكسر الدم</small></span>
+          </a>
+          <a class="peds-pdf" href="peds-g6pd.pdf" target="_blank" rel="noopener" aria-label="شرح G6PD Deficiency (PDF)"><b>PDF</b><span>الشرح</span></a>
+        </div>
+        <div class="peds-card glass">
+          <a class="peds-main" href="peds-hemostasis.html" aria-label="ابدأ كويز Hemostasis">
+            <span class="n">04</span>
+            <span class="t"><span class="k">PEDIATRIC MEDICINE · 40 Q</span><b>Hemostasis</b><small>تخثر الدم: خطواته وفحوصاته</small></span>
+          </a>
+          <a class="peds-pdf" href="peds-hemostasis.pdf" target="_blank" rel="noopener" aria-label="شرح Hemostasis (PDF)"><b>PDF</b><span>الشرح</span></a>
+        </div>
+        <div class="peds-card glass">
+          <a class="peds-main" href="peds-hemophilia.html" aria-label="ابدأ كويز Hemophilia">
+            <span class="n">05</span>
+            <span class="t"><span class="k">PEDIATRIC MEDICINE · 40 Q</span><b>Hemophilia</b><small>الهيموفيليا (سيولة الدم)</small></span>
+          </a>
+          <a class="peds-pdf" href="peds-hemophilia.pdf" target="_blank" rel="noopener" aria-label="شرح Hemophilia (PDF)"><b>PDF</b><span>الشرح</span></a>
+        </div>
+        <div class="peds-card glass">
+          <a class="peds-main" href="peds-jaundice.html" aria-label="ابدأ كويز Neonatal Jaundice">
+            <span class="n">06</span>
+            <span class="t"><span class="k">PEDIATRIC MEDICINE · 40 Q</span><b>Neonatal Jaundice</b><small>الصفراء عند المولود</small></span>
+          </a>
+          <a class="peds-pdf" href="peds-jaundice.pdf" target="_blank" rel="noopener" aria-label="شرح Neonatal Jaundice (PDF)"><b>PDF</b><span>الشرح</span></a>
+        </div>
+        <div class="peds-card glass">
+          <a class="peds-main" href="peds-nephrotic.html" aria-label="ابدأ كويز Nephrotic Syndrome">
+            <span class="n">07</span>
+            <span class="t"><span class="k">PEDIATRIC MEDICINE · 40 Q</span><b>Nephrotic Syndrome</b><small>المتلازمة الكلائية (الزلال في البول)</small></span>
+          </a>
+          <a class="peds-pdf" href="peds-nephrotic.pdf" target="_blank" rel="noopener" aria-label="شرح Nephrotic Syndrome (PDF)"><b>PDF</b><span>الشرح</span></a>
+        </div>
+        <div class="peds-card glass">
+          <a class="peds-main" href="peds-gn.html" aria-label="ابدأ كويز Glomerulonephritis">
+            <span class="n">08</span>
+            <span class="t"><span class="k">PEDIATRIC MEDICINE · 40 Q</span><b>Glomerulonephritis</b><small>التهاب الكبيبات الكلوية</small></span>
+          </a>
+          <a class="peds-pdf" href="peds-gn.pdf" target="_blank" rel="noopener" aria-label="شرح Glomerulonephritis (PDF)"><b>PDF</b><span>الشرح</span></a>
+        </div>
+        <div class="peds-card glass">
+          <a class="peds-main" href="peds-uti.html" aria-label="ابدأ كويز Urinary Tract Infection">
+            <span class="n">09</span>
+            <span class="t"><span class="k">PEDIATRIC MEDICINE · 40 Q</span><b>Urinary Tract Infection</b><small>التهاب المسالك البولية</small></span>
+          </a>
+          <a class="peds-pdf" href="peds-uti.pdf" target="_blank" rel="noopener" aria-label="شرح Urinary Tract Infection (PDF)"><b>PDF</b><span>الشرح</span></a>
+        </div>
+        <div class="peds-card glass">
+          <a class="peds-main" href="peds-nosocomial.html" aria-label="ابدأ كويز Nosocomial Infection">
+            <span class="n">10</span>
+            <span class="t"><span class="k">PEDIATRIC MEDICINE · 43 Q</span><b>Nosocomial Infection</b><small>العدوى المكتسبة داخل المستشفى</small></span>
+          </a>
+          <a class="peds-pdf" href="peds-nosocomial.pdf" target="_blank" rel="noopener" aria-label="شرح Nosocomial Infection (PDF)"><b>PDF</b><span>الشرح</span></a>
+        </div>
+        <div class="peds-card glass">
+          <a class="peds-main" href="peds-cardiology.html" aria-label="ابدأ كويز Cardiology">
+            <span class="n">11</span>
+            <span class="t"><span class="k">PEDIATRIC MEDICINE · 40 Q</span><b>Cardiology</b><small>أمراض القلب عند الأطفال</small></span>
+          </a>
+          <a class="peds-pdf" href="peds-cardiology.pdf" target="_blank" rel="noopener" aria-label="شرح Cardiology (PDF)"><b>PDF</b><span>الشرح</span></a>
+        </div>
+        <div class="peds-card glass">
+          <a class="peds-main" href="peds-newborn.html" aria-label="ابدأ كويز Newborn">
+            <span class="n">12</span>
+            <span class="t"><span class="k">PEDIATRIC MEDICINE · 40 Q</span><b>Newborn</b><small>رعاية المولود الجديد</small></span>
+          </a>
+          <a class="peds-pdf" href="peds-newborn.pdf" target="_blank" rel="noopener" aria-label="شرح Newborn (PDF)"><b>PDF</b><span>الشرح</span></a>
+        </div>
+        <div class="peds-card glass">
+          <a class="peds-main" href="peds-resuscitation.html" aria-label="ابدأ كويز Resuscitation">
+            <span class="n">13</span>
+            <span class="t"><span class="k">PEDIATRIC MEDICINE · 40 Q</span><b>Resuscitation</b><small>إنعاش المولود الجديد</small></span>
+          </a>
+          <a class="peds-pdf" href="peds-resuscitation.pdf" target="_blank" rel="noopener" aria-label="شرح Resuscitation (PDF)"><b>PDF</b><span>الشرح</span></a>
+        </div>
       </div>
     </section>
 
