@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071c19">
+<title>العدوى المكتسبة من المستشفى · ٣٣ سؤال</title>
+<meta name="description" content="كويز Nosocomial infections: ٣٣ سؤال من صفحات الكتاب ٣٠–٣٤ وبنك الأسئلة، تصحيح فوري وشرح وترجمة وبصمجة.">
+<style>
+html{background:#071c19}
+:root{--bg:#071c19;--text:#effaf5;--muted:#a7c2b7;--line:rgba(210,255,235,.14);--glass:rgba(255,255,255,.055);--mint:#8ce3b7;--gold:#d8bd78;--red:#ff9b9b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{display:flex;flex-direction:column;margin:0;background:radial-gradient(ellipse at 80% 0%,#17483a 0,transparent 42%),linear-gradient(160deg,#071c19,#09251f 55%,#061613);color:var(--text);font-family:'Cairo','Noto Sans Arabic','Noto Kufi Arabic',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;min-height:100vh;line-height:1.7;font-size:15px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:9px 13px;background:rgba(7,28,25,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:9px;flex:1;min-width:0}
+.bmark{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;font-weight:800;font-size:14px;letter-spacing:-.5px}
+.brand b{display:block;font-size:12.5px;line-height:1.15}
+.brand small{display:block;font-size:7.5px;letter-spacing:1.8px;color:var(--gold)}
+.hud{display:flex;gap:7px;align-items:center}
+.hud div{background:var(--glass);border:1px solid var(--line);border-radius:11px;padding:4px 9px;text-align:center;min-width:52px}
+.hud b{display:block;font-size:12.5px;color:var(--mint);line-height:1.3;white-space:nowrap}
+.hud div{padding:4px 10px}
+.hud span{display:block;font-size:8.5px;color:var(--muted)}
+.pbar{height:3px;background:rgba(255,255,255,.07)}
+.pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4aa980,#a0edc5);transition:width .3s}
+.wrap{width:min(680px,100% - 22px);margin:0 auto;padding:14px 0 20px;flex:1}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:12px 13px 13px}
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+.chip{font-size:10px;font-weight:700;color:var(--gold);border:1px solid rgba(216,189,120,.4);background:rgba(216,189,120,.1);border-radius:9px;padding:2px 8px}
+.qidx{font-size:10.5px;color:var(--muted)}
+.stem{direction:ltr;text-align:left;font-size:17px;font-weight:700;line-height:1.42;letter-spacing:-.2px;margin:2px 0 11px;unicode-bidi:isolate}
+.opt{display:flex;align-items:center;gap:10px;width:100%;text-align:right;background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:13px;padding:9px 11px;margin-bottom:7px;transition:background .15s,border-color .15s}
+.opt:last-child{margin-bottom:0}
+.opt .lt{flex:0 0 25px;height:25px;border-radius:8px;display:grid;place-items:center;background:rgba(140,227,183,.13);color:var(--mint);font-weight:800;font-size:11.5px}
+.opt .ot{flex:1;direction:ltr;text-align:left;unicode-bidi:isolate;font-size:14px;line-height:1.35}
+.opt .mk{flex:0 0 auto;font-size:14px;font-weight:800}
+.opt.correct{border-color:rgba(140,227,183,.65);background:rgba(140,227,183,.13)}
+.opt.correct .lt{background:rgba(140,227,183,.3)}
+.opt.wrong{border-color:rgba(255,140,140,.6);background:rgba(255,110,110,.11)}
+.opt.wrong .lt{background:rgba(255,140,140,.25);color:#ffd0d0}
+.opt:disabled{opacity:1}
+.fb{border-radius:14px;padding:9px 11px;margin-top:8px;font-size:13px;line-height:1.8}
+.fb.bad{border:1px solid rgba(255,140,140,.35);background:rgba(255,110,110,.08)}
+.fb.good{border:1px solid rgba(140,227,183,.35);background:rgba(140,227,183,.08)}
+.fb.note{border:1px dashed rgba(216,189,120,.5);background:rgba(216,189,120,.07)}
+.fb h4{margin:0 0 3px;font-size:11.5px;font-weight:800;letter-spacing:.2px}
+.fb.bad h4{color:#ffbcbc}.fb.good h4{color:var(--mint)}.fb.note h4{color:var(--gold)}
+.fb p{margin:0}
+.row{display:flex;gap:8px;margin-top:9px}
+.btn{flex:1;border-radius:13px;padding:11px 10px;font-size:13px;font-weight:800;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--text)}
+.btn.on{border-color:rgba(140,227,183,.55);background:rgba(140,227,183,.13);color:var(--mint)}
+.btn.primary{background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;border:0;font-size:14px}
+.panel{margin-top:8px;border:1px solid var(--line);background:rgba(0,0,0,.18);border-radius:14px;padding:10px 11px;font-size:13px;line-height:1.85}
+.panel .pt{font-size:10.5px;font-weight:800;color:var(--gold);margin-bottom:5px;letter-spacing:.3px}
+.tr{margin-bottom:4px;padding-right:2px}
+.tr b{display:inline-block;min-width:16px;color:var(--gold);font-size:11.5px;font-weight:800;margin-left:6px}
+.hint{color:var(--muted);font-size:11.5px;text-align:center;margin-top:13px;line-height:1.9;opacity:.9}
+.panel.gold{border-color:rgba(216,189,120,.4);background:rgba(216,189,120,.09)}
+.bsline{font-size:14px;font-weight:700;color:#f3e7c4}
+.bsline em{font-style:normal;color:var(--gold);font-weight:800}
+.done{text-align:center}
+.big{font-size:52px;font-weight:800;line-height:1;color:var(--mint);letter-spacing:-2px}
+.big span{font-size:19px;color:var(--muted);letter-spacing:0;font-weight:700}
+.dmsg{margin:9px 0 3px;font-size:14px}
+.dsub{color:var(--muted);font-size:12px;margin:0 0 14px}
+.verse{margin-top:16px;border:1px solid rgba(216,189,120,.4);background:linear-gradient(160deg,rgba(216,189,120,.14),rgba(255,255,255,.03));border-radius:16px;padding:15px;text-align:center}
+.verse .vt{font-size:16px;font-weight:700;color:#f3e7c4;line-height:1.95}
+.verse .vr{font-size:11px;color:var(--gold);margin-top:7px}
+.verse .vs{font-size:11px;color:var(--muted);margin-top:5px}
+.verse .vplay{display:inline-block;margin-top:11px;padding:8px 15px;border-radius:11px;border:1px solid rgba(216,189,120,.55);background:rgba(216,189,120,.12);color:#f0dca6;font-size:12px;font-weight:800}
+.verse .vplay:disabled{opacity:.65}
+.home{display:block;text-align:center;margin-top:13px;font-size:12px;color:var(--muted);text-decoration:none;border-bottom:1px dashed rgba(210,255,235,.25);padding-bottom:2px;width:fit-content;margin-left:auto;margin-right:auto}
+.foot{text-align:center;color:var(--muted);font-size:10.5px;padding:12px 0 14px;border-top:1px solid var(--line)}
+
+.hbtn{flex:0 0 auto;width:35px;height:35px;border-radius:11px;display:grid;place-items:center;border:1px solid var(--line);background:var(--glass);color:var(--mint);font-size:17px;text-decoration:none;line-height:1}
+.hbtn:active{background:rgba(140,227,183,.14)}
+.row .btn.back{flex:0 0 94px;color:var(--muted);font-size:12.5px}
+.btn:disabled{opacity:.38}
+.chip.set{color:#bfe9d4;border-color:rgba(140,227,183,.35);background:rgba(140,227,183,.09)}
+.mstem{font-size:14px;font-weight:700;line-height:1.5;margin:2px 0 10px;direction:ltr;text-align:left}
+.mstem .msa{display:block;direction:rtl;text-align:right;font-size:12px;color:var(--muted);font-weight:600;margin-top:4px;line-height:1.7}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;direction:ltr}
+.mcol{display:flex;flex-direction:column;gap:7px}
+.mitem{flex:1;border:1px solid var(--line);background:rgba(255,255,255,.045);border-radius:12px;padding:8px 9px;font-size:12px;line-height:1.35;text-align:left;direction:ltr;unicode-bidi:isolate;transition:background .15s,border-color .15s}
+.mitem.sel{border-color:rgba(216,189,120,.7);background:rgba(216,189,120,.14)}
+.mitem.ok{border-color:rgba(140,227,183,.8);background:rgba(140,227,183,.2);color:#dcfaec}
+.mitem.ok::after{content:"✓";float:right;color:#8ce3b7;font-weight:800;margin-left:6px}
+.mitem.bad{border-color:rgba(255,140,140,.75);background:rgba(255,110,110,.14)}
+.mitem .mar{display:block;direction:rtl;text-align:right;font-size:10.5px;color:var(--muted);margin-top:3px;line-height:1.6}
+.mitem:disabled{opacity:1}
+.mstat{margin-top:9px;font-size:11px;color:var(--muted);text-align:center;line-height:1.7}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="brand"><div class="bmark">MW</div><div><b>محمد وائل</b><small>NOSOCOMIAL · 33 Q</small></div></div>
+ <div class="hud"><div><b id="scnum">0</b><span>درجة</span></div><div><b id="pnum" dir="ltr">1 / 40</b><span>سؤال</span></div></div>
+ <a class="hbtn" href="index.html" aria-label="الرئيسية" title="الرئيسية">&#8962;</a>
+</header>
+<div class="pbar"><i id="pfill"></i></div>
+<main class="wrap" id="app"></main>
+<div class="foot">محمد وائل فؤاد حلمي · 01033567285</div>
+<script id="data" type="application/json">[{"st":"Definition · التعريف","s":"A child is admitted to hospital for pneumonia. Ten days later he develops a new infection caused by organisms acquired in the hospital. This infection is called:","sa":"طفل دخل المستشفى بسبب التهاب رئوي. بعد عشرة أيام جاله عدوى جديدة بميكروبات من المستشفى. العدوى دي اسمها:","o":["Community-acquired infection","Nosocomial (hospital-acquired) infection","Congenital infection","Allergic reaction"],"oa":["عدوى مكتسبة من المجتمع","عدوى مكتسبة من المستشفى","عدوى خلقية","تفاعل تحسسي"],"a":1,"w":"التعريف في الكتاب: عدوى بياخدها المريض في المستشفى وكان داخل لسبب تاني غير العدوى دي، وبعد أكتر من ٤٨ ساعة.","x":{"A":"المكتسبة من المجتمع هي اللي بتيجي من برّه قبل الدخول.","C":"الخلقية بتيجي من الأم قبل الولادة، مش من المستشفى.","D":"التفاعل التحسسي مش عدوى بميكروب."},"bs":["عدوى جديدة بعد الدخول بميكروب مستشفى","Nosocomial infection"],"nt":"","n":1},{"st":"Definition · التعريف","s":"Nosocomial infections are usually considered infections occurring:","sa":"العدوى المكتسبة من المستشفى بتُعتبر عادة عدوى بتحصل:","o":["Before hospital admission","Within the first hour of admission","More than 48 hours after admission","Only after discharge"],"oa":["قبل الدخول للمستشفى","خلال أول ساعة من الدخول","بعد أكتر من ٤٨ ساعة من الدخول","بعد الخروج بس"],"a":2,"w":"الكتاب: Infections occurring more than 48 hrs after admission are usually considered NIs.","x":{"A":"قبل الدخول تبقى عدوى مجتمعية مش مستشفوية.","B":"ساعة واحدة مش المدة المذكورة.","D":"العدوى بتحصل أثناء الإقامة، ومش شرط بعد الخروج."},"bs":["توقيت الـ NI","أكتر من 48 ساعة من الدخول"],"nt":"","n":2},{"st":"Impact · التأثير","s":"According to the lecture, nosocomial infections are one of the leading causes of:","sa":"حسب المحاضرة، العدوى المكتسبة من المستشفى من أهم أسباب:","o":["Death and disability","Malnutrition","Deafness","Anaemia"],"oa":["الوفاة والإعاقة","سوء التغذية","الصمم","الأنيميا"],"a":0,"w":"الكتاب: NIs are one of the leading causes of death and disability.","x":{"B":"سوء التغذية مش المذكور في التأثير.","C":"الصمم مش من التأثيرات المذكورة.","D":"الأنيميا مش من التأثيرات المذكورة."},"bs":["تأثير الـ NI","death and disability"],"nt":"","n":3},{"st":"Impact · التأثير","s":"Increased length of stay caused by surgical infections is:","sa":"زيادة مدة الإقامة بسبب العدوى الجراحية بتكون:","o":["1-2 days","3-20 days","30-40 days","60 days"],"oa":["١–٢ يوم","٣–٢٠ يوم","٣٠–٤٠ يوم","٦٠ يوم"],"a":1,"w":"الكتاب: Increased length of stay (3-20 days in surgical infections).","x":{"A":"يوم أو يومين مش الرقم المذكور.","C":"٣٠–٤٠ يوم مبالغة مش موجودة في الكتاب.","D":"٦٠ يوم مش مذكور."},"bs":["زيادة الإقامة في العدوى الجراحية","3-20 يوم"],"nt":"","n":4},{"st":"Impact · التأثير","s":"Which of the following is part of the economic costs of nosocomial infections?","sa":"أي من الآتي من التكلفة الاقتصادية للعدوى المكتسبة من المستشفى؟","o":["Shorter hospital stay","Reduced laboratory work","Fewer diagnostic studies","Increased use of drugs, laboratory and other diagnostic studies"],"oa":["إقامة أقصر في المستشفى","تقليل عمل المعمل","فحوصات تشخيصية أقل","زيادة استخدام الأدوية والتحاليل والفحوصات التشخيصية"],"a":3,"w":"الكتاب عدّد التكلفة: إقامة أطول، وغياب عن العمل، وزيادة استخدام الأدوية والتحاليل والفحوصات.","x":{"A":"الإقامة بتطول مش بتقصر.","B":"عمل المعمل بيزيد مش بيقل.","C":"الفحوصات بتزيد مش بتقل."},"bs":["التكلفة الاقتصادية","أدوية + تحاليل + فحوصات أكتر"],"nt":"","n":5},{"st":"Factors · العوامل","s":"Which of the following belongs to the microbial agent factors influencing nosocomial infections?","sa":"أي من الآتي من عوامل الميكروب اللي بتأثر في العدوى المكتسبة من المستشفى؟","o":["Resistance, intrinsic virulence and inoculum","Crowding within the hospital","Immune status of the patient","Age of the patient"],"oa":["المقاومة وقوة الميكروب وكمية المادة المعدية","الزحمة جوه المستشفى","حالة مناعة المريض","سن المريض"],"a":0,"w":"الكتاب تحت A. The microbial agent: Resistance, intrinsic virulence, inoculum of infective material. الباقي عوامل بيئية أو خاصة بالمريض.","x":{"B":"الزحمة عامل بيئي (environmental).","C":"المناعة عامل خاص بقابلية المريض.","D":"السن عامل خاص بقابلية المريض."},"bs":["عوامل الميكروب","resistance + virulence + inoculum"],"nt":"","n":6},{"st":"Factors · العوامل","s":"An infection acquired from a contaminated object is called:","sa":"العدوى اللي بتيجي من أداة أو شيء ملوث اسمها:","o":["Cross infection","Endogenous infection","Environmental infection","Community infection"],"oa":["عدوى متقاطعة","عدوى داخلية","عدوى بيئية","عدوى مجتمعية"],"a":2,"w":"الكتاب: Enviromental: from contaminated object، يعني عدوى بيئية من شيء ملوث.","x":{"A":"المتقاطعة من شخص تاني مش من أداة.","B":"الداخلية من ميكروبات المريض نفسه.","D":"المجتمعية من برّه المستشفى."},"bs":["من أداة ملوثة","Environmental infection"],"nt":"","n":7},{"st":"Factors · العوامل","s":"Infection transmitted from another person to a hospitalized patient is called:","sa":"العدوى اللي بتنتقل من شخص تاني لمريض في المستشفى اسمها:","o":["Endogenous infection","Cross infection","Environmental infection","Local infection"],"oa":["عدوى داخلية","عدوى متقاطعة","عدوى بيئية","عدوى موضعية"],"a":1,"w":"الكتاب: Cross infection: from other person، يعني من مريض تاني أو زائر أو من الفريق الطبي.","x":{"A":"الداخلية من ميكروبات المريض نفسه.","C":"البيئية من شيء ملوث.","D":"الموضعية مش من تصنيف المحاضرة."},"bs":["من شخص تاني","Cross infection"],"nt":"","n":8},{"st":"Factors · العوامل","s":"Which patient is at increased risk of developing a nosocomial infection?","sa":"أنهي مريض عنده خطر أعلى للإصابة بعدوى مكتسبة من المستشفى؟","o":["A healthy adult","A patient with normal immunity","A patient without underlying disease","A patient receiving immunosuppressive therapy"],"oa":["شخص بالغ سليم","مريض مناعته طبيعية","مريض من غير مرض أساسي","مريض بيتاخد أدوية مثبطة للمناعة"],"a":3,"w":"المناعة الضعيفة (immune suppress) من عوامل قابلية المريض في الكتاب، فالمريض ده أكتر عرضة.","x":{"A":"السليم مناعتة كويسة فخطره أقل.","B":"المناعة الطبيعية مش عامل خطر.","C":"وجود مرض أساسي هو اللي بيزود الخطر، مش عدم وجوده."},"bs":["أعلى خطر للعدوى","مريض مثبط المناعة"],"nt":"","n":9},{"st":"Factors · العوامل","s":"According to the lecture, which age group is more affected by nosocomial infections?","sa":"حسب المحاضرة، أنهي فئة عمرية أكتر تأثرًا بالعدوى المكتسبة من المستشفى؟","o":["Extremes of age","School-age children only","Adults only","Adolescents only"],"oa":["أطراف السن (أول العمر وآخره)","أطفال المدرسة بس","البالغين بس","المراهقين بس"],"a":0,"w":"الكتاب: Age: extremes of age are more affected، يعني الرضّع وكبار السن.","x":{"B":"المحاضرة مقلتش أطفال المدرسة بس.","C":"البالغين مش الفئة الأكتر تأثرًا.","D":"المراهقين مش الفئة المذكورة."},"bs":["أكتر فئة تأثرًا بالسن","Extremes of age"],"nt":"","n":10},{"st":"Factors · العوامل","s":"Which of the following is NOT a patient susceptibility factor for nosocomial infection?","sa":"أي من الآتي مش من عوامل قابلية المريض للعدوى المكتسبة؟","o":["Age","Immune status","Underlying disease","Crowding within the hospital"],"oa":["السن","حالة المناعة","المرض الأساسي","الزحمة جوه المستشفى"],"a":3,"w":"قابلية المريض بتتأثر بالسن والمناعة والمرض الأساسي والتدخلات. الزحمة عامل بيئي مش خاص بالمريض.","x":{"A":"السن من عوامل قابلية المريض.","B":"المناعة من عوامل قابلية المريض.","C":"المرض الأساسي من عوامل قابلية المريض."},"bs":["مش عامل قابلية للمريض","Crowding = environmental"],"nt":"","n":11},{"st":"Factors · العوامل","s":"Which underlying diseases are mentioned as increasing patient susceptibility?","sa":"أنهي أمراض أساسية المحاضرة ذكرتها كعوامل بتزود قابلية المريض؟","o":["Asthma and eczema","Fractures and sprains","Malignancies and diabetes mellitus","Myopia and cataract"],"oa":["الربو والأكزيما","الكسور والالتواءات","الأورام والسكر","قصر النظر والمياه البيضاء"],"a":2,"w":"الكتاب: Underlying disease as malignancies D.M، يعني الأورام (malignancies) والسكر (D.M).","x":{"A":"الربو والأكزيما مش مذكورين في العوامل.","B":"الكسور والالتواءات مش من العوامل المذكورة.","D":"قصر النظر والمياه البيضاء مش مذكورين."},"bs":["أمراض أساسية تزود الخطر","malignancies + D.M"],"nt":"","n":12},{"st":"Factors · العوامل","s":"Which diagnostic or therapeutic interventions are mentioned as increasing susceptibility to nosocomial infection?","sa":"أنهي تدخلات تشخيصية أو علاجية المحاضرة ذكرتها كعوامل بتزود القابلية للعدوى؟","o":["Physiotherapy and dressing","Biopsies and endoscopies","Hearing tests","Vision screening"],"oa":["العلاج الطبيعي وتغيير الغيار","أخذ العينات (البيوبسي) والمناظير","اختبارات السمع","فحص النظر"],"a":1,"w":"الكتاب: Diagnostic and therapeutic intervention such as biopsies, endoscopies.","x":{"A":"العلاج الطبيعي والغيار مش من التدخلات المذكورة.","C":"اختبارات السمع مش مذكورة.","D":"فحص النظر مش مذكور."},"bs":["تدخلات تزود الخطر","biopsies + endoscopies"],"nt":"","n":13},{"st":"Types · الأنواع","s":"Which of the following is one of the major types of nosocomial infections?","sa":"أي من الآتي من الأنواع الرئيسية للعدوى المكتسبة من المستشفى؟","o":["Surgical site infection","Diabetes mellitus","Iron deficiency anaemia","Asthma"],"oa":["عدوى مكان العملية","مرض السكر","أنيميا نقص الحديد","الربو"],"a":0,"w":"من الأنواع الرئيسية في الكتاب: urinary, respiratory, surgical site, blood stream, bone & joint, CNS، وغيرها.","x":{"B":"السكر مرض أساسي مش نوع عدوى.","C":"الأنيميا مش نوع عدوى.","D":"الربو مش نوع عدوى."},"bs":["نوع من أنواع الـ NI","Surgical site infection"],"nt":"","n":14},{"st":"Types · الأنواع","s":"According to the lecture, nosocomial urinary tract infections are:","sa":"حسب المحاضرة، عدوى المسالك البولية المكتسبة من المستشفى بتكون:","o":["The rarest type of nosocomial infection","The most fatal type of nosocomial infection","The most common, usually with less morbidity than other NIs","Never related to catheters"],"oa":["أندر نوع من العدوى المكتسبة","أخطر نوع من حيث الوفاة","الأكتر شيوعًا وعادة أقل في شدة المرض من غيرها","مش مرتبطة بالقسطرة خالص"],"a":2,"w":"الكتاب: The most common usually with less morbidity than other NIs، يعني أشهر نوع وأخف في الشدة.","x":{"A":"هي الأشهر مش الأندر.","B":"أقل في الشدة (morbidity) من غيرها.","D":"٨٠٪ منها مرتبطة بالقسطرة."},"bs":["عدوى المسالك المستشفوية","الأشهر وأقل morbidity"],"nt":"","n":15},{"st":"Types · الأنواع","s":"Approximately what percentage of nosocomial urinary tract infections are associated with indwelling catheters?","sa":"تقريبًا كام في المية من عدوى المسالك المكتسبة من المستشفى مرتبطة بالقسطرة البولية؟","o":["20%","40%","60%","80%"],"oa":["٢٠٪","٤٠٪","٦٠٪","٨٠٪"],"a":3,"w":"الكتاب: 80% of infections are associated with indwelling catheters.","x":{"A":"٢٠٪ أقل من الرقم المذكور.","B":"٤٠٪ مش الرقم المذكور.","C":"٦٠٪ مش الرقم المذكور."},"bs":["عدوى مسالك + قسطرة","80%"],"nt":"","n":16},{"st":"Types · الأنواع","s":"The bacteria responsible for nosocomial urinary infection usually arise from:","sa":"البكتيريا المسببة لعدوى المسالك المكتسبة من المستشفى عادة بتيجي من:","o":["Skin flora only","Gut flora such as E. coli or Klebsiella","Respiratory secretions","Blood"],"oa":["ميكروبات الجلد بس","ميكروبات الأمعاء زي الإيكولاي أو الكليبسيلا","إفرازات الجهاز التنفسي","الدم"],"a":1,"w":"الكتاب: The bacteria responsible usually arise from gut flora as E coli or Klebsiella.","x":{"A":"الجلد مصدر bacteremia، مش عدوى المسالك هنا.","C":"إفرازات الجهاز التنفسي مصدر عدوى الرئة.","D":"الدم مش مصدر العدوى في المسالك."},"bs":["ميكروب عدوى المسالك المستشفوية","gut flora: E. coli / Klebsiella"],"nt":"","n":17},{"st":"Types · الأنواع","s":"The incidence of surgical site infections varies from:","sa":"نسبة حدوث عدوى مكان العملية بتتراوح من:","o":["5-10%","20-30%","0.5-15%","50-60%"],"oa":["٥–١٠٪","٢٠–٣٠٪","٠٫٥–١٥٪","٥٠–٦٠٪"],"a":2,"w":"الكتاب: The incidence varies from 0.5-15%.","x":{"A":"٥–١٠٪ مش الرقم المذكور.","B":"٢٠–٣٠٪ مش الرقم المذكور.","D":"٥٠–٦٠٪ مبالغة مش موجودة."},"bs":["نسبة SSI","0.5–15%"],"nt":"","n":18},{"st":"Types · الأنواع","s":"The definition of surgical site infection is mainly:","sa":"تعريف عدوى مكان العملية أساسًا:","o":["Radiological","Laboratory only","Based on fever only","Clinical: purulent discharge around the wound or spreading cellulitis during the month after operation"],"oa":["إشعاعي","معملي بس","على أساس الحرارة بس","إكلينيكي: صديد حول الجرح أو التهاب خلوي منتشر خلال الشهر اللي بعد العملية"],"a":3,"w":"الكتاب: The definition is mainly clinical that is; purulent discharge around the wound or spreading cellulitis from the wound during the month after operation.","x":{"A":"التعريف مش إشعاعي.","B":"مش معملي بس.","C":"الحرارة لوحدها مش كفاية للتعريف."},"bs":["تعريف SSI","clinical: صديد/cellulitis خلال شهر"],"nt":"","n":19},{"st":"Types · الأنواع","s":"The source of surgical site infection is:","sa":"مصدر عدوى مكان العملية:","o":["Either exogenous or endogenous","Always exogenous only","Always endogenous only","Unknown"],"oa":["إما خارجي أو داخلي","خارجي بس دايمًا","داخلي بس دايمًا","غير معروف"],"a":0,"w":"الكتاب: Source is either exogenous or endogenous، يعني ممكن من برّه المريض أو من ميكروباته.","x":{"B":"مش خارجي بس.","C":"مش داخلي بس.","D":"المصدر معروف ومذكور في المحاضرة."},"bs":["مصدر SSI","exogenous أو endogenous"],"nt":"","n":20},{"st":"Types · الأنواع","s":"A patient develops purulent discharge around a surgical wound. This finding suggests:","sa":"مريض ظهر عنده صديد حول جرح العملية. النتيجة دي بتشير إلى:","o":["Urinary tract infection","Cystitis","Meningitis","Surgical site infection"],"oa":["عدوى المسالك البولية","التهاب المثانة","التهاب السحايا","عدوى مكان العملية"],"a":3,"w":"الصديد حول الجرح هو العلامة الإكلينيكية الأساسية لعدوى مكان العملية (SSI).","x":{"A":"عدوى المسالك أعراضها بولية.","B":"التهاب المثانة أعراضه حرقة وتبول متكرر.","C":"السحايا أعراضها عصبية وحرارة وتيبس الرقبة."},"bs":["صديد حول الجرح","Surgical site infection"],"nt":"","n":21},{"st":"Types · الأنواع","s":"Nosocomial pneumonia is defined by the presence of respiratory symptoms with at least:","sa":"الالتهاب الرئوي المكتسب من المستشفى بيتُعرَّف بوجود أعراض تنفسية مع على الأقل:","o":["One sign","Two signs","Three signs","Four signs"],"oa":["علامة واحدة","علامتين","تلات علامات","أربع علامات"],"a":1,"w":"الكتاب: Defined by the presence of respiratory symptoms with at least 2 signs.","x":{"A":"علامة واحدة مش كفاية حسب التعريف.","C":"التعريف قال علامتين على الأقل، مش تلاتة.","D":"أربع علامات مش شرط التعريف."},"bs":["تعريف الالتهاب الرئوي المستشفوي","أعراض + علامتين على الأقل"],"nt":"","n":22},{"st":"Types · الأنواع","s":"Which of the following is one of the signs used to define nosocomial pneumonia?","sa":"أي من الآتي من العلامات اللي بتُستخدم لتعريف الالتهاب الرئوي المكتسب من المستشفى؟","o":["Diarrhoea","Skin rash","Purulent sputum","Joint pain"],"oa":["إسهال","طفح جلدي","بلغم صديدي","ألم في المفاصل"],"a":2,"w":"العلامات في الكتاب: cough، purulent sputum، new infiltrate consistent with infection on chest radiography.","x":{"A":"الإسهال علامة معوية مش تنفسية.","B":"الطفح الجلدي مش من علامات التعريف.","D":"ألم المفاصل مش من علامات التعريف."},"bs":["علامة في تعريف الالتهاب الرئوي","purulent sputum"],"nt":"","n":23},{"st":"Types · الأنواع","s":"Patients at risk of nosocomial pneumonia are ventilated patients with a daily risk of:","sa":"المرضى المعرّضين لخطر الالتهاب الرئوي المستشفوي هما المرضى على التنفس الصناعي، وخطرهم اليومي:","o":["0.3% per day","3% per day","30% per day","50% per day"],"oa":["٠٫٣٪ كل يوم","٣٪ كل يوم","٣٠٪ كل يوم","٥٠٪ كل يوم"],"a":1,"w":"الكتاب: Patients at risk are ventilated pts (3%/day), patients with seizure or coma.","x":{"A":"٠٫٣٪ مش الرقم المذكور.","C":"٣٠٪ مبالغة.","D":"٥٠٪ مبالغة."},"bs":["مرضى التنفس الصناعي","3% كل يوم"],"nt":"","n":24},{"st":"Prevention · الوقاية","s":"Which of the following is an important measure for preventing nosocomial infections?","sa":"أي من الآتي إجراء مهم للوقاية من العدوى المكتسبة من المستشفى؟","o":["Frequent patient transfer","Inadequate hand washing","Proper hand hygiene","Unnecessary catheterization"],"oa":["نقل المريض بشكل متكرر","غسل أيدي غير كافي","نظافة الأيدي بشكل صحيح","قسطرة من غير داعي"],"a":2,"w":"الوقاية في المحاضرة بتقوم على الحد من انتقال الميكروبات بين المرضى، وأهم إجراء عملي هو نظافة الأيدي.","x":{"A":"النقل المتكرر عامل خطر مش وقاية.","B":"غسل الأيدي غير الكافي بيزود العدوى.","D":"القسطرة من غير داعي بتزود خطر عدوى المسالك."},"bs":["أهم إجراء وقاية","Proper hand hygiene"],"nt":"","n":25},{"st":"Types · الأنواع","s":"Nosocomial bacteremia represents what percentage of nosocomial infections?","sa":"تسمم الدم المكتسب من المستشفى بيمثّل كام في المية من العدوى المكتسبة؟","o":["50%","25%","15%","5%"],"oa":["٥٠٪","٢٥٪","١٥٪","٥٪"],"a":3,"w":"الكتاب: Represent 5% of NIs but case fatality is high، يعني نسبة قليلة بس خطيرة.","x":{"A":"٥٠٪ دي نسبة الوفيات لبعض الميكروبات مش نسبة الحدوث.","B":"٢٥٪ مش الرقم المذكور.","C":"١٥٪ مش الرقم المذكور."},"bs":["نسبة bacteremia من الـ NI","5%"],"nt":"","n":26},{"st":"Types · الأنواع","s":"Case fatality of nosocomial bacteremia is high, more than ... for some organisms:","sa":"نسبة الوفاة في تسمم الدم المكتسب من المستشفى عالية، وأكتر من ... لبعض الميكروبات:","o":["5%","10%","50%","2%"],"oa":["٥٪","١٠٪","٥٠٪","٢٪"],"a":2,"w":"الكتاب: case fatality is high (more than 50% for some organisms).","x":{"A":"٥٪ قليلة جدًا.","B":"١٠٪ مش الرقم المذكور.","D":"٢٪ مش الرقم المذكور."},"bs":["وفيات bacteremia","أكتر من 50%"],"nt":"","n":27},{"st":"Types · الأنواع","s":"The source of infection in nosocomial bacteremia is usually:","sa":"مصدر العدوى في تسمم الدم المكتسب من المستشفى عادة:","o":["Urine in the bladder","The resident or transient cutaneous flora at the entry site of the IVD","Sputum in the bronchi","Food in the stomach"],"oa":["البول في المثانة","ميكروبات الجلد المقيمة أو العابرة عند مكان دخول القسطرة الوريدية","البلغم في الشعب","الأكل في المعدة"],"a":1,"w":"الكتاب: The resident or transient cutaneous flora is the source of infection usually at the entry site of IVD.","x":{"A":"البول مصدر عدوى المسالك.","C":"البلغم مصدر عدوى الرئة.","D":"الأكل مصدر عدوى هضمية مش bacteremia."},"bs":["مصدر bacteremia","cutaneous flora عند مدخل القسطرة"],"nt":"","n":28},{"st":"Types · الأنواع","s":"Which factor increases the risk of nosocomial bacteremia related to an intravenous catheter?","sa":"أنهي عامل بيزود خطر تسمم الدم المكتسب من المستشفى المرتبط بالقسطرة الوريدية؟","o":["Short catheterization period","Proper aseptic technique","Length of catheterization","Early catheter removal"],"oa":["مدة قسطرة قصيرة","تعقيم صحيح","طول مدة القسطرة","إزالة القسطرة بدري"],"a":2,"w":"الكتاب: The main risk factors are the length of catheterization, level of asepsis at insertion and continuing catheter care.","x":{"A":"المدة القصيرة بتقلل الخطر مش بتزوده.","B":"التعقيم الصحيح بيقلل الخطر.","D":"الإزالة البدري بتقلل الخطر."},"bs":["خطر bacteremia من القسطرة","طول مدة القسطرة"],"nt":"","n":29},{"st":"Types · الأنواع","s":"The most common nosocomial infection in children, especially by rotavirus, is:","sa":"أشهر عدوى مكتسبة من المستشفى عند الأطفال، وخصوصًا بفيروس الروتا، هي:","o":["Pneumonia","Bacteremia","Surgical site infection","Gastroenteritis"],"oa":["الالتهاب الرئوي","تسمم الدم","عدوى مكان العملية","النزلة المعوية"],"a":3,"w":"الكتاب: Gastroenteritis: the most common nosocomial infection in children especially by rotavirus.","x":{"A":"الالتهاب الرئوي أشهر في مرضى التنفس الصناعي.","B":"الـ bacteremia نسبتها ٥٪ بس.","C":"عدوى الجرح مرتبطة بالعمليات."},"bs":["أشهر عدوى مستشفوية في الأطفال","Gastroenteritis (rotavirus)"],"nt":"","n":30},{"st":"Prevention · الوقاية","s":"Which of the following is one of the ways of limiting transmission of organisms between patients?","sa":"أي من الآتي من طرق الحد من انتقال الميكروبات بين المرضى؟","o":["Adequate hand wash and glove use","Frequent transfer of patients between units","Crowding within the hospital","Unnecessary catheterization"],"oa":["غسل الأيدي بشكل كافي واستخدام الجوانتي","نقل المرضى بشكل متكرر بين الأقسام","الزحمة جوه المستشفى","قسطرة من غير داعي"],"a":0,"w":"بنود الوقاية في الكتاب: hand wash and glove use، aseptic practice، isolation strategies، sterilization and disinfection. الباقي عوامل خطر مش وقاية.","x":{"B":"النقل المتكرر عامل خطر بيزود العدوى.","C":"الزحمة عامل بيئي بيزود الخطر.","D":"القسطرة من غير داعي بتزود عدوى المسالك."},"bs":["طريقة للحد من الانتقال","hand wash + gloves"],"nt":"","n":31},{"st":"Prevention · الوقاية","s":"Which of the following is NOT one of the ways of limiting transmission of organisms between patients?","sa":"أي من الآتي مش من طرق الحد من انتقال الميكروبات بين المرضى؟","o":["Appropriate aseptic practice","Frequent transfer of patients between units","Isolation strategies","Sterilization and disinfection practices"],"oa":["ممارسة التعقيم بشكل مناسب","نقل المرضى بشكل متكرر بين الأقسام","استراتيجيات العزل","ممارسات التعقيم والتطهير"],"a":1,"w":"الوقاية في الكتاب أربع بنود: hand wash و gloves، aseptic practice، isolation strategies، sterilization and disinfection. النقل المتكرر عامل خطر.","x":{"A":"التعقيم من بنود الوقاية.","C":"العزل من بنود الوقاية.","D":"التعقيم والتطهير من بنود الوقاية."},"bs":["مش من طرق الوقاية","frequent transfer of patients"],"nt":"","n":32},{"st":"Prevention · الوقاية","s":"According to the lecture, infection control is the responsibility of:","sa":"حسب المحاضرة، مكافحة العدوى مسؤولية:","o":["Doctors only","Nurses only","All healthcare professionals; doctors, nurses, therapists, pharmacists, engineers and others","The infection control team only"],"oa":["الأطباء بس","التمريض بس","كل العاملين في الرعاية الصحية؛ أطباء وتمريض وأخصائيين وصيادلة ومهندسين وغيرهم","فريق مكافحة العدوى بس"],"a":2,"w":"الكتاب: Infection control is the responsibility of all healthcare professionals; doctors, nurses, therapists, pharmacists, engineers and others.","x":{"A":"مش الأطباء بس.","B":"مش التمريض بس.","D":"مش فريق مكافحة العدوى بس، المسؤولية على الكل."},"bs":["مسؤولية مكافحة العدوى","كل العاملين في الرعاية الصحية"],"nt":"","n":33}]</script>
+<script>
+var DATA=JSON.parse(document.getElementById('data').textContent);
+var KEY='mw-peds-nosocomial-v1', VKEY='mw-peds-nosocomial-v1-verse';
+var S={q:[],i:0,picks:{},stage:0,vi:null,mt:{}};
+var REV={ar:0,bs:0}, SEL={l:null,r:null};
+var ALL=DATA.map(function(_,i){return i});
+function esc(s){return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function load(){try{var r=localStorage.getItem(KEY);if(!r)return;var o=JSON.parse(r);if(o&&o.q&&o.q.length){S=o;S.picks=S.picks||{};S.mt=S.mt||{};S.stage=S.stage||0;if(S.i>S.q.length-1)S.i=S.q.length-1}}catch(e){}}
+function okItem(idx){var q=DATA[idx];
+ if(q.ty==='m'){var st=S.mt[idx];return !!(st&&Object.keys(st.pairs).length===q.pr.length&&st.wrong===0)}
+ var p=S.picks[idx];return !!p&&p==='ABCD'[q.a]}
+function answered(idx){var q=DATA[idx];
+ if(q.ty==='m'){var st=S.mt[idx];return !!(st&&Object.keys(st.pairs).length===q.pr.length)}
+ return !!S.picks[idx]}
+function score(){var c=0;S.q.forEach(function(i){if(okItem(i))c++});return c*2}
+function maxMarks(){return (S.q.length||DATA.length)*2}
+function tone(kind){
+ try{
+  var AC=window.__ac||(window.__ac=new (window.AudioContext||window.webkitAudioContext)());
+  if(AC.state==='suspended')AC.resume();
+  var seq=kind==='ok'?[[523.25,0,.15],[659.25,.1,.15],[783.99,.2,.22]]:[[196,0,.25],[164.81,.14,.28]];
+  seq.forEach(function(p){
+   var o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+p[1];
+   o.type='sine';o.frequency.setValueAtTime(p[0],t);
+   g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(p[2],t+.03);
+   g.gain.exponentialRampToValueAtTime(.0001,t+p[2]+.16);
+   o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+p[2]+.2);
+  });
+ }catch(e){}
+}
+function buzz(k){try{if(navigator.vibrate)navigator.vibrate(k==='ok'?[28]:[60,50,80])}catch(e){}}
+function optHTML(L,txt,q,pick){
+ var corr='ABCD'[q.a],cls='',mk='';
+ if(pick){
+  if(L===corr){cls=' correct';mk='<span class="mk" style="color:#8ce3b7">✓</span>'}
+  else if(L===pick){cls=' wrong';mk='<span class="mk" style="color:#ff9b9b">✕</span>'}
+ }
+ return '<button class="opt'+cls+'" data-l="'+L+'"'+(pick?' disabled':'')+'>'+
+  '<span class="lt">'+L+'</span><span class="ot" dir="ltr">'+esc(txt)+'</span>'+mk+'</button>';
+}
+
+function render(){
+ var app=document.getElementById('app'), total=S.q.length||DATA.length;
+ document.getElementById('pnum').textContent=(S.stage>0?total:(S.i+1))+' / '+total;
+ document.getElementById('scnum').textContent=score();
+ document.getElementById('pfill').style.width=((S.stage>0?1:S.i/total)*100)+'%';
+ if(S.stage===1){app.innerHTML=verseHTML();bindVerse();window.scrollTo(0,0);return}
+ if(S.stage===2){app.innerHTML=doneHTML();bindDone();window.scrollTo(0,0);return}
+ var idx=S.q[S.i],q=DATA[idx];
+ if(q.ty==='m'){matchRender(app,idx,q,total);return}
+ var pick=S.picks[idx]||null;
+ var h='<section class="card"><div class="qhead"><span class="chip set">'+esc(q.st)+'</span><span class="qidx">سؤال '+(S.i+1)+' من '+total+'</span></div>'+
+  '<div class="stem" dir="ltr">'+esc(q.s)+'</div><div class="opts">';
+ q.o.forEach(function(t,i){h+=optHTML('ABCD'[i],t,q,pick)});
+ h+='</div></section>';
+ if(pick){
+  var corr='ABCD'[q.a];
+  if(pick!==corr){
+   h+='<div class="fb bad"><h4>ليه اختيارك «'+pick+'» غلط</h4><p>'+esc(q.x[pick]||'')+'</p></div>';
+   h+='<div class="fb good"><h4>وليه «'+corr+'» هي الصح</h4><p>'+esc(q.w)+'</p></div>';
+  }else{
+   h+='<div class="fb good"><h4>صح</h4><p>'+esc(q.w)+'</p></div>';
+  }
+  if(q.nt)h+='<div class="fb note"><h4>خد بالك</h4><p>'+esc(q.nt)+'</p></div>';
+ }
+ h+=panels(q);
+ h+='<div class="row"><button class="btn back" id="back"'+(S.i===0?' disabled':'')+'>→ رجوع</button><button class="btn primary" id="next">'+(S.i+1>=total?'خلّص وشوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+ if(!pick)h+='<div class="hint">اختار إجابة من الأربعة، وهتعرف على طول ليه هي صح أو غلط.<br>«اشرح وترجم» يفتح الترجمة، و«البصمجة» تفتح بصمة السؤال.</div>';
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('.opt'),function(b){b.onclick=function(){pickOpt(b.getAttribute('data-l'))}});
+ bindCommon(idx);
+}
+function panels(q){
+ var h='<div class="row"><button class="btn'+(REV.ar?' on':'')+'" id="bar">اشرح وترجم</button><button class="btn'+(REV.bs?' on':'')+'" id="bbs">البصمجة</button></div>';
+ if(REV.ar){
+  h+='<div class="panel"><div class="pt">ترجمة السؤال</div><div style="margin-bottom:8px">'+esc(q.sa)+'</div>';
+  if(q.ty==='m'){
+   h+='<div class="pt">ترجمة العمودين</div>';
+   q.pr.forEach(function(p,i){h+='<div class="tr"><b>'+(i+1)+'</b>'+esc(p[2])+' = '+esc(p[3])+'</div>'});
+  }else{
+   h+='<div class="pt">ترجمة الاختيارات</div>';
+   q.o.forEach(function(t,i){h+='<div class="tr"><b>'+'ABCD'[i]+'</b>'+esc(q.oa[i])+'</div>'});
+  }
+  h+='</div>';
+ }
+ if(REV.bs){
+  var ans=q.bs[1], ansTxt=/^[A-D]$/.test(ans)?('الاختيار '+ans):ans;
+  h+='<div class="panel gold"><div class="pt">بصمة السؤال</div><div class="bsline">'+esc(q.bs[0])+' ← <em>'+esc(ansTxt)+'</em></div></div>';
+ }
+ return h;
+}
+function bindCommon(idx){
+ document.getElementById('bar').onclick=function(){REV.ar=REV.ar?0:1;render()};
+ document.getElementById('bbs').onclick=function(){REV.bs=REV.bs?0:1;render()};
+ document.getElementById('back').onclick=function(){if(S.i<=0)return;S.i--;REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0)};
+ document.getElementById('next').onclick=function(){
+  if(!answered(S.q[S.i])){var c=document.querySelector('.card');c.style.transition='transform .12s';c.style.transform='translateX(-4px)';setTimeout(function(){c.style.transform='none'},120);return}
+  if(S.i+1>=S.q.length){S.stage=1;save();render();return}
+  S.i++;REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0);
+ };
+}
+function pickOpt(L){
+ var idx=S.q[S.i];if(S.picks[idx])return;
+ S.picks[idx]=L;save();
+ var ok=L==='ABCD'[DATA[idx].a];tone(ok?'ok':'no');buzz(ok?'ok':'no');
+ render();
+}
+
+function matchRender(app,idx,q,total){
+ var st=S.mt[idx]||(S.mt[idx]={pairs:{},wrong:0});
+ var done=Object.keys(st.pairs).length===q.pr.length;
+ var h='<section class="card"><div class="qhead"><span class="chip set">'+esc(q.st)+'</span><span class="qidx">سؤال '+(S.i+1)+' من '+total+'</span></div>';
+ h+='<div class="mstem">'+esc(q.s)+'<span class="msa">'+esc(q.sa)+'</span></div><div class="mgrid"><div class="mcol">';
+ q.pr.forEach(function(p,i){
+  var m=st.pairs[i]!==undefined;
+  h+='<button class="mitem'+(m?' ok':'')+(SEL.l===i?' sel':'')+'" data-side="l" data-i="'+i+'"'+(m?' disabled':'')+'>'+esc(p[0])+(REV.ar?'<span class="mar">'+esc(p[2])+'</span>':'')+'</button>';
+ });
+ h+='</div><div class="mcol">';
+ q.ord.forEach(function(j){
+  var m=false;for(var k in st.pairs){if(st.pairs[k]===j){m=true;break}}
+  h+='<button class="mitem'+(m?' ok':'')+(SEL.r===j?' sel':'')+'" data-side="r" data-i="'+j+'"'+(m?' disabled':'')+'>'+esc(q.pr[j][1])+(REV.ar?'<span class="mar">'+esc(q.pr[j][3])+'</span>':'')+'</button>';
+ });
+ h+='</div></div><div class="mstat">'+(done?(st.wrong?('خلّصت الخمسة، بس وقعت في '+st.wrong+' غلط'):'الخمسة كلهم صح'):('اتوصّل '+Object.keys(st.pairs).length+' من '+q.pr.length+' · دوس على كلمة من الشمال وبعدها معناها من اليمين'))+'</div>';
+ h+='</section>';
+ if(done){
+  h+=st.wrong?'<div class="fb bad"><h4>السؤال ده محسوب غلط</h4><p>كل غلطة في التوصيل بتلغيه، لأن كل جزء بيتقاس لوحده.</p></div>':'<div class="fb good"><h4>صح</h4><p>'+esc(q.w)+'</p></div>';
+ }
+ h+=panels(q);
+ h+='<div class="row"><button class="btn back" id="back"'+(S.i===0?' disabled':'')+'>→ رجوع</button><button class="btn primary" id="next">'+(S.i+1>=total?'خلّص وشوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('.mitem'),function(b){
+  b.onclick=function(){
+   var side=b.getAttribute('data-side'),i=parseInt(b.getAttribute('data-i'),10);
+   if(side==='l')SEL.l=(SEL.l===i?null:i);else SEL.r=(SEL.r===i?null:i);
+   if(SEL.l!==null&&SEL.r!==null)checkPair(idx,q);else render();
+  };
+ });
+ bindCommon(idx);
+}
+function checkPair(idx,q){
+ var st=S.mt[idx];
+ if(SEL.l===SEL.r){
+  st.pairs[SEL.l]=SEL.r;SEL={l:null,r:null};tone('ok');buzz('ok');save();render();
+ }else{
+  st.wrong++;tone('no');buzz('no');save();
+  [].forEach.call(document.querySelectorAll('.mitem.sel'),function(b){b.classList.add('bad')});
+  SEL={l:null,r:null};
+  setTimeout(function(){render()},430);
+ }
+}
+function verseHTML(){
+ var v=verseOf();
+ return '<section class="card"><div class="qhead"><span class="chip set">قبل النتيجة</span><span class="qidx">'+S.q.length+' / '+S.q.length+'</span></div>'+
+  '<div class="verse" style="margin-top:2px"><div class="vt">'+esc(v.t)+'</div><div class="vr">'+esc(v.r)+'</div><div class="vs">صدقة على روح بابا حبيبي</div></div>'+
+  '<div class="row"><button class="btn primary" id="vgo">اسمع الآية على روح بابا محمد وائل</button></div>'+
+  '</section>';
+}
+function bindVerse(){
+ var v=verseOf(),btn=document.getElementById('vgo');
+ btn.onclick=function(){playVerse(v,btn);S.stage=2;save();render();window.scrollTo(0,0)};
+}
+function doneHTML(){
+ var total=S.q.length,mk=score(),max=total*2,pct=max?Math.round(mk/max*100):0;
+ var wrong=S.q.filter(function(i){return !okItem(i)});
+ var msg=pct>=90?'ممتاز، إنت جاهز للامتحان.':pct>=75?'كويس جدًا، باقي حاجات صغيرة تراجعها.':pct>=50?'مقبول، راجع الغلط وبعدين أعد.':'محتاج مراجعة، ابدأ بالغلط وبعدين أعد الامتحان.';
+ var h='<section class="card done"><div class="big" dir="ltr">'+mk+'<span> / '+max+'</span></div><p class="dmsg">'+msg+'</p><p class="dsub">'+pct+'% · غلط '+wrong.length+' · كل سؤال درجتين</p>';
+ h+='<div class="row">'+(wrong.length?'<button class="btn" id="onlywrong">افتح الغلط بس ('+wrong.length+')</button>':'')+'<button class="btn primary" id="again">أعد من الأول</button></div>';
+ h+='<a class="home" href="index.html">رجوع للرئيسية</a></section>';
+ return h;
+}
+function bindDone(){
+ var ow=document.getElementById('onlywrong');
+ if(ow)ow.onclick=function(){
+  var w=S.q.filter(function(i){return !okItem(i)});
+  S.q=w;S.i=0;S.stage=0;REV.ar=0;REV.bs=0;SEL={l:null,r:null};S.mt={};
+  S.picks={};save();render();window.scrollTo(0,0);
+ };
+ document.getElementById('again').onclick=function(){
+  S={q:ALL.slice(),i:0,picks:{},stage:0,vi:null,mt:{}};REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0);
+ };
+}
+
+var VERSES=[
+ {t:'وَقُل رَّبِّ زِدْنِي عِلْمًا',r:'سورة طه: 114',a:['020114']},
+ {t:'يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ',r:'سورة المجادلة: 11',a:['058011']},
+ {t:'هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ',r:'سورة الزمر: 9',a:['039009']},
+ {t:'إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ',r:'سورة فاطر: 28',a:['035028']},
+ {t:'اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ',r:'سورة العلق: 1',a:['096001']},
+ {t:'يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ',r:'سورة البقرة: 153',a:['002153']},
+ {t:'وَبَشِّرِ الصَّابِرِينَ الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ',r:'سورة البقرة: 155-156',a:['002155','002156']},
+ {t:'فَإِنَّ مَعَ الْعُسْرِ يُسْرًا إِنَّ مَعَ الْعُسْرِ يُسْرًا',r:'سورة الشرح: 5-6',a:['094005','094006']},
+ {t:'وَمَن يَصْبِرْ وَيَغْفِرْ إِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ',r:'سورة الشورى: 43',a:['042043']},
+ {t:'إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ',r:'سورة الزمر: 10',a:['039010']},
+ {t:'وَاصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ',r:'سورة هود: 115',a:['011115']},
+ {t:'رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي',r:'سورة طه: 25-26',a:['020025','020026']}
+];
+
+var AYAH='https://everyayah.com/data/Minshawy_Murattal_128kbps/';
+var VAUD=null;
+function nextVerseIndex(){var i=-1;try{i=parseInt(localStorage.getItem(VKEY)||'-1',10)}catch(e){}i=(i+1)%VERSES.length;try{localStorage.setItem(VKEY,String(i))}catch(e){}return i}
+function playVerse(v,btn){
+ btn=btn||document.getElementById('vplay');
+ var list=v.a||[];if(!list.length){if(btn)btn.textContent='مفيش تسجيل للسورة دي';return}
+ try{if(VAUD)VAUD.pause()}catch(e){}
+ var i=0;if(btn){btn.disabled=true;btn.textContent='بيتشغّل…'}
+ function fail(){if(btn){btn.disabled=false;btn.textContent='مش قادر يشغّل الصوت'}}
+ function step(){
+  if(i>=list.length){if(btn){btn.disabled=false;btn.textContent='اسمع الآية على روح بابا محمد وائل'}return}
+  var a=new Audio(AYAH+list[i]+'.mp3');VAUD=a;i++;
+  a.onended=step;a.onerror=fail;
+  var p=a.play();if(p&&p.catch)p.catch(fail);
+ }
+ step();
+}
+
+
+
+function verseOf(){if(S.vi===null||S.vi===undefined){S.vi=nextVerseIndex();save()}return VERSES[S.vi%VERSES.length]}
+load();
+if(!S.q.length)S.q=ALL.slice();
+render();
+
+</script>
+</body>
+</html>

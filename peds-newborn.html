@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071c19">
+<title>طب أطفال · The Newborn · ٣٠ سؤال</title>
+<meta name="description" content="كويز المولود الجديد: ٣٠ سؤال من صفحة ٤٨ في كتابه، تصحيح فوري وشرح وترجمة وبصمجة لكل سؤال.">
+<style>
+html{background:#071c19}
+:root{--bg:#071c19;--text:#effaf5;--muted:#a7c2b7;--line:rgba(210,255,235,.14);--glass:rgba(255,255,255,.055);--mint:#8ce3b7;--gold:#d8bd78;--red:#ff9b9b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{display:flex;flex-direction:column;margin:0;background:radial-gradient(ellipse at 80% 0%,#17483a 0,transparent 42%),linear-gradient(160deg,#071c19,#09251f 55%,#061613);color:var(--text);font-family:'Cairo','Noto Sans Arabic','Noto Kufi Arabic',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;min-height:100vh;line-height:1.7;font-size:15px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:9px 13px;background:rgba(7,28,25,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:9px;flex:1;min-width:0}
+.bmark{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;font-weight:800;font-size:14px;letter-spacing:-.5px}
+.brand b{display:block;font-size:12.5px;line-height:1.15}
+.brand small{display:block;font-size:7.5px;letter-spacing:1.2px;color:var(--gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hud{display:flex;gap:7px;align-items:center}
+.hud div{background:var(--glass);border:1px solid var(--line);border-radius:11px;padding:4px 9px;text-align:center;min-width:52px}
+.hud b{display:block;font-size:12.5px;color:var(--mint);line-height:1.3;white-space:nowrap}
+.hud div{padding:4px 10px}
+.hud span{display:block;font-size:8.5px;color:var(--muted)}
+.pbar{height:3px;background:rgba(255,255,255,.07)}
+.pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4aa980,#a0edc5);transition:width .3s}
+.wrap{width:min(680px,100% - 22px);margin:0 auto;padding:14px 0 20px;flex:1}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:12px 13px 13px}
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+.chip{font-size:10px;font-weight:700;color:var(--gold);border:1px solid rgba(216,189,120,.4);background:rgba(216,189,120,.1);border-radius:9px;padding:2px 8px}
+.qidx{font-size:10.5px;color:var(--muted)}
+.stem{direction:ltr;text-align:left;font-size:17px;font-weight:700;line-height:1.42;letter-spacing:-.2px;margin:2px 0 11px;unicode-bidi:isolate}
+.opt{display:flex;align-items:center;gap:10px;width:100%;text-align:right;background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:13px;padding:9px 11px;margin-bottom:7px;transition:background .15s,border-color .15s}
+.opt:last-child{margin-bottom:0}
+.opt .lt{flex:0 0 25px;height:25px;border-radius:8px;display:grid;place-items:center;background:rgba(140,227,183,.13);color:var(--mint);font-weight:800;font-size:11.5px}
+.opt .ot{flex:1;direction:ltr;text-align:left;unicode-bidi:isolate;font-size:14px;line-height:1.35}
+.opt .mk{flex:0 0 auto;font-size:14px;font-weight:800}
+.opt.correct{border-color:rgba(140,227,183,.65);background:rgba(140,227,183,.13)}
+.opt.correct .lt{background:rgba(140,227,183,.3)}
+.opt.wrong{border-color:rgba(255,140,140,.6);background:rgba(255,110,110,.11)}
+.opt.wrong .lt{background:rgba(255,140,140,.25);color:#ffd0d0}
+.opt:disabled{opacity:1}
+.fb{border-radius:14px;padding:9px 11px;margin-top:8px;font-size:13px;line-height:1.8}
+.fb.bad{border:1px solid rgba(255,140,140,.35);background:rgba(255,110,110,.08)}
+.fb.good{border:1px solid rgba(140,227,183,.35);background:rgba(140,227,183,.08)}
+.fb.note{border:1px dashed rgba(216,189,120,.5);background:rgba(216,189,120,.07)}
+.fb h4{margin:0 0 3px;font-size:11.5px;font-weight:800;letter-spacing:.2px}
+.fb.bad h4{color:#ffbcbc}.fb.good h4{color:var(--mint)}.fb.note h4{color:var(--gold)}
+.fb p{margin:0}
+.row{display:flex;gap:8px;margin-top:9px}
+.btn{flex:1;border-radius:13px;padding:11px 10px;font-size:13px;font-weight:800;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--text)}
+.btn.on{border-color:rgba(140,227,183,.55);background:rgba(140,227,183,.13);color:var(--mint)}
+.btn.primary{background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;border:0;font-size:14px}
+.panel{margin-top:8px;border:1px solid var(--line);background:rgba(0,0,0,.18);border-radius:14px;padding:10px 11px;font-size:13px;line-height:1.85}
+.panel .pt{font-size:10.5px;font-weight:800;color:var(--gold);margin-bottom:5px;letter-spacing:.3px}
+.tr{margin-bottom:4px;padding-right:2px}
+.tr b{display:inline-block;min-width:16px;color:var(--gold);font-size:11.5px;font-weight:800;margin-left:6px}
+.hint{color:var(--muted);font-size:11.5px;text-align:center;margin-top:13px;line-height:1.9;opacity:.9}
+.panel.gold{border-color:rgba(216,189,120,.4);background:rgba(216,189,120,.09)}
+.bsline{font-size:14px;font-weight:700;color:#f3e7c4}
+.bsline em{font-style:normal;color:var(--gold);font-weight:800}
+.done{text-align:center}
+.big{font-size:52px;font-weight:800;line-height:1;color:var(--mint);letter-spacing:-2px}
+.big span{font-size:19px;color:var(--muted);letter-spacing:0;font-weight:700}
+.dmsg{margin:9px 0 3px;font-size:14px}
+.dsub{color:var(--muted);font-size:12px;margin:0 0 14px}
+.verse{margin-top:16px;border:1px solid rgba(216,189,120,.4);background:linear-gradient(160deg,rgba(216,189,120,.14),rgba(255,255,255,.03));border-radius:16px;padding:15px;text-align:center}
+.verse .vt{font-size:16px;font-weight:700;color:#f3e7c4;line-height:1.95}
+.verse .vr{font-size:11px;color:var(--gold);margin-top:7px}
+.verse .vs{font-size:11px;color:var(--muted);margin-top:5px}
+.verse .vplay{display:inline-block;margin-top:11px;padding:8px 15px;border-radius:11px;border:1px solid rgba(216,189,120,.55);background:rgba(216,189,120,.12);color:#f0dca6;font-size:12px;font-weight:800}
+.verse .vplay:disabled{opacity:.65}
+.home{display:block;text-align:center;margin-top:13px;font-size:12px;color:var(--muted);text-decoration:none;border-bottom:1px dashed rgba(210,255,235,.25);padding-bottom:2px;width:fit-content;margin-left:auto;margin-right:auto}
+.foot{text-align:center;color:var(--muted);font-size:10.5px;padding:12px 0 14px;border-top:1px solid var(--line)}
+
+.hbtn{flex:0 0 auto;width:35px;height:35px;border-radius:11px;display:grid;place-items:center;border:1px solid var(--line);background:var(--glass);color:var(--mint);font-size:17px;text-decoration:none;line-height:1}
+.hbtn:active{background:rgba(140,227,183,.14)}
+.row .btn.back{flex:0 0 94px;color:var(--muted);font-size:12.5px}
+.btn:disabled{opacity:.38}
+.chip.set{color:#bfe9d4;border-color:rgba(140,227,183,.35);background:rgba(140,227,183,.09)}
+.mstem{font-size:14px;font-weight:700;line-height:1.5;margin:2px 0 10px;direction:ltr;text-align:left}
+.mstem .msa{display:block;direction:rtl;text-align:right;font-size:12px;color:var(--muted);font-weight:600;margin-top:4px;line-height:1.7}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;direction:ltr}
+.mcol{display:flex;flex-direction:column;gap:7px}
+.mitem{flex:1;border:1px solid var(--line);background:rgba(255,255,255,.045);border-radius:12px;padding:8px 9px;font-size:12px;line-height:1.35;text-align:left;direction:ltr;unicode-bidi:isolate;transition:background .15s,border-color .15s}
+.mitem.sel{border-color:rgba(216,189,120,.7);background:rgba(216,189,120,.14)}
+.mitem.ok{border-color:rgba(140,227,183,.8);background:rgba(140,227,183,.2);color:#dcfaec}
+.mitem.ok::after{content:"✓";float:right;color:#8ce3b7;font-weight:800;margin-left:6px}
+.mitem.bad{border-color:rgba(255,140,140,.75);background:rgba(255,110,110,.14)}
+.mitem .mar{display:block;direction:rtl;text-align:right;font-size:10.5px;color:var(--muted);margin-top:3px;line-height:1.6}
+.mitem:disabled{opacity:1}
+.mstat{margin-top:9px;font-size:11px;color:var(--muted);text-align:center;line-height:1.7}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="brand"><div class="bmark">MW</div><div><b>محمد وائل</b><small>PEDS · NEWBORN · 30 Q</small></div></div>
+ <div class="hud"><div><b id="scnum">0</b><span>درجة</span></div><div><b id="pnum" dir="ltr">1 / 40</b><span>سؤال</span></div></div>
+ <a class="hbtn" href="index.html" aria-label="الرئيسية" title="الرئيسية">&#8962;</a>
+</header>
+<div class="pbar"><i id="pfill"></i></div>
+<main class="wrap" id="app"></main>
+<div class="foot">محمد وائل فؤاد حلمي · 01033567285</div>
+<script id="data" type="application/json">[{"st": "Definition · التعريف", "s": "A newborn is a baby whose age is:", "sa": "المولود الجديد هو الطفل اللي عمره:", "o": ["less than one month", "less than one week", "less than three months", "less than one year"], "oa": ["أقل من شهر", "أقل من أسبوع", "أقل من تلات شهور", "أقل من سنة"], "a": 0, "w": "الكتاب بيقول: newborn هو الطفل اللي عمره أقل من شهر (less than one month).", "x": {"B": "ده أقل من الحقيقة، الأسبوع الأول جزء من الشهر ومش كل الشهر.", "C": "الصح إن التصنيف بيكمل لحد شهر كامل.", "D": "سنة كاملة دي عمر infant مش newborn."}, "bs": ["حد عمر المولود الجديد", "أقل من شهر"], "nt": "", "n": 1}, {"st": "Definition · التعريف", "s": "Which of the following is NOT one of the bases of newborn classification in the book?", "sa": "إيه اللي مش من أسس تصنيف المولود الجديد في الكتاب؟", "o": ["according to maturity", "according to birth weight", "according to birth weight and maturity", "according to blood group"], "oa": ["حسب النضج", "حسب وزن الميلاد", "حسب الوزن والنضج مع بعض", "حسب فصيلة الدم"], "a": 3, "w": "الكتاب ذكر تلات أسس بس: النضج، وزن الميلاد، والوزن مع النضج. فصيلة الدم مش منهم.", "x": {"A": "النضج ده أساس مذكور في الكتاب بالفعل.", "B": "وزن الميلاد كمان أساس مذكور.", "C": "الوزن مع النضج هو الأساس التالت المذكور."}, "bs": ["أسس التصنيف الثلاثة", "فصيلة الدم مش منهم"], "nt": "", "n": 2}, {"st": "Maturity · النضج", "s": "Full term means the gestational age is between:", "sa": "كامل المدة معناه إن العمر الجنيني بين:", "o": ["28 and 36 weeks", "38 and 40 weeks", "37 and 42 weeks", "42 and 45 weeks"], "oa": ["٢٨ و٣٦ أسبوع", "٣٨ و٤٠ أسبوع", "٣٧ و٤٢ أسبوع", "٤٢ و٤٥ أسبوع"], "a": 2, "w": "الكتاب بيحدد full term إن العمر الجنيني بين ٣٧ و٤٢ أسبوع.", "x": {"A": "الكتاب مش بيقول ٢٨–٣٦، دي أسابيع أقل من كده.", "B": "٣٨–٤٠ أضيق من اللي الكتاب قاله.", "D": "فوق ٤٢ ده post-term مش full term."}, "bs": ["حدود full term", "٣٧–٤٢ أسبوع"], "nt": "", "n": 3}, {"st": "Maturity · النضج", "s": "A gestational age of less than 37 weeks is called:", "sa": "العمر الجنيني الأقل من ٣٧ أسبوع اسمه:", "o": ["post-term", "preterm", "full term", "large for gestational age"], "oa": ["متأخر", "مبتسر", "كامل المدة", "كبير بالنسبة لعمره الجنيني"], "a": 1, "w": "أقل من ٣٧ أسبوع = preterm، يعني مبتسر.", "x": {"A": "post-term معناه أكبر من ٤٢، عكس كده خالص.", "C": "full term من ٣٧ لـ ٤٢، مش أقل من ٣٧.", "D": "large for gestational age تصنيف بالوزن والجدول، مش بالأسابيع لوحدها."}, "bs": ["أقل من ٣٧", "preterm"], "nt": "", "n": 4}, {"st": "Maturity · النضج", "s": "Post-term means the gestational age is:", "sa": "متأخر معناه إن العمر الجنيني:", "o": ["more than 42 weeks", "more than 37 weeks", "more than 40 weeks", "less than 37 weeks"], "oa": ["أكتر من ٤٢ أسبوع", "أكتر من ٣٧ أسبوع", "أكتر من ٤٠ أسبوع", "أقل من ٣٧ أسبوع"], "a": 0, "w": "post-term = العمر الجنيني أكبر من ٤٢ أسبوع.", "x": {"B": "أكتر من ٣٧ ده مش الحد اللي الكتاب قاله.", "C": "٤٠ أسبوع رقم تاني خالص، والكتاب قال ٤٢.", "D": "أقل من ٣٧ ده preterm."}, "bs": ["أكبر من ٤٢", "post-term"], "nt": "", "n": 5}, {"st": "Maturity · النضج", "s": "A baby born at 34 weeks gestation is classified as:", "sa": "طفل اتولد في الأسبوع ٣٤ من الحمل يتصنف:", "o": ["full term", "post-term", "normal for gestational age", "preterm"], "oa": ["كامل المدة", "متأخر", "طبيعي بالنسبة لعمره الجنيني", "مبتسر"], "a": 3, "w": "٣٤ أسبوع أقل من ٣٧، يبقى preterm.", "x": {"A": "full term بيبدأ من ٣٧ أسبوع، و٣٤ أقل من كده.", "B": "post-term بعد ٤٢ أسبوع، وده عكس الحالة.", "C": "normal for gestational age تصنيف بالوزن على الجدول، مش تصنيف بالأسابيع."}, "bs": ["أقل من ٣٧ = preterm", "٣٤ أسبوع → preterm"], "nt": "", "n": 6}, {"st": "Maturity · النضج", "s": "A baby born at 43 weeks gestation is:", "sa": "طفل اتولد في الأسبوع ٤٣ من الحمل يكون:", "o": ["preterm", "full term", "post-term", "low birth weight"], "oa": ["مبتسر", "كامل المدة", "متأخر", "وزن ميلاد منخفض"], "a": 2, "w": "٤٣ أكبر من ٤٢، يبقى post-term.", "x": {"A": "preterm أقل من ٣٧ أسبوع.", "B": "full term بين ٣٧ و٤٢، و٤٣ خرج برة الحد.", "D": "low birth weight بيتحدد بالوزن مش بأسابيع الحمل."}, "bs": ["أكبر من ٤٢ = post-term", "٤٣ أسبوع → post-term"], "nt": "", "n": 7}, {"st": "Maturity · النضج", "s": "A baby born at 39 weeks gestation is:", "sa": "طفل اتولد في الأسبوع ٣٩ من الحمل يكون:", "o": ["preterm", "full term", "post-term", "very low birth weight"], "oa": ["مبتسر", "كامل المدة", "متأخر", "وزن ميلاد منخفض جدًا"], "a": 1, "w": "٣٩ بين ٣٧ و٤٢، يبقى full term.", "x": {"A": "preterm أقل من ٣٧، و٣٩ أكبر من كده.", "C": "post-term أكبر من ٤٢.", "D": "very low birth weight حكم على الوزن مش على الأسابيع."}, "bs": ["بين ٣٧ و٤٢ = full term", "٣٩ أسبوع → full term"], "nt": "", "n": 8}, {"st": "Birth weight · الوزن", "s": "Normal birth weight is:", "sa": "وزن الميلاد الطبيعي هو:", "o": ["2.5-4 kg", "1.5-2.5 kg", "4-5 kg", "2-3 kg"], "oa": ["٢.٥–٤ كجم", "١.٥–٢.٥ كجم", "٤–٥ كجم", "٢–٣ كجم"], "a": 0, "w": "الكتاب: normal birth weight من ٢.٥ لـ ٤ كجم.", "x": {"B": "١.٥–٢.٥ دي منطقة أوزان منخفضة، مش الطبيعية.", "C": "٤–٥ كجم فوق الطبيعي.", "D": "٢–٣ كجم مش المدى اللي الكتاب كتبه."}, "bs": ["الوزن الطبيعي", "٢.٥–٤ كجم"], "nt": "", "n": 9}, {"st": "Birth weight · الوزن", "s": "Low birth weight means the birth weight is:", "sa": "وزن الميلاد المنخفض معناه إن الوزن:", "o": ["less than 4 kg", "less than 1.5 kg", "less than 3 kg", "less than 2.5 kg"], "oa": ["أقل من ٤ كجم", "أقل من ١.٥ كجم", "أقل من ٣ كجم", "أقل من ٢.٥ كجم"], "a": 3, "w": "low birth weight = أقل من ٢.٥ كجم.", "x": {"A": "أقل من ٤ ده معناه كل الأطفال تقريبًا، مش تعريف LBW.", "B": "أقل من ١.٥ ده very low birth weight، أشد من LBW.", "C": "أقل من ٣ مش الرقم اللي الكتاب قاله."}, "bs": ["LBW", "أقل من ٢.٥ كجم"], "nt": "", "n": 10}, {"st": "Birth weight · الوزن", "s": "Very low birth weight means the birth weight is:", "sa": "وزن الميلاد المنخفض جدًا معناه إن الوزن:", "o": ["less than 2.5 kg", "less than 2 kg", "less than 1.5 kg", "less than 1 kg"], "oa": ["أقل من ٢.٥ كجم", "أقل من ٢ كجم", "أقل من ١.٥ كجم", "أقل من ١ كجم"], "a": 2, "w": "very low birth weight = أقل من ١.٥ كجم.", "x": {"A": "أقل من ٢.٥ ده low birth weight مش very low.", "B": "أقل من ٢ رقم مش موجود في الكتاب.", "D": "أقل من ١ كجم أضيق من التعريف اللي الكتاب كتبه."}, "bs": ["VLBW", "أقل من ١.٥ كجم"], "nt": "", "n": 11}, {"st": "Birth weight · الوزن", "s": "A newborn weighing 2.0 kg is classified as:", "sa": "مولود وزنه ٢ كجم يتصنف:", "o": ["normal birth weight", "low birth weight", "very low birth weight", "large for gestational age"], "oa": ["وزن ميلاد طبيعي", "وزن ميلاد منخفض", "وزن ميلاد منخفض جدًا", "كبير بالنسبة لعمره الجنيني"], "a": 1, "w": "٢ كجم أقل من ٢.٥ وأكبر من ١.٥، يبقى low birth weight.", "x": {"A": "الطبيعي من ٢.٥ لـ ٤، و٢ أقل من كده.", "C": "very low birth weight تحت ١.٥، و٢ أكبر من كده.", "D": "large for gestational age محتاج الجدول والوزن مع الأسابيع."}, "bs": ["بين ١.٥ و٢.٥ = LBW", "٢ كجم → LBW"], "nt": "", "n": 12}, {"st": "Birth weight · الوزن", "s": "A newborn weighing 1.2 kg is classified as:", "sa": "مولود وزنه ١.٢ كجم يتصنف:", "o": ["very low birth weight", "low birth weight", "normal birth weight", "appropriate for gestational age"], "oa": ["وزن ميلاد منخفض جدًا", "وزن ميلاد منخفض", "وزن ميلاد طبيعي", "مناسب لعمره الجنيني"], "a": 0, "w": "١.٢ أقل من ١.٥، يبقى very low birth weight.", "x": {"B": "low birth weight وقف عند ٢.٥، وده أوطى من كده.", "C": "الوزن الطبيعي من ٢.٥ لـ ٤.", "D": "appropriate for gestational age محتاج الجدول والوزن مع الأسابيع."}, "bs": ["تحت ١.٥ = VLBW", "١.٢ كجم → VLBW"], "nt": "", "n": 13}, {"st": "Birth weight · الوزن", "s": "A newborn weighing 3.2 kg has:", "sa": "مولود وزنه ٣.٢ كجم عنده:", "o": ["low birth weight", "very low birth weight", "post-term weight", "normal birth weight"], "oa": ["وزن ميلاد منخفض", "وزن ميلاد منخفض جدًا", "وزن متأخر", "وزن ميلاد طبيعي"], "a": 3, "w": "٣.٢ بين ٢.٥ و٤، يبقى normal birth weight.", "x": {"A": "low birth weight تحت ٢.٥.", "B": "very low birth weight تحت ١.٥.", "C": "مفيش حاجة اسمها post-term weight في الكتاب، post-term بيتكلم عن الأسابيع."}, "bs": ["بين ٢.٥ و٤ = normal", "٣.٢ كجم → normal"], "nt": "", "n": 14}, {"st": "Weight + maturity · الجدول", "s": "The third classification of newborns depends on:", "sa": "التصنيف التالت للمواليد بيعتمد على:", "o": ["birth weight only", "maturity only", "birth weight and maturity together", "the mother age"], "oa": ["وزن الميلاد بس", "النضج بس", "وزن الميلاد والنضج مع بعض", "عمر الأم"], "a": 2, "w": "الكتاب: according to birth weight and maturity، يعني الاتنين مع بعض على الجداول المرجعية.", "x": {"A": "الوزن لوحده هو التصنيف التاني، مش التالت.", "B": "النضج لوحده هو التصنيف الأول.", "D": "عمر الأم مش أساس من أسس التصنيف في الكتاب."}, "bs": ["التصنيف التالت", "وزن + نضج مع بعض"], "nt": "", "n": 15}, {"st": "Weight + maturity · الجدول", "s": "Reference tables for newborns compare birth weight with:", "sa": "الجداول المرجعية للمواليد بتقارن وزن الميلاد بـ:", "o": ["the mother weight", "different gestational ages", "the length of the baby", "the head circumference"], "oa": ["وزن الأم", "أعمار جنينية مختلفة", "طول الطفل", "محيط رأس الطفل"], "a": 1, "w": "الكتاب: جداول لأوزان الميلاد عند الأعمار الجنينية المختلفة.", "x": {"A": "وزن الأم مش في الجدول.", "C": "الطول مش جزء من التصنيف اللي في الصفحة.", "D": "محيط الرأس مش مذكور في الصفحة."}, "bs": ["الجدول = وزن + عمر جنيني", "different gestational ages"], "nt": "", "n": 16}, {"st": "AGA · مناسب", "s": "Appropriate for gestational age (AGA) means the birth weight is:", "sa": "مناسب لعمره الجنيني معناه إن وزن الميلاد:", "o": ["between the 10th and 90th centile", "below the 10th centile", "above the 90th centile", "exactly at the 50th centile"], "oa": ["بين المئين العاشر والتسعين", "تحت المئين العاشر", "فوق المئين التسعين", "بالظبط عند المئين الخمسين"], "a": 0, "w": "AGA = الوزن بين المئين ١٠ و٩٠ للعمر الجنيني.", "x": {"B": "تحت ١٠ ده SGA.", "C": "فوق ٩٠ ده LGA.", "D": "المئين ٥٠ رقم واحد جوه المدى، والكتاب حدد المدى كامل من ١٠ لـ ٩٠."}, "bs": ["AGA", "بين ١٠ و٩٠"], "nt": "", "n": 17}, {"st": "SGA · صغير", "s": "Small for gestational age (SGA) means the birth weight is:", "sa": "صغير بالنسبة لعمره الجنيني معناه إن وزن الميلاد:", "o": ["above the 90th centile", "between 10th and 90th centile", "below 2.5 kg", "below the 10th centile"], "oa": ["فوق المئين التسعين", "بين المئين العاشر والتسعين", "تحت ٢.٥ كجم", "تحت المئين العاشر"], "a": 3, "w": "SGA = الوزن تحت المئين العاشر للعمر الجنيني.", "x": {"A": "فوق ٩٠ ده LGA.", "B": "بين ١٠ و٩٠ ده AGA.", "C": "تحت ٢.٥ كجم ده low birth weight، تصنيف بالوزن لوحده مش بالجدول."}, "bs": ["SGA", "تحت ١٠"], "nt": "", "n": 18}, {"st": "LGA · كبير", "s": "Large for gestational age (LGA) means the birth weight is:", "sa": "كبير بالنسبة لعمره الجنيني معناه إن وزن الميلاد:", "o": ["below the 10th centile", "between 10th and 90th centile", "above the 90th centile", "above 4 kg"], "oa": ["تحت المئين العاشر", "بين المئين العاشر والتسعين", "فوق المئين التسعين", "فوق ٤ كجم"], "a": 2, "w": "LGA = الوزن فوق المئين التسعين للعمر الجنيني.", "x": {"A": "تحت ١٠ ده SGA.", "B": "بين ١٠ و٩٠ ده AGA.", "D": "فوق ٤ كجم تصنيف بالوزن لوحده، مش هو تعريف LGA."}, "bs": ["LGA", "فوق ٩٠"], "nt": "", "n": 19}, {"st": "LGA · كبير", "s": "Infants who are large for gestational age are usually infants of:", "sa": "الأطفال الكبار بالنسبة لعمرهم الجنيني عادة أطفال:", "o": ["mothers with anemia", "diabetic mothers", "preterm mothers", "mothers with twins"], "oa": ["أمهات عندهم أنيميا", "أمهات مريضة سكر", "أمهات ولدوا مبكر", "أمهات حوامل في توأم"], "a": 1, "w": "الكتاب: LGA عادة infants of diabetic mothers.", "x": {"A": "الأنيميا مش مذكورة في الصفحة.", "C": "الولادة المبكرة تخص preterm، مش LGA.", "D": "التوأم مش مذكور في الصفحة."}, "bs": ["LGA", "أمه diabetic"], "nt": "", "n": 20}, {"st": "Centiles · المئين", "s": "A newborn whose weight is at the 5th centile for gestational age is:", "sa": "مولود وزنه عند المئين الخامس بالنسبة لعمره الجنيني يكون:", "o": ["SGA", "AGA", "LGA", "post-term"], "oa": ["صغير بالنسبة لعمره الجنيني", "مناسب لعمره الجنيني", "كبير بالنسبة لعمره الجنيني", "متأخر"], "a": 0, "w": "المئين ٥ تحت العاشر، يبقى SGA.", "x": {"B": "AGA لازم يكون بين ١٠ و٩٠.", "C": "LGA لازم يكون فوق ٩٠.", "D": "post-term بيتحدد بالأسابيع (أكبر من ٤٢) مش بالمئين."}, "bs": ["مئين ٥", "تحت ١٠ → SGA"], "nt": "", "n": 21}, {"st": "Centiles · المئين", "s": "A newborn whose weight is at the 95th centile for gestational age is:", "sa": "مولود وزنه عند المئين ٩٥ بالنسبة لعمره الجنيني يكون:", "o": ["SGA", "AGA", "preterm", "LGA"], "oa": ["صغير بالنسبة لعمره الجنيني", "مناسب لعمره الجنيني", "مبتسر", "كبير بالنسبة لعمره الجنيني"], "a": 3, "w": "المئين ٩٥ فوق التسعين، يبقى LGA.", "x": {"A": "SGA لازم يكون تحت ١٠.", "B": "AGA لازم يكون بين ١٠ و٩٠.", "C": "preterm بيتحدد بالأسابيع مش بالمئين."}, "bs": ["مئين ٩٥", "فوق ٩٠ → LGA"], "nt": "", "n": 22}, {"st": "Centiles · المئين", "s": "A newborn whose weight is at the 50th centile for gestational age is:", "sa": "مولود وزنه عند المئين ٥٠ بالنسبة لعمره الجنيني يكون:", "o": ["SGA", "LGA", "AGA", "low birth weight"], "oa": ["صغير بالنسبة لعمره الجنيني", "كبير بالنسبة لعمره الجنيني", "مناسب لعمره الجنيني", "وزن ميلاد منخفض"], "a": 2, "w": "المئين ٥٠ واقع بين ١٠ و٩٠، يبقى AGA.", "x": {"A": "SGA لازم تحت ١٠.", "B": "LGA لازم فوق ٩٠.", "D": "low birth weight حكم على الوزن المطلق (أقل من ٢.٥ كجم) مش على المئين."}, "bs": ["مئين ٥٠", "بين ١٠ و٩٠ → AGA"], "nt": "", "n": 23}, {"st": "Centiles · المئين", "s": "The upper limit of AGA is the:", "sa": "الحد الأعلى لـ AGA هو:", "o": ["10th centile", "90th centile", "50th centile", "95th centile"], "oa": ["المئين العاشر", "المئين التسعين", "المئين الخمسين", "المئين ٩٥"], "a": 1, "w": "AGA بين المئين ١٠ و٩٠، فالحد الأعلى هو المئين ٩٠.", "x": {"A": "المئين ١٠ هو الحد الأدنى لـ AGA مش الأعلى.", "C": "المئين ٥٠ في النص، مش حد.", "D": "المئين ٩٥ فوق الحد الأعلى، وده LGA."}, "bs": ["حد AGA الأعلى", "المئين ٩٠"], "nt": "", "n": 24}, {"st": "Weight + maturity · الجدول", "s": "Which two items are combined in the third classification?", "sa": "إيه الحاجتين اللي بيتجمعوا في التصنيف التالت؟", "o": ["weight and gestational age", "weight and length", "length and head circumference", "gestational age and colour"], "oa": ["الوزن والعمر الجنيني", "الوزن والطول", "الطول ومحيط الرأس", "العمر الجنيني واللون"], "a": 0, "w": "التصنيف التالت = birth weight and maturity، يعني الوزن مع العمر الجنيني.", "x": {"B": "الطول مش جزء من التصنيف في الصفحة.", "C": "محيط الرأس مش مذكور.", "D": "اللون بيتقاس وقت الإنعاش، مش في تصنيف المولود."}, "bs": ["التصنيف التالت", "وزن + عمر جنيني"], "nt": "", "n": 25}, {"st": "Definition · التعريف", "s": "A baby who is six weeks old is:", "sa": "طفل عمره ست أسابيع يكون:", "o": ["a newborn", "a preterm infant", "a post-term infant", "not a newborn, because the newborn is less than one month"], "oa": ["مولود جديد", "طفل مبتسر", "طفل متأخر", "مش مولود جديد، لأن المولود الجديد أقل من شهر"], "a": 3, "w": "newborn = أقل من شهر، وست أسابيع أكبر من شهر، يبقى مش newborn.", "x": {"A": "ست أسابيع عدّت حد الشهر اللي الكتاب حدده.", "B": "preterm وصف لأسابيع الحمل وقت الولادة، مش لعمر الطفل دلوقتي.", "C": "post-term كمان وصف للولادة نفسها، مش لعمر الطفل."}, "bs": ["شهر واحد بس", "٦ أسابيع → مش newborn"], "nt": "", "n": 26}, {"st": "Birth weight · الوزن", "s": "Which weight is NOT within the normal birth weight range?", "sa": "أنهي وزن مش داخل مدى وزن الميلاد الطبيعي؟", "o": ["2.5 kg", "3 kg", "4.5 kg", "4 kg"], "oa": ["٢.٥ كجم", "٣ كجم", "٤.٥ كجم", "٤ كجم"], "a": 2, "w": "المدى الطبيعي من ٢.٥ لـ ٤ كجم، و٤.٥ أكبر من ٤ فمش داخل المدى.", "x": {"A": "٢.٥ هو أول رقم في المدى الطبيعي.", "B": "٣ كجم في النص، طبيعي.", "D": "٤ كجم هو آخر رقم في المدى الطبيعي."}, "bs": ["المدى وقف عند ٤", "٤.٥ برة المدى"], "nt": "", "n": 27}, {"st": "Maturity · النضج", "s": "How many groups are there in the classification according to maturity?", "sa": "كام مجموعة في التصنيف حسب النضج؟", "o": ["two", "three", "four", "five"], "oa": ["اتنين", "تلاتة", "أربعة", "خمسة"], "a": 1, "w": "حسب النضج: full term و preterm و post-term، يعني تلاتة.", "x": {"A": "اتنين مش كفاية، فيه full term و preterm و post-term.", "C": "أربعة زيادة، الكتاب ذكر تلاتة بس.", "D": "خمسة مش موجودة في الصفحة."}, "bs": ["حسب النضج", "٣ مجموعات"], "nt": "", "n": 28}, {"st": "Birth weight · الوزن", "s": "How many groups are there in the classification according to birth weight?", "sa": "كام مجموعة في التصنيف حسب وزن الميلاد؟", "o": ["three", "two", "four", "six"], "oa": ["تلاتة", "اتنين", "أربعة", "ستة"], "a": 0, "w": "حسب الوزن: normal و low و very low، يعني تلاتة.", "x": {"B": "اتنين مش كافيين، فيه تلات مستويات للوزن.", "C": "أربعة زيادة على اللي الكتاب قاله.", "D": "ستة مش موجودة خالص."}, "bs": ["حسب الوزن", "٣ مجموعات"], "nt": "", "n": 29}, {"st": "AGA / SGA / LGA", "s": "The three groups classified by birth weight and maturity are:", "sa": "التلات مجموعات في التصنيف بالوزن والنضج هي:", "o": ["full term, preterm, post-term", "normal, low, very low birth weight", "mild, moderate, severe", "AGA, SGA, LGA"], "oa": ["كامل المدة ومبتسر ومتأخر", "طبيعي ومنخفض ومنخفض جدًا", "بسيط ومتوسط وشديد", "AGA و SGA و LGA"], "a": 3, "w": "التصنيف بالوزن والنضج بيدي AGA و SGA و LGA.", "x": {"A": "full term و preterm و post-term دي مجموعات التصنيف بالنضج.", "B": "normal و low و very low دي مجموعات التصنيف بالوزن.", "C": "mild و moderate و severe مش موجودين في الصفحة."}, "bs": ["الوزن + النضج", "AGA / SGA / LGA"], "nt": "", "n": 30}]</script>
+<script>
+var DATA=JSON.parse(document.getElementById('data').textContent);
+var KEY='mw-peds-newborn-v1', VKEY='mw-peds-verse';
+var S={q:[],i:0,picks:{},stage:0,vi:null,mt:{}};
+var REV={ar:0,bs:0}, SEL={l:null,r:null};
+var ALL=DATA.map(function(_,i){return i});
+function esc(s){return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function load(){try{var r=localStorage.getItem(KEY);if(!r)return;var o=JSON.parse(r);if(o&&o.q&&o.q.length){S=o;S.picks=S.picks||{};S.mt=S.mt||{};S.stage=S.stage||0;if(S.i>S.q.length-1)S.i=S.q.length-1}}catch(e){}}
+function okItem(idx){var q=DATA[idx];
+ if(q.ty==='m'){var st=S.mt[idx];return !!(st&&Object.keys(st.pairs).length===q.pr.length&&st.wrong===0)}
+ var p=S.picks[idx];return !!p&&p==='ABCD'[q.a]}
+function answered(idx){var q=DATA[idx];
+ if(q.ty==='m'){var st=S.mt[idx];return !!(st&&Object.keys(st.pairs).length===q.pr.length)}
+ return !!S.picks[idx]}
+function score(){var c=0;S.q.forEach(function(i){if(okItem(i))c++});return c}
+function maxMarks(){return (S.q.length||DATA.length)*2}
+function tone(kind){
+ try{
+  var AC=window.__ac||(window.__ac=new (window.AudioContext||window.webkitAudioContext)());
+  if(AC.state==='suspended')AC.resume();
+  var seq=kind==='ok'?[[523.25,0,.15],[659.25,.1,.15],[783.99,.2,.22]]:[[196,0,.25],[164.81,.14,.28]];
+  seq.forEach(function(p){
+   var o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+p[1];
+   o.type='sine';o.frequency.setValueAtTime(p[0],t);
+   g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(p[2],t+.03);
+   g.gain.exponentialRampToValueAtTime(.0001,t+p[2]+.16);
+   o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+p[2]+.2);
+  });
+ }catch(e){}
+}
+function buzz(k){try{if(navigator.vibrate)navigator.vibrate(k==='ok'?[28]:[60,50,80])}catch(e){}}
+function optHTML(L,txt,q,pick){
+ var corr='ABCD'[q.a],cls='',mk='';
+ if(pick){
+  if(L===corr){cls=' correct';mk='<span class="mk" style="color:#8ce3b7">✓</span>'}
+  else if(L===pick){cls=' wrong';mk='<span class="mk" style="color:#ff9b9b">✕</span>'}
+ }
+ return '<button class="opt'+cls+'" data-l="'+L+'"'+(pick?' disabled':'')+'>'+
+  '<span class="lt">'+L+'</span><span class="ot" dir="ltr">'+esc(txt)+'</span>'+mk+'</button>';
+}
+
+function render(){
+ var app=document.getElementById('app'), total=S.q.length||DATA.length;
+ document.getElementById('pnum').textContent=(S.stage>0?total:(S.i+1))+' / '+total;
+ document.getElementById('scnum').textContent=score();
+ document.getElementById('pfill').style.width=((S.stage>0?1:S.i/total)*100)+'%';
+ if(S.stage===1){app.innerHTML=verseHTML();bindVerse();window.scrollTo(0,0);return}
+ if(S.stage===2){app.innerHTML=doneHTML();bindDone();window.scrollTo(0,0);return}
+ var idx=S.q[S.i],q=DATA[idx];
+ if(q.ty==='m'){matchRender(app,idx,q,total);return}
+ var pick=S.picks[idx]||null;
+ var h='<section class="card"><div class="qhead"><span class="chip set">'+esc(q.st)+'</span><span class="qidx">سؤال '+(S.i+1)+' من '+total+'</span></div>'+
+  '<div class="stem" dir="ltr">'+esc(q.s)+'</div><div class="opts">';
+ q.o.forEach(function(t,i){h+=optHTML('ABCD'[i],t,q,pick)});
+ h+='</div></section>';
+ if(pick){
+  var corr='ABCD'[q.a];
+  if(pick!==corr){
+   h+='<div class="fb bad"><h4>ليه اختيارك «'+pick+'» غلط</h4><p>'+esc(q.x[pick]||'')+'</p></div>';
+   h+='<div class="fb good"><h4>وليه «'+corr+'» هي الصح</h4><p>'+esc(q.w)+'</p></div>';
+  }else{
+   h+='<div class="fb good"><h4>صح</h4><p>'+esc(q.w)+'</p></div>';
+  }
+  if(q.nt)h+='<div class="fb note"><h4>خد بالك</h4><p>'+esc(q.nt)+'</p></div>';
+ }
+ h+=panels(q);
+ h+='<div class="row"><button class="btn back" id="back"'+(S.i===0?' disabled':'')+'>→ رجوع</button><button class="btn primary" id="next">'+(S.i+1>=total?'خلّص وشوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+ if(!pick)h+='<div class="hint">اختار إجابة من الأربعة، وهتعرف على طول ليه هي صح أو غلط.<br>«اشرح وترجم» يفتح الترجمة، و«البصمجة» تفتح بصمة السؤال.</div>';
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('.opt'),function(b){b.onclick=function(){pickOpt(b.getAttribute('data-l'))}});
+ bindCommon(idx);
+}
+function panels(q){
+ var h='<div class="row"><button class="btn'+(REV.ar?' on':'')+'" id="bar">اشرح وترجم</button><button class="btn'+(REV.bs?' on':'')+'" id="bbs">البصمجة</button></div>';
+ if(REV.ar){
+  h+='<div class="panel"><div class="pt">ترجمة السؤال</div><div style="margin-bottom:8px">'+esc(q.sa)+'</div>';
+  if(q.ty==='m'){
+   h+='<div class="pt">ترجمة العمودين</div>';
+   q.pr.forEach(function(p,i){h+='<div class="tr"><b>'+(i+1)+'</b>'+esc(p[2])+' = '+esc(p[3])+'</div>'});
+  }else{
+   h+='<div class="pt">ترجمة الاختيارات</div>';
+   q.o.forEach(function(t,i){h+='<div class="tr"><b>'+'ABCD'[i]+'</b>'+esc(q.oa[i])+'</div>'});
+  }
+  h+='</div>';
+ }
+ if(REV.bs){
+  var ans=q.bs[1], ansTxt=/^[A-D]$/.test(ans)?('الاختيار '+ans):ans;
+  h+='<div class="panel gold"><div class="pt">بصمة السؤال</div><div class="bsline">'+esc(q.bs[0])+' ← <em>'+esc(ansTxt)+'</em></div></div>';
+ }
+ return h;
+}
+function bindCommon(idx){
+ document.getElementById('bar').onclick=function(){REV.ar=REV.ar?0:1;render()};
+ document.getElementById('bbs').onclick=function(){REV.bs=REV.bs?0:1;render()};
+ document.getElementById('back').onclick=function(){if(S.i<=0)return;S.i--;REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0)};
+ document.getElementById('next').onclick=function(){
+  if(!answered(S.q[S.i])){var c=document.querySelector('.card');c.style.transition='transform .12s';c.style.transform='translateX(-4px)';setTimeout(function(){c.style.transform='none'},120);return}
+  if(S.i+1>=S.q.length){S.stage=1;save();render();return}
+  S.i++;REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0);
+ };
+}
+function pickOpt(L){
+ var idx=S.q[S.i];if(S.picks[idx])return;
+ S.picks[idx]=L;save();
+ var ok=L==='ABCD'[DATA[idx].a];tone(ok?'ok':'no');buzz(ok?'ok':'no');
+ render();
+}
+
+function matchRender(app,idx,q,total){
+ var st=S.mt[idx]||(S.mt[idx]={pairs:{},wrong:0});
+ var done=Object.keys(st.pairs).length===q.pr.length;
+ var h='<section class="card"><div class="qhead"><span class="chip set">'+esc(q.st)+'</span><span class="qidx">سؤال '+(S.i+1)+' من '+total+'</span></div>';
+ h+='<div class="mstem">'+esc(q.s)+'<span class="msa">'+esc(q.sa)+'</span></div><div class="mgrid"><div class="mcol">';
+ q.pr.forEach(function(p,i){
+  var m=st.pairs[i]!==undefined;
+  h+='<button class="mitem'+(m?' ok':'')+(SEL.l===i?' sel':'')+'" data-side="l" data-i="'+i+'"'+(m?' disabled':'')+'>'+esc(p[0])+(REV.ar?'<span class="mar">'+esc(p[2])+'</span>':'')+'</button>';
+ });
+ h+='</div><div class="mcol">';
+ q.ord.forEach(function(j){
+  var m=false;for(var k in st.pairs){if(st.pairs[k]===j){m=true;break}}
+  h+='<button class="mitem'+(m?' ok':'')+(SEL.r===j?' sel':'')+'" data-side="r" data-i="'+j+'"'+(m?' disabled':'')+'>'+esc(q.pr[j][1])+(REV.ar?'<span class="mar">'+esc(q.pr[j][3])+'</span>':'')+'</button>';
+ });
+ h+='</div></div><div class="mstat">'+(done?(st.wrong?('خلّصت الخمسة، بس وقعت في '+st.wrong+' غلط'):'الخمسة كلهم صح'):('اتوصّل '+Object.keys(st.pairs).length+' من '+q.pr.length+' · دوس على كلمة من الشمال وبعدها معناها من اليمين'))+'</div>';
+ h+='</section>';
+ if(done){
+  h+=st.wrong?'<div class="fb bad"><h4>السؤال ده محسوب غلط</h4><p>كل غلطة في التوصيل بتلغيه، لأن كل جزء بيتقاس لوحده.</p></div>':'<div class="fb good"><h4>صح</h4><p>'+esc(q.w)+'</p></div>';
+ }
+ h+=panels(q);
+ h+='<div class="row"><button class="btn back" id="back"'+(S.i===0?' disabled':'')+'>→ رجوع</button><button class="btn primary" id="next">'+(S.i+1>=total?'خلّص وشوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('.mitem'),function(b){
+  b.onclick=function(){
+   var side=b.getAttribute('data-side'),i=parseInt(b.getAttribute('data-i'),10);
+   if(side==='l')SEL.l=(SEL.l===i?null:i);else SEL.r=(SEL.r===i?null:i);
+   if(SEL.l!==null&&SEL.r!==null)checkPair(idx,q);else render();
+  };
+ });
+ bindCommon(idx);
+}
+function checkPair(idx,q){
+ var st=S.mt[idx];
+ if(SEL.l===SEL.r){
+  st.pairs[SEL.l]=SEL.r;SEL={l:null,r:null};tone('ok');buzz('ok');save();render();
+ }else{
+  st.wrong++;tone('no');buzz('no');save();
+  [].forEach.call(document.querySelectorAll('.mitem.sel'),function(b){b.classList.add('bad')});
+  SEL={l:null,r:null};
+  setTimeout(function(){render()},430);
+ }
+}
+function verseHTML(){
+ var v=verseOf();
+ return '<section class="card"><div class="qhead"><span class="chip set">قبل النتيجة</span><span class="qidx">'+S.q.length+' / '+S.q.length+'</span></div>'+
+  '<div class="verse" style="margin-top:2px"><div class="vt">'+esc(v.t)+'</div><div class="vr">'+esc(v.r)+'</div><div class="vs">صدقة على روح بابا حبيبي</div></div>'+
+  '<div class="row"><button class="btn primary" id="vgo">اسمع الآية على روح بابا محمد وائل</button></div>'+
+  '</section>';
+}
+function bindVerse(){
+ var v=verseOf(),btn=document.getElementById('vgo');
+ btn.onclick=function(){playVerse(v,btn);S.stage=2;save();render();window.scrollTo(0,0)};
+}
+function doneHTML(){
+ var total=S.q.length,mk=score(),max=total,pct=max?Math.round(mk/max*100):0;
+ var wrong=S.q.filter(function(i){return !okItem(i)});
+ var msg=pct>=90?'ممتاز، إنت جاهز للامتحان.':pct>=75?'كويس جدًا، باقي حاجات صغيرة تراجعها.':pct>=50?'مقبول، راجع الغلط وبعدين أعد.':'محتاج مراجعة، ابدأ بالغلط وبعدين أعد الامتحان.';
+ var h='<section class="card done"><div class="big" dir="ltr">'+mk+'<span> / '+max+'</span></div><p class="dmsg">'+msg+'</p><p class="dsub">'+pct+'% · غلط '+wrong.length+' · كل سؤال درجة</p>';
+ h+='<div class="row">'+(wrong.length?'<button class="btn" id="onlywrong">افتح الغلط بس ('+wrong.length+')</button>':'')+'<button class="btn primary" id="again">أعد من الأول</button></div>';
+ h+='<a class="home" href="index.html">رجوع للرئيسية</a></section>';
+ return h;
+}
+function bindDone(){
+ var ow=document.getElementById('onlywrong');
+ if(ow)ow.onclick=function(){
+  var w=S.q.filter(function(i){return !okItem(i)});
+  S.q=w;S.i=0;S.stage=0;REV.ar=0;REV.bs=0;SEL={l:null,r:null};S.mt={};
+  S.picks={};save();render();window.scrollTo(0,0);
+ };
+ document.getElementById('again').onclick=function(){
+  S={q:ALL.slice(),i:0,picks:{},stage:0,vi:null,mt:{}};REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0);
+ };
+}
+
+var VERSES=[
+ {t:'وَقُل رَّبِّ زِدْنِي عِلْمًا',r:'سورة طه: 114',a:['020114']},
+ {t:'يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ',r:'سورة المجادلة: 11',a:['058011']},
+ {t:'هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ',r:'سورة الزمر: 9',a:['039009']},
+ {t:'إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ',r:'سورة فاطر: 28',a:['035028']},
+ {t:'اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ',r:'سورة العلق: 1',a:['096001']},
+ {t:'يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ',r:'سورة البقرة: 153',a:['002153']},
+ {t:'وَبَشِّرِ الصَّابِرِينَ الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ',r:'سورة البقرة: 155-156',a:['002155','002156']},
+ {t:'فَإِنَّ مَعَ الْعُسْرِ يُسْرًا إِنَّ مَعَ الْعُسْرِ يُسْرًا',r:'سورة الشرح: 5-6',a:['094005','094006']},
+ {t:'وَمَن يَصْبِرْ وَيَغْفِرْ إِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ',r:'سورة الشورى: 43',a:['042043']},
+ {t:'إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ',r:'سورة الزمر: 10',a:['039010']},
+ {t:'وَاصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ',r:'سورة هود: 115',a:['011115']},
+ {t:'رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي',r:'سورة طه: 25-26',a:['020025','020026']}
+];
+
+var AYAH='https://everyayah.com/data/Minshawy_Murattal_128kbps/';
+var VAUD=null;
+function nextVerseIndex(){var i=-1;try{i=parseInt(localStorage.getItem(VKEY)||'-1',10)}catch(e){}i=(i+1)%VERSES.length;try{localStorage.setItem(VKEY,String(i))}catch(e){}return i}
+function playVerse(v,btn){
+ btn=btn||document.getElementById('vplay');
+ var list=v.a||[];if(!list.length){if(btn)btn.textContent='مفيش تسجيل للسورة دي';return}
+ try{if(VAUD)VAUD.pause()}catch(e){}
+ var i=0;if(btn){btn.disabled=true;btn.textContent='بيتشغّل…'}
+ function fail(){if(btn){btn.disabled=false;btn.textContent='مش قادر يشغّل الصوت'}}
+ function step(){
+  if(i>=list.length){if(btn){btn.disabled=false;btn.textContent='اسمع الآية على روح بابا محمد وائل'}return}
+  var a=new Audio(AYAH+list[i]+'.mp3');VAUD=a;i++;
+  a.onended=step;a.onerror=fail;
+  var p=a.play();if(p&&p.catch)p.catch(fail);
+ }
+ step();
+}
+
+
+
+function verseOf(){if(S.vi===null||S.vi===undefined){S.vi=nextVerseIndex();save()}return VERSES[S.vi%VERSES.length]}
+load();
+if(!S.q.length)S.q=ALL.slice();
+render();
+
+</script>
+</body>
+</html>

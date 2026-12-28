@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071c19">
+<title>Hemostasis · ٣٠ سؤال · Pediatric Medicine</title>
+<meta name="description" content="كويز Hemostasis و ITP: ٣٠ سؤال من صفحات كتاب Pediatric Medicine 12-14 مع تصحيح فوري وشرح وترجمة وبصمجة لكل سؤال.">
+<style>
+html{background:#071c19}
+:root{--bg:#071c19;--text:#effaf5;--muted:#a7c2b7;--line:rgba(210,255,235,.14);--glass:rgba(255,255,255,.055);--mint:#8ce3b7;--gold:#d8bd78;--red:#ff9b9b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{display:flex;flex-direction:column;margin:0;background:radial-gradient(ellipse at 80% 0%,#17483a 0,transparent 42%),linear-gradient(160deg,#071c19,#09251f 55%,#061613);color:var(--text);font-family:'Cairo','Noto Sans Arabic','Noto Kufi Arabic',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;min-height:100vh;line-height:1.7;font-size:15px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:9px 13px;background:rgba(7,28,25,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:9px;flex:1;min-width:0}
+.bmark{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;font-weight:800;font-size:14px;letter-spacing:-.5px}
+.brand b{display:block;font-size:12.5px;line-height:1.15}
+.brand small{display:block;font-size:7.5px;letter-spacing:1.8px;color:var(--gold)}
+.hud{display:flex;gap:7px;align-items:center}
+.hud div{background:var(--glass);border:1px solid var(--line);border-radius:11px;padding:4px 9px;text-align:center;min-width:52px}
+.hud b{display:block;font-size:12.5px;color:var(--mint);line-height:1.3;white-space:nowrap}
+.hud div{padding:4px 10px}
+.hud span{display:block;font-size:8.5px;color:var(--muted)}
+.pbar{height:3px;background:rgba(255,255,255,.07)}
+.pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4aa980,#a0edc5);transition:width .3s}
+.wrap{width:min(680px,100% - 22px);margin:0 auto;padding:14px 0 20px;flex:1}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:12px 13px 13px}
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+.chip{font-size:10px;font-weight:700;color:var(--gold);border:1px solid rgba(216,189,120,.4);background:rgba(216,189,120,.1);border-radius:9px;padding:2px 8px}
+.qidx{font-size:10.5px;color:var(--muted)}
+.stem{direction:ltr;text-align:left;font-size:17px;font-weight:700;line-height:1.42;letter-spacing:-.2px;margin:2px 0 11px;unicode-bidi:isolate}
+.opt{display:flex;align-items:center;gap:10px;width:100%;text-align:right;background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:13px;padding:9px 11px;margin-bottom:7px;transition:background .15s,border-color .15s}
+.opt:last-child{margin-bottom:0}
+.opt .lt{flex:0 0 25px;height:25px;border-radius:8px;display:grid;place-items:center;background:rgba(140,227,183,.13);color:var(--mint);font-weight:800;font-size:11.5px}
+.opt .ot{flex:1;direction:ltr;text-align:left;unicode-bidi:isolate;font-size:14px;line-height:1.35}
+.opt .mk{flex:0 0 auto;font-size:14px;font-weight:800}
+.opt.correct{border-color:rgba(140,227,183,.65);background:rgba(140,227,183,.13)}
+.opt.correct .lt{background:rgba(140,227,183,.3)}
+.opt.wrong{border-color:rgba(255,140,140,.6);background:rgba(255,110,110,.11)}
+.opt.wrong .lt{background:rgba(255,140,140,.25);color:#ffd0d0}
+.opt:disabled{opacity:1}
+.fb{border-radius:14px;padding:9px 11px;margin-top:8px;font-size:13px;line-height:1.8}
+.fb.bad{border:1px solid rgba(255,140,140,.35);background:rgba(255,110,110,.08)}
+.fb.good{border:1px solid rgba(140,227,183,.35);background:rgba(140,227,183,.08)}
+.fb.note{border:1px dashed rgba(216,189,120,.5);background:rgba(216,189,120,.07)}
+.fb h4{margin:0 0 3px;font-size:11.5px;font-weight:800;letter-spacing:.2px}
+.fb.bad h4{color:#ffbcbc}.fb.good h4{color:var(--mint)}.fb.note h4{color:var(--gold)}
+.fb p{margin:0}
+.row{display:flex;gap:8px;margin-top:9px}
+.btn{flex:1;border-radius:13px;padding:11px 10px;font-size:13px;font-weight:800;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--text)}
+.btn.on{border-color:rgba(140,227,183,.55);background:rgba(140,227,183,.13);color:var(--mint)}
+.btn.primary{background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;border:0;font-size:14px}
+.panel{margin-top:8px;border:1px solid var(--line);background:rgba(0,0,0,.18);border-radius:14px;padding:10px 11px;font-size:13px;line-height:1.85}
+.panel .pt{font-size:10.5px;font-weight:800;color:var(--gold);margin-bottom:5px;letter-spacing:.3px}
+.tr{margin-bottom:4px;padding-right:2px}
+.tr b{display:inline-block;min-width:16px;color:var(--gold);font-size:11.5px;font-weight:800;margin-left:6px}
+.hint{color:var(--muted);font-size:11.5px;text-align:center;margin-top:13px;line-height:1.9;opacity:.9}
+.panel.gold{border-color:rgba(216,189,120,.4);background:rgba(216,189,120,.09)}
+.bsline{font-size:14px;font-weight:700;color:#f3e7c4}
+.bsline em{font-style:normal;color:var(--gold);font-weight:800}
+.done{text-align:center}
+.big{font-size:52px;font-weight:800;line-height:1;color:var(--mint);letter-spacing:-2px}
+.big span{font-size:19px;color:var(--muted);letter-spacing:0;font-weight:700}
+.dmsg{margin:9px 0 3px;font-size:14px}
+.dsub{color:var(--muted);font-size:12px;margin:0 0 14px}
+.verse{margin-top:16px;border:1px solid rgba(216,189,120,.4);background:linear-gradient(160deg,rgba(216,189,120,.14),rgba(255,255,255,.03));border-radius:16px;padding:15px;text-align:center}
+.verse .vt{font-size:16px;font-weight:700;color:#f3e7c4;line-height:1.95}
+.verse .vr{font-size:11px;color:var(--gold);margin-top:7px}
+.verse .vs{font-size:11px;color:var(--muted);margin-top:5px}
+.verse .vplay{display:inline-block;margin-top:11px;padding:8px 15px;border-radius:11px;border:1px solid rgba(216,189,120,.55);background:rgba(216,189,120,.12);color:#f0dca6;font-size:12px;font-weight:800}
+.verse .vplay:disabled{opacity:.65}
+.home{display:block;text-align:center;margin-top:13px;font-size:12px;color:var(--muted);text-decoration:none;border-bottom:1px dashed rgba(210,255,235,.25);padding-bottom:2px;width:fit-content;margin-left:auto;margin-right:auto}
+.foot{text-align:center;color:var(--muted);font-size:10.5px;padding:12px 0 14px;border-top:1px solid var(--line)}
+
+.hbtn{flex:0 0 auto;width:35px;height:35px;border-radius:11px;display:grid;place-items:center;border:1px solid var(--line);background:var(--glass);color:var(--mint);font-size:17px;text-decoration:none;line-height:1}
+.hbtn:active{background:rgba(140,227,183,.14)}
+.row .btn.back{flex:0 0 94px;color:var(--muted);font-size:12.5px}
+.btn:disabled{opacity:.38}
+.chip.set{color:#bfe9d4;border-color:rgba(140,227,183,.35);background:rgba(140,227,183,.09)}
+.mstem{font-size:14px;font-weight:700;line-height:1.5;margin:2px 0 10px;direction:ltr;text-align:left}
+.mstem .msa{display:block;direction:rtl;text-align:right;font-size:12px;color:var(--muted);font-weight:600;margin-top:4px;line-height:1.7}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;direction:ltr}
+.mcol{display:flex;flex-direction:column;gap:7px}
+.mitem{flex:1;border:1px solid var(--line);background:rgba(255,255,255,.045);border-radius:12px;padding:8px 9px;font-size:12px;line-height:1.35;text-align:left;direction:ltr;unicode-bidi:isolate;transition:background .15s,border-color .15s}
+.mitem.sel{border-color:rgba(216,189,120,.7);background:rgba(216,189,120,.14)}
+.mitem.ok{border-color:rgba(140,227,183,.8);background:rgba(140,227,183,.2);color:#dcfaec}
+.mitem.ok::after{content:"✓";float:right;color:#8ce3b7;font-weight:800;margin-left:6px}
+.mitem.bad{border-color:rgba(255,140,140,.75);background:rgba(255,110,110,.14)}
+.mitem .mar{display:block;direction:rtl;text-align:right;font-size:10.5px;color:var(--muted);margin-top:3px;line-height:1.6}
+.mitem:disabled{opacity:1}
+.mstat{margin-top:9px;font-size:11px;color:var(--muted);text-align:center;line-height:1.7}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="brand"><div class="bmark">MW</div><div><b>محمد وائل</b><small>PEDIATRIC MEDICINE · HEMOSTASIS · 30 Q</small></div></div>
+ <div class="hud"><div><b id="scnum">0</b><span>درجة</span></div><div><b id="pnum" dir="ltr">1 / 40</b><span>سؤال</span></div></div>
+ <a class="hbtn" href="index.html" aria-label="الرئيسية" title="الرئيسية">&#8962;</a>
+</header>
+<div class="pbar"><i id="pfill"></i></div>
+<main class="wrap" id="app"></main>
+<div class="foot">محمد وائل فؤاد حلمي · 01033567285</div>
+<script id="data" type="application/json">[{"st":"بنك · Hemostasis","s":"Which of the following represents the three main components of hemostasis?","sa":"أي من الآتي يمثل المكونات الثلاثة الرئيسية للـ hemostasis؟","o":["Red blood cells, white blood cells, and plasma","Blood vessels, platelets, and coagulation factors","Hemoglobin, platelets, and lymphocytes","Blood vessels, red blood cells, and antibodies"],"oa":["خلايا الدم الحمراء وخلايا الدم البيضاء والبلازما","الأوعية الدموية والصفائح وعوامل التجلط","الهيموجلوبين والصفائح واللمفاويات","الأوعية الدموية وخلايا الدم الحمراء والأجسام المضادة"],"a":1,"w":"الكتاب: hemostasis بيعتمد على 3 عوامل: blood vessels + platelets + coagulation mechanism (13 عامل).","x":{"A":"خلايا الدم الحمراء والبيضاء والبلازما مش عوامل hemostasis.","C":"الهيموجلوبين واللمفاويات مالهمش علاقة بالتجلط.","D":"خلايا الدم الحمراء والأجسام المضادة مش من العوامل التلاتة."},"bs":["مكونات hemostasis التلاتة","B"],"n":1},{"st":"بنك · ITP","s":"Idiopathic Thrombocytopenic Purpura (ITP) is primarily caused by:","sa":"الفرفرية نقص الصفائح مجهولة السبب (ITP) سببها الأساسي:","o":["Increased production of platelets","Deficiency of coagulation factors","Immune-mediated destruction of platelets","Increased production of red blood cells"],"oa":["زيادة إنتاج الصفائح","نقص عوامل التجلط","تدمير الصفائح بواسطة المناعة","زيادة إنتاج كريات الدم الحمراء"],"a":2,"w":"الكتاب: immune disorder due to destruction of the peripheral platelets by antibodies، يعني أجسام مضادة بتكسر الصفائح.","x":{"A":"الصفائح بتقل مش بتزيد، والمشكلة في التكسير مش في التصنيع.","B":"نقص عوامل التجلط هو موضوع الهيموفيليا مش ITP.","D":"كريات الدم الحمراء مالهاش علاقة، ITP مرض صفائح."},"bs":["سبب ITP","C"],"n":2},{"st":"بنك · ITP","s":"Which of the following laboratory findings is characteristic of ITP?","sa":"أي من نتائج التحاليل الآتية مميز لـ ITP؟","o":["Platelet count above 450,000/mm3","Platelet count below 150,000/mm3","Increased red blood cell count","Increased hemoglobin concentration"],"oa":["عدد صفائح أعلى من 450 ألف/mm3","عدد صفائح أقل من 150 ألف/mm3","زيادة عدد كريات الدم الحمراء","زيادة تركيز الهيموجلوبين"],"a":1,"w":"الكتاب: thrombocytopenia = platelet count أقل من 150.000/mm3، وفي الحالات الشديدة أقل من 50.000.","x":{"A":"أعلى من 450 ألف دي زيادة صفائح مش نقص.","C":"عدد كريات الدم الحمراء مش هو المميز في ITP.","D":"الهيموجلوبين مش بيتأثر بشكل مميز."},"bs":["تحليل ITP المميز","B"],"n":3},{"st":"بنك · ITP","s":"Which of the following is a common clinical manifestation of ITP in children?","sa":"أي من الآتي من المظاهر الإكلينيكية الشائعة لـ ITP في الأطفال؟","o":["Generalized lymphadenopathy","Severe splenomegaly in all cases","Petechiae, purpura, and bleeding gums","Persistent hypertension"],"oa":["تضخم غدد ليمفاوية معمم","تضخم طحال شديد في كل الحالات","نقط حمراء وبقع بنفسجية ونزيف لثة","ارتفاع مستمر في ضغط الدم"],"a":2,"w":"الكتاب: pethecial & purpuric eruption، و epistaxis & bleeding gums، والطحال just palpable.","x":{"A":"بالعكس: الكتاب بيقول No lymphadenopathy.","B":"الطحال just palpable بالكاد، مش تضخم شديد.","D":"الضغط مش من أعراض ITP خالص."},"bs":["أعراض ITP المميزة","C"],"n":4},{"st":"بنك · ITP","s":"Which of the following is the most important diagnostic investigation for ITP according to the provided lecture material?","sa":"أي من الفحوصات الآتية هو أهم فحص تشخيصي لـ ITP حسب المادة؟","o":["Bone marrow examination showing increased megakaryocytes","Chest X-ray","Urinalysis","Hemoglobin electrophoresis"],"oa":["فحص نخاع العظم اللي بيبيّن زيادة الخلايا النواءة","أشعة على الصدر","تحليل البول","الفصل الكهربي للهيموجلوبين"],"a":0,"w":"الكتاب: B.M. Examination هو the most important diagnostic test، وبيبيّن increase megakaryocytic.","x":{"B":"أشعة الصدر مش لها دور في تشخيص ITP.","C":"تحليل البول مش الفحص الأهم.","D":"الفصل الكهربي للهيموجلوبين للأنيميا المنجلية والثلاسيميا."},"bs":["أهم فحص في ITP","A"],"n":5},{"st":"Hemostasis · تعريف","s":"Hemostasis is best defined as:","sa":"أفضل تعريف للـ hemostasis هو:","o":["The formation of platelets inside the bone marrow","The destruction of platelets by antibodies","The permanent closure of a vessel by surgery","The dynamic process of coagulation as it occurs in area of vascular injury"],"oa":["تكوين الصفائح داخل نخاع العظم","تكسير الصفائح بالأجسام المضادة","الإغلاق الدائم للوعاء بالجراحة","عملية التجلط الديناميكية اللي بتحصل مكان إصابة الوعاء الدموي"],"a":3,"w":"ده نص تعريف الكتاب بالحرف: dynamic process of coagulation as it occurs in area of vascular injury.","x":{"A":"تصنيع الصفائح حاجة تانية، مش تعريف hemostasis.","B":"تكسير الصفائح بالأجسام المضادة هو ITP.","C":"الإغلاق الجراحي مش هو العملية الطبيعية."},"bs":["تعريف hemostasis","D"],"n":6},{"st":"Hemostasis · الأوعية","s":"How do blood vessels take part in hemostasis?","sa":"إزاي الأوعية الدموية بتشارك في الـ hemostasis؟","o":["Through contraction of wall of vessels","Through production of clotting factors","Through destruction of platelets","Through absorption of the fibrin clot"],"oa":["عن طريق انقباض جدار الوعاء","عن طريق إنتاج عوامل التجلط","عن طريق تكسير الصفائح","عن طريق امتصاص جلطة الفيبرين"],"a":0,"w":"الكتاب: Blood vessels: Through contraction of wall of vessels، يعني انقباض جدار الوعاء.","x":{"B":"عوامل التجلط بتتصنع في الكبد مش في الوعاء.","C":"تكسير الصفائح مرض (ITP) مش وظيفة طبيعية.","D":"امتصاص الجلطة مش دور الوعاء في وقف النزيف."},"bs":["دور الأوعية","A"],"n":7},{"st":"Hemostasis · الصفائح","s":"What is the normal platelet count?","sa":"إيه عدد الصفائح الطبيعي؟","o":["50.000–150.000/mm3","150.000–250.000/mm3","150.000–450.000/mm3","450.000–650.000/mm3"],"oa":["من 50 ألف لـ 150 ألف/mm3","من 150 ألف لـ 250 ألف/mm3","من 150 ألف لـ 450 ألف/mm3","من 450 ألف لـ 650 ألف/mm3"],"a":2,"w":"الكتاب: Normal count 150.000–450.000/mm3.","x":{"A":"ده نطاق نقص الصفائح مش الطبيعي.","B":"الحد الأعلى في الكتاب 450 ألف مش 250.","D":"ده زيادة صفائح (thrombocytosis)."},"bs":["عدد الصفائح الطبيعي","C"],"n":8},{"st":"Hemostasis · التجلط","s":"The coagulation mechanism depends on interaction between how many clotting factors?","sa":"ميكانيزم التجلط بيعتمد على تفاعل بين كام عامل من عوامل التجلط؟","o":["3 clotting factors","13 clotting factors","8 clotting factors","12 clotting factors"],"oa":["3 عوامل تجلط","13 عامل تجلط","8 عوامل تجلط","12 عامل تجلط"],"a":1,"w":"الكتاب: interaction between 13 clotting factors to form the blood clot.","x":{"A":"الـ 3 دول عوامل hemostasis كلها، مش عدد عوامل التجلط.","C":"8 مش الرقم المذكور.","D":"12 قريبة من الصح بس الكتاب قال 13."},"bs":["عدد عوامل التجلط","B"],"n":9},{"st":"Hemostasis · الكاسكيد","s":"According to the coagulation cascade in the book, which factor belongs to the extrinsic pathway?","sa":"حسب شلال التجلط في الكتاب، أي عامل ينتمي للمسار الخارجي (extrinsic)؟","o":["Factor XII","Factor XI","Factor IX","Factor VII"],"oa":["العامل XII","العامل XI","العامل IX","العامل VII"],"a":3,"w":"في رسمة الكتاب الـ Extrinsic pathway بتبدأ بالعامل VII، والـ Intrinsic فيها XII و XI و IX و VIII.","x":{"A":"XII من الـ Intrinsic pathway.","B":"XI من الـ Intrinsic pathway.","C":"IX من الـ Intrinsic pathway."},"bs":["عامل الـ extrinsic","D"],"n":10},{"st":"Hemostasis · الكاسكيد","s":"In the coagulation cascade, the intrinsic and extrinsic pathways meet at:","sa":"في شلال التجلط، المسار الداخلي والمسار الخارجي بيتقابلوا عند:","o":["Factor X","Factor VII","Factor VIII","Fibrin"],"oa":["العامل X","العامل VII","العامل VIII","الفيبرين"],"a":0,"w":"الرسمة: المسارين بيتجمعوا على العامل X، وبعدها X ← V ← II ← I ← Fibrin.","x":{"B":"VII هو بداية الـ extrinsic مش نقطة الالتقاء.","C":"VIII من الـ intrinsic وقبل الالتقاء.","D":"الفيبرين هو الناتج النهائي مش نقطة الالتقاء."},"bs":["نقطة التقاء المسارين","A"],"n":11},{"st":"ITP · التقسيم","s":"ITP is categorized as acute when it disappears in:","sa":"ITP بيتصنف حاد (acute) لما يختفي في:","o":["Less than 6 months","More than 6 months","Less than 2 weeks","More than 12 months"],"oa":["أقل من 6 شهور","أكتر من 6 شهور","أقل من أسبوعين","أكتر من 12 شهر"],"a":0,"w":"الكتاب: Acute: Disappear in أقل من 6 شهور.","x":{"B":"أكتر من 6 شهور = chronic.","C":"أسبوعين هي مدة ما بعد العدوى الفيروسية مش تقسيم ITP.","D":"12 شهر مش من تقسيم الكتاب."},"bs":["acute","A"],"n":12},{"st":"ITP · التقسيم","s":"A child with ITP improved completely after 4 months, then the purpura came back. How is this categorized?","sa":"طفل عنده ITP خف تمامًا بعد 4 شهور وبعدها رجعت البقع تاني. بيتصنف إيه؟","o":["Acute","Chronic","Recurrent","Not ITP at all"],"oa":["حاد","مزمن","متكرر","مش ITP خالص"],"a":2,"w":"الكتاب: Recurrent: يختفي في أقل من 6 شهور لكن يرجع تاني، وده اللي حصل بالظبط.","x":{"A":"الحاد بيختفي ومش بيرجع.","B":"المزمن أكتر من 6 شهور.","D":"رجوع البقع بعد اختفائها هو تعريف الـ recurrent."},"bs":["رجع تاني بعد أقل من 6 شهور","C"],"n":13},{"st":"ITP · السبب","s":"ITP usually follows a viral upper respiratory tract infection by:","sa":"ITP عادة بيجي بعد عدوى فيروسية في الجهاز التنفسي العلوي بحوالي:","o":["2 days","2 weeks","2 months","6 months"],"oa":["يومين","أسبوعين","شهرين","6 شهور"],"a":1,"w":"الكتاب: Usually it follows viral upper respiratory tract infection by 2 weeks.","x":{"A":"يومين قليلة جدًا.","C":"شهرين مش المذكور.","D":"6 شهور هي حد التقسيم مش مدة ما بعد العدوى."},"bs":["بعد العدوى الفيروسية","B"],"n":14},{"st":"ITP · الحدوث","s":"Which of the following is the most common cause of low platelet count?","sa":"أي من الآتي هو أشهر سبب لنقص عدد الصفائح؟","o":["Leukemia","Splenomegaly","Aplastic anemia","ITP"],"oa":["اللوكيميا","تضخم الطحال","الأنيميا الأبلاستيك","ITP"],"a":3,"w":"الكتاب تحت Incidence: most common of low platelet count.","x":{"A":"اللوكيميا سبب بس مش الأشهر حسب الكتاب.","B":"تضخم الطحال بيحتجز الصفائح لكنه مش الأشهر.","C":"الأنيميا الأبلاستيك بتأثر على كل الخلايا، ومش الأشهر في نقص الصفائح."},"bs":["أشهر سبب لنقص الصفائح","D"],"n":15},{"st":"ITP · السبب","s":"The etiology of ITP is best described as:","sa":"أفضل وصف لسبب ITP هو:","o":["Unknown but thought to be immune mediated","Deficiency of factor VIII","Bone marrow failure","Autosomal recessive inheritance"],"oa":["غير معروف لكن يُعتقد أنه مناعي","نقص العامل الثامن","فشل نخاع العظم","وراثة متنحية جسدية"],"a":0,"w":"الكتاب: Etiology: unknown but thought to be immune mediated، وقد يسبقه مرض فيروسي.","x":{"B":"نقص العامل VIII هو hemophilia A.","C":"نخاع ITP بيزيد فيه الـ megakaryocytes مش بيفشل.","D":"الوراثة المتنحية هي hemophilia C مش ITP."},"bs":["سبب ITP","A"],"n":16},{"st":"ITP · الأعراض","s":"In ITP, ecchymosis is mainly seen over:","sa":"في ITP، الكدمات (ecchymosis) بتظهر أساسًا على:","o":["The face","The palms and soles","The medial aspect of tibia","The back of the chest"],"oa":["الوجه","الراحتين والأخمصين","الناحية الإنسية من عظمة الساق","ظهر الصدر"],"a":2,"w":"الكتاب: Ecchymosis: mainly over medial aspect of tibia.","x":{"A":"الوجه مش المكان المميز.","B":"الراحتين والأخمص مش مذكورين.","D":"الظهر مش المكان المميز."},"bs":["مكان الكدمات في ITP","C"],"n":17},{"st":"ITP · الأعراض","s":"Which of the following is expected in a child with ITP?","sa":"أي من الآتي متوقع في طفل عنده ITP؟","o":["Generalized lymphadenopathy","Marked splenomegaly","Poor general condition with high fever","Good general condition"],"oa":["تضخم غدد ليمفاوية معمم","تضخم طحال واضح","حالة عامة سيئة مع حرارة عالية","حالة عامة كويسة"],"a":3,"w":"الكتاب: Good general condition، و No lymphadenopathy، والطحال just palpable.","x":{"A":"الكتاب بينفي وجود lymphadenopathy.","B":"تضخم الطحال الشديد مش من ITP.","C":"الحالة العامة كويسة في ITP."},"bs":["الحالة العامة","D"],"n":18},{"st":"ITP · الأعراض","s":"The spleen in ITP is:","sa":"الطحال في ITP:","o":["May be just palpable","Markedly enlarged","Always removed at diagnosis","Hot and tender"],"oa":["ممكن يكون محسوس بالكاد","متضخم بشكل واضح","بيتشال دايمًا عند التشخيص","ساخن ومؤلم"],"a":0,"w":"الكتاب: Spleen may be just palpable، يعني محسوس بالكاد.","x":{"B":"التضخم الشديد يوجّه لتشخيص تاني.","C":"استئصال الطحال علاج لحالات معينة مش خطوة تشخيص.","D":"ساخن ومؤلم ده وصف المفصل في hemarthrosis."},"bs":["الطحال","A"],"n":19},{"st":"ITP · الفحوصات","s":"Thrombocytopenia in ITP means a platelet count below:","sa":"نقص الصفائح في ITP معناه عدد صفائح أقل من:","o":["450.000/mm3","150.000/mm3","50.000/mm3","250.000/mm3"],"oa":["450 ألف/mm3","150 ألف/mm3","50 ألف/mm3","250 ألف/mm3"],"a":1,"w":"الكتاب: Platelet count أقل من 150.000/mm3.","x":{"A":"450 ألف هو الحد الأعلى الطبيعي.","C":"50 ألف هو حد الحالات الشديدة مش تعريف النقص.","D":"250 ألف رقم مش موجود في الكتاب."},"bs":["تعريف نقص الصفائح","B"],"n":20},{"st":"ITP · الفحوصات","s":"In severe cases of ITP, the platelet count is usually below:","sa":"في الحالات الشديدة من ITP، عدد الصفائح عادة أقل من:","o":["150.000/cmm","100.000/cmm","50.000/cmm","10.000/cmm"],"oa":["150 ألف/cmm","100 ألف/cmm","50 ألف/cmm","10 آلاف/cmm"],"a":2,"w":"الكتاب: In severe cases the count is usually below 50.000/cmm.","x":{"A":"ده حد تعريف النقص عمومًا.","B":"100 ألف مش مذكور.","D":"10 آلاف مش الرقم المذكور."},"bs":["الحالة الشديدة","C"],"n":21},{"st":"ITP · الفحوصات","s":"Antiplatelet antibodies are detected in up to ……… of chronic ITP cases.","sa":"الأجسام المضادة للصفائح بتتوجد في حوالي ……… من حالات ITP المزمنة.","o":["65%","35%","85%","15%"],"oa":["65%","35%","85%","15%"],"a":0,"w":"الكتاب: Detection of antiplatelet antibodies, which present up to 65% of chronic cases.","x":{"B":"35% مش الرقم المذكور.","C":"85% مش الرقم المذكور.","D":"15% مش الرقم المذكور."},"bs":["الأجسام المضادة في المزمن","A"],"n":22},{"st":"ITP · الفحوصات","s":"Bone marrow examination in ITP shows:","sa":"فحص نخاع العظم في ITP بيبيّن:","o":["Decreased megakaryocytes","No megakaryocytes at all","Leukemic blasts","Increase megakaryocytic"],"oa":["نقص في الخلايا النواءة","مفيش خلايا نواءة خالص","خلايا لوكيميا","زيادة في الخلايا النواءة"],"a":3,"w":"الكتاب: B.M. Examination هو the most important diagnostic test، وبيبيّن Increase megakaryocytic.","x":{"A":"النخاع بيحاول يعوّض فبيزيد مش بيقل.","B":"غياب الـ megakaryocytes معناه فشل نخاع مش ITP.","C":"الـ blasts بتاعة اللوكيميا مش من صورة ITP."},"bs":["نخاع العظم","D"],"n":23},{"st":"ITP · العلاج","s":"Why is conservation treatment (observation) used in ITP?","sa":"ليه بنستخدم العلاج التحفظي (المراقبة) في ITP؟","o":["Because the disease is always fatal","Because the disease is self-limiting","Because the platelet count is normal","Because splenectomy is contraindicated"],"oa":["لأن المرض دايمًا قاتل","لأن المرض بيتحل لوحده","لأن عدد الصفائح طبيعي","لأن استئصال الطحال ممنوع"],"a":1,"w":"الكتاب: Because the disease is self-limiting، فالطفل بيتحط تحت الملاحظة.","x":{"A":"المرض بيتحل لوحده في أغلب الحالات.","C":"الصفائح أقل من الطبيعي أصلًا.","D":"استئصال الطحال مذكور كخيار للحالات الشديدة غير المستجيبة."},"bs":["سبب المراقبة","B"],"n":24},{"st":"ITP · العلاج","s":"Observation of a child with ITP is mainly because of fear of:","sa":"مراقبة الطفل اللي عنده ITP سببها الأساسي الخوف من:","o":["Renal failure","Joint ankylosis","Intracranial hemorrhage","Growth failure"],"oa":["الفشل الكلوي","تيبس المفاصل","نزيف داخل المخ","تأخر النمو"],"a":2,"w":"الكتاب: put under observation for fear of intracranial hemorrhage.","x":{"A":"الفشل الكلوي مش من مخاوف ITP.","B":"الـ ankylosis من مضاعفات hemarthrosis في الهيموفيليا.","D":"مش من مضاعفات ITP."},"bs":["الخوف من إيه","C"],"n":25},{"st":"ITP · العلاج","s":"The dose of prednisone in ITP is:","sa":"جرعة البريدنيزون في ITP هي:","o":["60 mg/m2/day orally for 2-3 weeks","75 μg/kg IV over 3-5 minutes","10-15 ml/kg every 12 hours","250-1500 IU per vial"],"oa":["60 مجم/م2/يوم بالفم لمدة 2-3 أسابيع","75 ميكروجرام/كجم وريدي في 3-5 دقايق","10-15 مل/كجم كل 12 ساعة","250-1500 وحدة في الفيال"],"a":0,"w":"الكتاب: Prednisone ← 60mg/m2/day, oral, for 2-3weeks.","x":{"B":"ده جرعة Anti-Rh D.","C":"ده Fresh frozen plasma في الهيموفيليا.","D":"ده Factor VIII concentrate."},"bs":["جرعة البريدنيزون","A"],"n":26},{"st":"ITP · العلاج","s":"The corticosteroid in ITP is withdrawn:","sa":"الكورتيزون في ITP بيتوقف:","o":["Only after the platelet count becomes normal","Only after 6 months","Never","After 2-3 weeks even if there is no response"],"oa":["بس بعد ما عدد الصفائح يرجع طبيعي","بس بعد 6 شهور","عمره ما بيتوقف","بعد 2-3 أسابيع حتى لو مفيش استجابة"],"a":3,"w":"الكتاب: for 2-3weeks & then withdraw the drug even if there is no response.","x":{"A":"الشرط مش تطبيع العدد، الكتاب بيقول يوقف حتى بدون استجابة.","B":"6 شهور هي حد تقسيم ITP.","C":"لازم يوقف لتجنب مضاعفات الكورتيزون."},"bs":["وقف الكورتيزون","D"],"n":27},{"st":"ITP · العلاج","s":"High dose IV immunoglobulins act in ITP by:","sa":"الجلوبيولين المناعي بجرعة عالية عن طريق الوريد بيعمل إيه في ITP؟","o":["Destroying antibodies in the spleen","Increasing platelet production in the marrow","Blocking the receptor site on the platelet surface and competitive inhibition of antiplatelet antibodies","Replacing factor VIII"],"oa":["بيكسّر الأجسام المضادة في الطحال","بيزود إنتاج الصفائح في النخاع","بيسد مكان المستقبل على سطح الصفائح ويثبط الأجسام المضادة تنافسيًا","بيعوّض العامل الثامن"],"a":2,"w":"الكتاب: Block the receptor site of surface of blood platelets ← competitive inhibition of antiplatelet antibodies.","x":{"A":"مفيش تكسير للأجسام المضادة في الطحال في الوصف.","B":"الزيادة بتحصل في الـ megakaryocytes لكن ده مش ميكانيزم الـ IVIG.","D":"العامل VIII موضوع الهيموفيليا."},"bs":["ميكانيزم IVIG","C"],"n":28},{"st":"ITP · العلاج","s":"Anti-Rh D in ITP is given as:","sa":"الـ Anti-Rh D في ITP بيتعطى إزاي؟","o":["75 μg/kg IV over 30 minutes to any patient","75 μg/kg IV over 3-5 minutes, and the patient must be Rh D +ve","60 mg/m2/day orally","10-20 ml/kg of fresh blood"],"oa":["75 ميكروجرام/كجم وريدي على 30 دقيقة لأي مريض","75 ميكروجرام/كجم وريدي على 3-5 دقايق، والمريض لازم يكون Rh D موجب","60 مجم/م2/يوم بالفم","10-20 مل/كجم دم طازج"],"a":1,"w":"الكتاب: 75μg/kg IV infusion over 3-5 minutes، والمريض لازم يكون Rh D +ve.","x":{"A":"المدة 3-5 دقايق مش 30، ولازم Rh +ve.","C":"ده البريدنيزون.","D":"ده نقل دم طازج في الهيموفيليا."},"bs":["Anti-Rh D","B"],"n":29},{"st":"ITP · العلاج","s":"Splenectomy in ITP is indicated in:","sa":"استئصال الطحال في ITP بيتم في:","o":["Severe acute cases non-responsive to medical treatment","All chronic cases","Every child with petechiae","Cases with mild thrombocytopenia"],"oa":["الحالات الحادة الشديدة اللي مش بتستجيب للعلاج الدوائي","كل الحالات المزمنة","كل طفل عنده نقط حمراء","الحالات اللي عندها نقص صفائح بسيط"],"a":0,"w":"الكتاب: Splenectomy: It is indicated in severe acute cases non-responsive to medical treatment.","x":{"B":"المزمن مش كل حالاته بتتعملها استئصال.","C":"البقع وحدها مش مؤشر لاستئصال الطحال.","D":"النقص البسيط بيتعالج بالمراقبة."},"bs":["استئصال الطحال","A"],"n":30}]</script>
+<script>
+var DATA=JSON.parse(document.getElementById('data').textContent);
+var KEY='mw-peds-hemostasis-v1', VKEY='mw-en3-verse';
+var S={q:[],i:0,picks:{},stage:0,vi:null,mt:{}};
+var REV={ar:0,bs:0}, SEL={l:null,r:null};
+var ALL=DATA.map(function(_,i){return i});
+function esc(s){return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function load(){try{var r=localStorage.getItem(KEY);if(!r)return;var o=JSON.parse(r);if(o&&o.q&&o.q.length){S=o;S.picks=S.picks||{};S.mt=S.mt||{};S.stage=S.stage||0;if(S.i>S.q.length-1)S.i=S.q.length-1}}catch(e){}}
+function okItem(idx){var q=DATA[idx];
+ if(q.ty==='m'){var st=S.mt[idx];return !!(st&&Object.keys(st.pairs).length===q.pr.length&&st.wrong===0)}
+ var p=S.picks[idx];return !!p&&p==='ABCD'[q.a]}
+function answered(idx){var q=DATA[idx];
+ if(q.ty==='m'){var st=S.mt[idx];return !!(st&&Object.keys(st.pairs).length===q.pr.length)}
+ return !!S.picks[idx]}
+function score(){var c=0;S.q.forEach(function(i){if(okItem(i))c++});return c}
+function maxMarks(){return (S.q.length||DATA.length)*2}
+function tone(kind){
+ try{
+  var AC=window.__ac||(window.__ac=new (window.AudioContext||window.webkitAudioContext)());
+  if(AC.state==='suspended')AC.resume();
+  var seq=kind==='ok'?[[523.25,0,.15],[659.25,.1,.15],[783.99,.2,.22]]:[[196,0,.25],[164.81,.14,.28]];
+  seq.forEach(function(p){
+   var o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+p[1];
+   o.type='sine';o.frequency.setValueAtTime(p[0],t);
+   g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(p[2],t+.03);
+   g.gain.exponentialRampToValueAtTime(.0001,t+p[2]+.16);
+   o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+p[2]+.2);
+  });
+ }catch(e){}
+}
+function buzz(k){try{if(navigator.vibrate)navigator.vibrate(k==='ok'?[28]:[60,50,80])}catch(e){}}
+function optHTML(L,txt,q,pick){
+ var corr='ABCD'[q.a],cls='',mk='';
+ if(pick){
+  if(L===corr){cls=' correct';mk='<span class="mk" style="color:#8ce3b7">✓</span>'}
+  else if(L===pick){cls=' wrong';mk='<span class="mk" style="color:#ff9b9b">✕</span>'}
+ }
+ return '<button class="opt'+cls+'" data-l="'+L+'"'+(pick?' disabled':'')+'>'+
+  '<span class="lt">'+L+'</span><span class="ot" dir="ltr">'+esc(txt)+'</span>'+mk+'</button>';
+}
+
+function render(){
+ var app=document.getElementById('app'), total=S.q.length||DATA.length;
+ document.getElementById('pnum').textContent=(S.stage>0?total:(S.i+1))+' / '+total;
+ document.getElementById('scnum').textContent=score();
+ document.getElementById('pfill').style.width=((S.stage>0?1:S.i/total)*100)+'%';
+ if(S.stage===1){app.innerHTML=verseHTML();bindVerse();window.scrollTo(0,0);return}
+ if(S.stage===2){app.innerHTML=doneHTML();bindDone();window.scrollTo(0,0);return}
+ var idx=S.q[S.i],q=DATA[idx];
+ if(q.ty==='m'){matchRender(app,idx,q,total);return}
+ var pick=S.picks[idx]||null;
+ var h='<section class="card"><div class="qhead"><span class="chip set">'+esc(q.st)+'</span><span class="qidx">سؤال '+(S.i+1)+' من '+total+'</span></div>'+
+  '<div class="stem" dir="ltr">'+esc(q.s)+'</div><div class="opts">';
+ q.o.forEach(function(t,i){h+=optHTML('ABCD'[i],t,q,pick)});
+ h+='</div></section>';
+ if(pick){
+  var corr='ABCD'[q.a];
+  if(pick!==corr){
+   h+='<div class="fb bad"><h4>ليه اختيارك «'+pick+'» غلط</h4><p>'+esc(q.x[pick]||'')+'</p></div>';
+   h+='<div class="fb good"><h4>وليه «'+corr+'» هي الصح</h4><p>'+esc(q.w)+'</p></div>';
+  }else{
+   h+='<div class="fb good"><h4>صح</h4><p>'+esc(q.w)+'</p></div>';
+  }
+  if(q.nt)h+='<div class="fb note"><h4>خد بالك</h4><p>'+esc(q.nt)+'</p></div>';
+ }
+ h+=panels(q);
+ h+='<div class="row"><button class="btn back" id="back"'+(S.i===0?' disabled':'')+'>→ رجوع</button><button class="btn primary" id="next">'+(S.i+1>=total?'خلّص وشوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+ if(!pick)h+='<div class="hint">اختار إجابة من الأربعة، وهتعرف على طول ليه هي صح أو غلط.<br>«اشرح وترجم» يفتح الترجمة، و«البصمجة» تفتح بصمة السؤال.</div>';
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('.opt'),function(b){b.onclick=function(){pickOpt(b.getAttribute('data-l'))}});
+ bindCommon(idx);
+}
+function panels(q){
+ var h='<div class="row"><button class="btn'+(REV.ar?' on':'')+'" id="bar">اشرح وترجم</button><button class="btn'+(REV.bs?' on':'')+'" id="bbs">البصمجة</button></div>';
+ if(REV.ar){
+  h+='<div class="panel"><div class="pt">ترجمة السؤال</div><div style="margin-bottom:8px">'+esc(q.sa)+'</div>';
+  if(q.ty==='m'){
+   h+='<div class="pt">ترجمة العمودين</div>';
+   q.pr.forEach(function(p,i){h+='<div class="tr"><b>'+(i+1)+'</b>'+esc(p[2])+' = '+esc(p[3])+'</div>'});
+  }else{
+   h+='<div class="pt">ترجمة الاختيارات</div>';
+   q.o.forEach(function(t,i){h+='<div class="tr"><b>'+'ABCD'[i]+'</b>'+esc(q.oa[i])+'</div>'});
+  }
+  h+='</div>';
+ }
+ if(REV.bs){
+  var ans=q.bs[1], ansTxt=/^[A-D]$/.test(ans)?('الاختيار '+ans):ans;
+  h+='<div class="panel gold"><div class="pt">بصمة السؤال</div><div class="bsline">'+esc(q.bs[0])+' ← <em>'+esc(ansTxt)+'</em></div></div>';
+ }
+ return h;
+}
+function bindCommon(idx){
+ document.getElementById('bar').onclick=function(){REV.ar=REV.ar?0:1;render()};
+ document.getElementById('bbs').onclick=function(){REV.bs=REV.bs?0:1;render()};
+ document.getElementById('back').onclick=function(){if(S.i<=0)return;S.i--;REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0)};
+ document.getElementById('next').onclick=function(){
+  if(!answered(S.q[S.i])){var c=document.querySelector('.card');c.style.transition='transform .12s';c.style.transform='translateX(-4px)';setTimeout(function(){c.style.transform='none'},120);return}
+  if(S.i+1>=S.q.length){S.stage=1;save();render();return}
+  S.i++;REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0);
+ };
+}
+function pickOpt(L){
+ var idx=S.q[S.i];if(S.picks[idx])return;
+ S.picks[idx]=L;save();
+ var ok=L==='ABCD'[DATA[idx].a];tone(ok?'ok':'no');buzz(ok?'ok':'no');
+ render();
+}
+
+function matchRender(app,idx,q,total){
+ var st=S.mt[idx]||(S.mt[idx]={pairs:{},wrong:0});
+ var done=Object.keys(st.pairs).length===q.pr.length;
+ var h='<section class="card"><div class="qhead"><span class="chip set">'+esc(q.st)+'</span><span class="qidx">سؤال '+(S.i+1)+' من '+total+'</span></div>';
+ h+='<div class="mstem">'+esc(q.s)+'<span class="msa">'+esc(q.sa)+'</span></div><div class="mgrid"><div class="mcol">';
+ q.pr.forEach(function(p,i){
+  var m=st.pairs[i]!==undefined;
+  h+='<button class="mitem'+(m?' ok':'')+(SEL.l===i?' sel':'')+'" data-side="l" data-i="'+i+'"'+(m?' disabled':'')+'>'+esc(p[0])+(REV.ar?'<span class="mar">'+esc(p[2])+'</span>':'')+'</button>';
+ });
+ h+='</div><div class="mcol">';
+ q.ord.forEach(function(j){
+  var m=false;for(var k in st.pairs){if(st.pairs[k]===j){m=true;break}}
+  h+='<button class="mitem'+(m?' ok':'')+(SEL.r===j?' sel':'')+'" data-side="r" data-i="'+j+'"'+(m?' disabled':'')+'>'+esc(q.pr[j][1])+(REV.ar?'<span class="mar">'+esc(q.pr[j][3])+'</span>':'')+'</button>';
+ });
+ h+='</div></div><div class="mstat">'+(done?(st.wrong?('خلّصت الخمسة، بس وقعت في '+st.wrong+' غلط'):'الخمسة كلهم صح'):('اتوصّل '+Object.keys(st.pairs).length+' من '+q.pr.length+' · دوس على كلمة من الشمال وبعدها معناها من اليمين'))+'</div>';
+ h+='</section>';
+ if(done){
+  h+=st.wrong?'<div class="fb bad"><h4>السؤال ده محسوب غلط</h4><p>كل غلطة في التوصيل بتلغيه، لأن كل جزء بيتقاس لوحده.</p></div>':'<div class="fb good"><h4>صح</h4><p>'+esc(q.w)+'</p></div>';
+ }
+ h+=panels(q);
+ h+='<div class="row"><button class="btn back" id="back"'+(S.i===0?' disabled':'')+'>→ رجوع</button><button class="btn primary" id="next">'+(S.i+1>=total?'خلّص وشوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('.mitem'),function(b){
+  b.onclick=function(){
+   var side=b.getAttribute('data-side'),i=parseInt(b.getAttribute('data-i'),10);
+   if(side==='l')SEL.l=(SEL.l===i?null:i);else SEL.r=(SEL.r===i?null:i);
+   if(SEL.l!==null&&SEL.r!==null)checkPair(idx,q);else render();
+  };
+ });
+ bindCommon(idx);
+}
+function checkPair(idx,q){
+ var st=S.mt[idx];
+ if(SEL.l===SEL.r){
+  st.pairs[SEL.l]=SEL.r;SEL={l:null,r:null};tone('ok');buzz('ok');save();render();
+ }else{
+  st.wrong++;tone('no');buzz('no');save();
+  [].forEach.call(document.querySelectorAll('.mitem.sel'),function(b){b.classList.add('bad')});
+  SEL={l:null,r:null};
+  setTimeout(function(){render()},430);
+ }
+}
+function verseHTML(){
+ var v=verseOf();
+ return '<section class="card"><div class="qhead"><span class="chip set">قبل النتيجة</span><span class="qidx">'+S.q.length+' / '+S.q.length+'</span></div>'+
+  '<div class="verse" style="margin-top:2px"><div class="vt">'+esc(v.t)+'</div><div class="vr">'+esc(v.r)+'</div><div class="vs">صدقة على روح بابا حبيبي</div></div>'+
+  '<div class="row"><button class="btn primary" id="vgo">اسمع الآية على روح بابا محمد وائل</button></div>'+
+  '</section>';
+}
+function bindVerse(){
+ var v=verseOf(),btn=document.getElementById('vgo');
+ btn.onclick=function(){playVerse(v,btn);S.stage=2;save();render();window.scrollTo(0,0)};
+}
+function doneHTML(){
+ var total=S.q.length,mk=score(),max=total,pct=max?Math.round(mk/max*100):0;
+ var wrong=S.q.filter(function(i){return !okItem(i)});
+ var msg=pct>=90?'ممتاز، إنت جاهز للامتحان.':pct>=75?'كويس جدًا، باقي حاجات صغيرة تراجعها.':pct>=50?'مقبول، راجع الغلط وبعدين أعد.':'محتاج مراجعة، ابدأ بالغلط وبعدين أعد الامتحان.';
+ var h='<section class="card done"><div class="big" dir="ltr">'+mk+'<span> / '+max+'</span></div><p class="dmsg">'+msg+'</p><p class="dsub">'+pct+'% · غلط '+wrong.length+' · كل سؤال بدرجة</p>';
+ h+='<div class="row">'+(wrong.length?'<button class="btn" id="onlywrong">افتح الغلط بس ('+wrong.length+')</button>':'')+'<button class="btn primary" id="again">أعد من الأول</button></div>';
+ h+='<a class="home" href="index.html">رجوع للرئيسية</a></section>';
+ return h;
+}
+function bindDone(){
+ var ow=document.getElementById('onlywrong');
+ if(ow)ow.onclick=function(){
+  var w=S.q.filter(function(i){return !okItem(i)});
+  S.q=w;S.i=0;S.stage=0;REV.ar=0;REV.bs=0;SEL={l:null,r:null};S.mt={};
+  S.picks={};save();render();window.scrollTo(0,0);
+ };
+ document.getElementById('again').onclick=function(){
+  S={q:ALL.slice(),i:0,picks:{},stage:0,vi:null,mt:{}};REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0);
+ };
+}
+
+var VERSES=[
+ {t:'وَقُل رَّبِّ زِدْنِي عِلْمًا',r:'سورة طه: 114',a:['020114']},
+ {t:'يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ',r:'سورة المجادلة: 11',a:['058011']},
+ {t:'هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ',r:'سورة الزمر: 9',a:['039009']},
+ {t:'إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ',r:'سورة فاطر: 28',a:['035028']},
+ {t:'اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ',r:'سورة العلق: 1',a:['096001']},
+ {t:'يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ',r:'سورة البقرة: 153',a:['002153']},
+ {t:'وَبَشِّرِ الصَّابِرِينَ الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ',r:'سورة البقرة: 155-156',a:['002155','002156']},
+ {t:'فَإِنَّ مَعَ الْعُسْرِ يُسْرًا إِنَّ مَعَ الْعُسْرِ يُسْرًا',r:'سورة الشرح: 5-6',a:['094005','094006']},
+ {t:'وَمَن يَصْبِرْ وَيَغْفِرْ إِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ',r:'سورة الشورى: 43',a:['042043']},
+ {t:'إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ',r:'سورة الزمر: 10',a:['039010']},
+ {t:'وَاصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ',r:'سورة هود: 115',a:['011115']},
+ {t:'رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي',r:'سورة طه: 25-26',a:['020025','020026']}
+];
+
+var AYAH='https://everyayah.com/data/Minshawy_Murattal_128kbps/';
+var VAUD=null;
+function nextVerseIndex(){var i=-1;try{i=parseInt(localStorage.getItem(VKEY)||'-1',10)}catch(e){}i=(i+1)%VERSES.length;try{localStorage.setItem(VKEY,String(i))}catch(e){}return i}
+function playVerse(v,btn){
+ btn=btn||document.getElementById('vplay');
+ var list=v.a||[];if(!list.length){if(btn)btn.textContent='مفيش تسجيل للسورة دي';return}
+ try{if(VAUD)VAUD.pause()}catch(e){}
+ var i=0;if(btn){btn.disabled=true;btn.textContent='بيتشغّل…'}
+ function fail(){if(btn){btn.disabled=false;btn.textContent='مش قادر يشغّل الصوت'}}
+ function step(){
+  if(i>=list.length){if(btn){btn.disabled=false;btn.textContent='اسمع الآية على روح بابا محمد وائل'}return}
+  var a=new Audio(AYAH+list[i]+'.mp3');VAUD=a;i++;
+  a.onended=step;a.onerror=fail;
+  var p=a.play();if(p&&p.catch)p.catch(fail);
+ }
+ step();
+}
+
+
+
+function verseOf(){if(S.vi===null||S.vi===undefined){S.vi=nextVerseIndex();save()}return VERSES[S.vi%VERSES.length]}
+load();
+if(!S.q.length)S.q=ALL.slice();
+render();
+
+</script>
+</body>
+</html>

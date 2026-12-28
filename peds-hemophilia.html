@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071c19">
+<title>Hemophilias · ٣٠ سؤال · Pediatric Medicine</title>
+<meta name="description" content="كويز الهيموفيليا A و B و C: ٣٠ سؤال من صفحات كتاب Pediatric Medicine 15-19 مع تصحيح فوري وشرح وترجمة وبصمجة لكل سؤال.">
+<style>
+html{background:#071c19}
+:root{--bg:#071c19;--text:#effaf5;--muted:#a7c2b7;--line:rgba(210,255,235,.14);--glass:rgba(255,255,255,.055);--mint:#8ce3b7;--gold:#d8bd78;--red:#ff9b9b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{display:flex;flex-direction:column;margin:0;background:radial-gradient(ellipse at 80% 0%,#17483a 0,transparent 42%),linear-gradient(160deg,#071c19,#09251f 55%,#061613);color:var(--text);font-family:'Cairo','Noto Sans Arabic','Noto Kufi Arabic',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;min-height:100vh;line-height:1.7;font-size:15px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:9px 13px;background:rgba(7,28,25,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:9px;flex:1;min-width:0}
+.bmark{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;font-weight:800;font-size:14px;letter-spacing:-.5px}
+.brand b{display:block;font-size:12.5px;line-height:1.15}
+.brand small{display:block;font-size:7.5px;letter-spacing:1.8px;color:var(--gold)}
+.hud{display:flex;gap:7px;align-items:center}
+.hud div{background:var(--glass);border:1px solid var(--line);border-radius:11px;padding:4px 9px;text-align:center;min-width:52px}
+.hud b{display:block;font-size:12.5px;color:var(--mint);line-height:1.3;white-space:nowrap}
+.hud div{padding:4px 10px}
+.hud span{display:block;font-size:8.5px;color:var(--muted)}
+.pbar{height:3px;background:rgba(255,255,255,.07)}
+.pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4aa980,#a0edc5);transition:width .3s}
+.wrap{width:min(680px,100% - 22px);margin:0 auto;padding:14px 0 20px;flex:1}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:12px 13px 13px}
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+.chip{font-size:10px;font-weight:700;color:var(--gold);border:1px solid rgba(216,189,120,.4);background:rgba(216,189,120,.1);border-radius:9px;padding:2px 8px}
+.qidx{font-size:10.5px;color:var(--muted)}
+.stem{direction:ltr;text-align:left;font-size:17px;font-weight:700;line-height:1.42;letter-spacing:-.2px;margin:2px 0 11px;unicode-bidi:isolate}
+.opt{display:flex;align-items:center;gap:10px;width:100%;text-align:right;background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:13px;padding:9px 11px;margin-bottom:7px;transition:background .15s,border-color .15s}
+.opt:last-child{margin-bottom:0}
+.opt .lt{flex:0 0 25px;height:25px;border-radius:8px;display:grid;place-items:center;background:rgba(140,227,183,.13);color:var(--mint);font-weight:800;font-size:11.5px}
+.opt .ot{flex:1;direction:ltr;text-align:left;unicode-bidi:isolate;font-size:14px;line-height:1.35}
+.opt .mk{flex:0 0 auto;font-size:14px;font-weight:800}
+.opt.correct{border-color:rgba(140,227,183,.65);background:rgba(140,227,183,.13)}
+.opt.correct .lt{background:rgba(140,227,183,.3)}
+.opt.wrong{border-color:rgba(255,140,140,.6);background:rgba(255,110,110,.11)}
+.opt.wrong .lt{background:rgba(255,140,140,.25);color:#ffd0d0}
+.opt:disabled{opacity:1}
+.fb{border-radius:14px;padding:9px 11px;margin-top:8px;font-size:13px;line-height:1.8}
+.fb.bad{border:1px solid rgba(255,140,140,.35);background:rgba(255,110,110,.08)}
+.fb.good{border:1px solid rgba(140,227,183,.35);background:rgba(140,227,183,.08)}
+.fb.note{border:1px dashed rgba(216,189,120,.5);background:rgba(216,189,120,.07)}
+.fb h4{margin:0 0 3px;font-size:11.5px;font-weight:800;letter-spacing:.2px}
+.fb.bad h4{color:#ffbcbc}.fb.good h4{color:var(--mint)}.fb.note h4{color:var(--gold)}
+.fb p{margin:0}
+.row{display:flex;gap:8px;margin-top:9px}
+.btn{flex:1;border-radius:13px;padding:11px 10px;font-size:13px;font-weight:800;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--text)}
+.btn.on{border-color:rgba(140,227,183,.55);background:rgba(140,227,183,.13);color:var(--mint)}
+.btn.primary{background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;border:0;font-size:14px}
+.panel{margin-top:8px;border:1px solid var(--line);background:rgba(0,0,0,.18);border-radius:14px;padding:10px 11px;font-size:13px;line-height:1.85}
+.panel .pt{font-size:10.5px;font-weight:800;color:var(--gold);margin-bottom:5px;letter-spacing:.3px}
+.tr{margin-bottom:4px;padding-right:2px}
+.tr b{display:inline-block;min-width:16px;color:var(--gold);font-size:11.5px;font-weight:800;margin-left:6px}
+.hint{color:var(--muted);font-size:11.5px;text-align:center;margin-top:13px;line-height:1.9;opacity:.9}
+.panel.gold{border-color:rgba(216,189,120,.4);background:rgba(216,189,120,.09)}
+.bsline{font-size:14px;font-weight:700;color:#f3e7c4}
+.bsline em{font-style:normal;color:var(--gold);font-weight:800}
+.done{text-align:center}
+.big{font-size:52px;font-weight:800;line-height:1;color:var(--mint);letter-spacing:-2px}
+.big span{font-size:19px;color:var(--muted);letter-spacing:0;font-weight:700}
+.dmsg{margin:9px 0 3px;font-size:14px}
+.dsub{color:var(--muted);font-size:12px;margin:0 0 14px}
+.verse{margin-top:16px;border:1px solid rgba(216,189,120,.4);background:linear-gradient(160deg,rgba(216,189,120,.14),rgba(255,255,255,.03));border-radius:16px;padding:15px;text-align:center}
+.verse .vt{font-size:16px;font-weight:700;color:#f3e7c4;line-height:1.95}
+.verse .vr{font-size:11px;color:var(--gold);margin-top:7px}
+.verse .vs{font-size:11px;color:var(--muted);margin-top:5px}
+.verse .vplay{display:inline-block;margin-top:11px;padding:8px 15px;border-radius:11px;border:1px solid rgba(216,189,120,.55);background:rgba(216,189,120,.12);color:#f0dca6;font-size:12px;font-weight:800}
+.verse .vplay:disabled{opacity:.65}
+.home{display:block;text-align:center;margin-top:13px;font-size:12px;color:var(--muted);text-decoration:none;border-bottom:1px dashed rgba(210,255,235,.25);padding-bottom:2px;width:fit-content;margin-left:auto;margin-right:auto}
+.foot{text-align:center;color:var(--muted);font-size:10.5px;padding:12px 0 14px;border-top:1px solid var(--line)}
+
+.hbtn{flex:0 0 auto;width:35px;height:35px;border-radius:11px;display:grid;place-items:center;border:1px solid var(--line);background:var(--glass);color:var(--mint);font-size:17px;text-decoration:none;line-height:1}
+.hbtn:active{background:rgba(140,227,183,.14)}
+.row .btn.back{flex:0 0 94px;color:var(--muted);font-size:12.5px}
+.btn:disabled{opacity:.38}
+.chip.set{color:#bfe9d4;border-color:rgba(140,227,183,.35);background:rgba(140,227,183,.09)}
+.mstem{font-size:14px;font-weight:700;line-height:1.5;margin:2px 0 10px;direction:ltr;text-align:left}
+.mstem .msa{display:block;direction:rtl;text-align:right;font-size:12px;color:var(--muted);font-weight:600;margin-top:4px;line-height:1.7}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;direction:ltr}
+.mcol{display:flex;flex-direction:column;gap:7px}
+.mitem{flex:1;border:1px solid var(--line);background:rgba(255,255,255,.045);border-radius:12px;padding:8px 9px;font-size:12px;line-height:1.35;text-align:left;direction:ltr;unicode-bidi:isolate;transition:background .15s,border-color .15s}
+.mitem.sel{border-color:rgba(216,189,120,.7);background:rgba(216,189,120,.14)}
+.mitem.ok{border-color:rgba(140,227,183,.8);background:rgba(140,227,183,.2);color:#dcfaec}
+.mitem.ok::after{content:"✓";float:right;color:#8ce3b7;font-weight:800;margin-left:6px}
+.mitem.bad{border-color:rgba(255,140,140,.75);background:rgba(255,110,110,.14)}
+.mitem .mar{display:block;direction:rtl;text-align:right;font-size:10.5px;color:var(--muted);margin-top:3px;line-height:1.6}
+.mitem:disabled{opacity:1}
+.mstat{margin-top:9px;font-size:11px;color:var(--muted);text-align:center;line-height:1.7}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="brand"><div class="bmark">MW</div><div><b>محمد وائل</b><small>PEDIATRIC MEDICINE · HEMOPHILIA · 30 Q</small></div></div>
+ <div class="hud"><div><b id="scnum">0</b><span>درجة</span></div><div><b id="pnum" dir="ltr">1 / 40</b><span>سؤال</span></div></div>
+ <a class="hbtn" href="index.html" aria-label="الرئيسية" title="الرئيسية">&#8962;</a>
+</header>
+<div class="pbar"><i id="pfill"></i></div>
+<main class="wrap" id="app"></main>
+<div class="foot">محمد وائل فؤاد حلمي · 01033567285</div>
+<script id="data" type="application/json">[{"st":"Hemophilia · الأنواع","s":"How many types of hemophilia are there?","sa":"كام نوع للهيموفيليا؟","o":["3 types: A, B and C","2 types: A and B","4 types: A, B, C and D","Only type A"],"oa":["3 أنواع: A و B و C","نوعين: A و B","4 أنواع: A و B و C و D","النوع A بس"],"a":0,"w":"الكتاب: There are 3 types A, B and C.","x":{"B":"فيه كمان النوع C.","C":"مفيش نوع D في الكتاب.","D":"A أشهر نوع بس مش الوحيد."},"bs":["عدد الأنواع","A"],"n":1},{"st":"Hemophilia A","s":"The commonest hereditary coagulation disorder is:","sa":"أشهر اضطراب وراثي في التجلط هو:","o":["Hemophilia B","Hemophilia C","ITP","Hemophilia A"],"oa":["الهيموفيليا B","الهيموفيليا C","ITP","الهيموفيليا A"],"a":3,"w":"الكتاب تحت Hemophilia A: Commonest hereditary coagulation disorder.","x":{"A":"النوع B أقل شيوعًا.","B":"النوع C هو الأقل (autosomal recessive).","C":"ITP مكتسب ومناعي مش وراثي."},"bs":["أشهر اضطراب وراثي","D"],"n":2},{"st":"Hemophilia A","s":"Hemophilia A is due to deficiency of:","sa":"الهيموفيليا A سببها نقص:","o":["Factor IX","Factor VIII","Factor XI","Factor VII"],"oa":["العامل IX","العامل VIII","العامل XI","العامل VII"],"a":1,"w":"الكتاب: Due to deficiency of factor VIII (Anti-hemophilic globulin).","x":{"A":"IX نقصه = hemophilia B (Christmas factor).","C":"XI نقصه = hemophilia C.","D":"VII مش موضوع الهيموفيليا في الكتاب."},"bs":["ناقص في A","B"],"n":3},{"st":"Hemophilia A","s":"Factor VIII is composed of 2 parts:","sa":"العامل الثامن مكوّن من جزئين:","o":["Antigenic part and coagulation part","Platelet part and plasma part","Intrinsic part and extrinsic part","Acute part and chronic part"],"oa":["جزء مستضدي وجزء تجلط","جزء صفائح وجزء بلازما","جزء داخلي وجزء خارجي","جزء حاد وجزء مزمن"],"a":0,"w":"الكتاب: which is composed of 2 parts: Antigenic part و Coagulation part.","x":{"B":"التقسيم في الكتاب antigenic و coagulation.","C":"intrinsic و extrinsic دي مسارات الكاسكيد.","D":"acute و chronic تقسيم ITP."},"bs":["جزئين العامل VIII","A"],"n":4},{"st":"Hemophilia A","s":"Hemophilia A is inherited as:","sa":"الهيموفيليا A بتتورث كـ:","o":["Autosomal dominant","Autosomal recessive","X-linked recessive","Mitochondrial"],"oa":["سائدة جسدية","متنحية جسدية","متنحية مرتبطة بالكروموسوم X","وراثة ميتوكوندريا"],"a":2,"w":"الكتاب: It is inherited as X-linked recessive.","x":{"A":"مش autosomal ولا dominant.","B":"الوراثة المتنحية الجسدية هي hemophilia C.","D":"مش mitochondrial."},"bs":["وراثة A","C"],"n":5},{"st":"Hemophilia A","s":"In hemophilia A:","sa":"في الهيموفيليا A:","o":["Females are affected and males are carriers","Males are affected and females are carriers","Both sexes are affected equally","Only females are affected"],"oa":["الإناث مصابات والذكور حاملين","الذكور مصابين والإناث حاملات","الجنسين بيتأثروا بالتساوي","الإناث بس هما اللي بيتأثروا"],"a":1,"w":"الكتاب: So, it affects males only, females are carriers.","x":{"A":"بالعكس تمامًا.","C":"الذكور بس اللي بيتأثروا.","D":"الإناث carriers مش مصابات."},"bs":["مين بيتأثر","B"],"n":6},{"st":"Hemophilia · الأعراض","s":"Which bleeding site is characteristic in a neonate with hemophilia?","sa":"أي مكان نزيف مميز في المولود اللي عنده هيموفيليا؟","o":["Hematuria","Hemarthrosis of the knee","Bleeding after tooth extraction","Bleeding from the umbilical stump and CNS hemorrhage"],"oa":["دم في البول","نزيف مفصل الركبة","نزيف بعد خلع سن","نزيف من جذع السرة ونزيف داخل المخ"],"a":3,"w":"الكتاب: Bleeding from: Umbilical stump، و CNS hemorrhage in neonates.","x":{"A":"Hematuria من الـ orificial bleeding عند الأطفال الأكبر.","B":"الـ hemarthrosis بيظهر لما الطفل يبدأ يتحرك ويمشي.","C":"نزيف بعد خلع سن مش في أول أيام الحياة."},"bs":["نزيف المولود","D"],"n":7},{"st":"Hemophilia · الأعراض","s":"Skin bleeding (ecchymosis) in hemophilia occurs:","sa":"النزيف الجلدي (الكدمات) في الهيموفيليا بيحصل:","o":["Spontaneously or after minor trauma","Only after major surgery","Only in old age","Never"],"oa":["تلقائيًا أو بعد رضة بسيطة","بس بعد جراحة كبرى","بس في الكبر","عمره ما بيحصل"],"a":0,"w":"الكتاب: Skin bleeding (ecchymosis): Spontaneous, After minor trauma.","x":{"B":"بيحصل بأقل من كده بكتير.","C":"مرض وراثي بيظهر في الطفولة.","D":"النزيف الجلدي من الأعراض الأساسية."},"bs":["النزيف الجلدي","A"],"n":8},{"st":"Hemophilia · الأعراض","s":"Excessive bleeding after minor surgical procedures in hemophilia is typically seen after:","sa":"النزيف الزيادة بعد الإجراءات الجراحية الصغيرة في الهيموفيليا بيظهر عادة بعد:","o":["Cardiac surgery","Kidney transplantation","Tooth extraction and circumcision","Laparotomy"],"oa":["جراحة القلب","زرع الكلى","خلع سن والطهارة","فتح البطن"],"a":2,"w":"الكتاب: Excessive bleeding after minor surgical procedures: Tooth extraction, Circumcision.","x":{"A":"جراحات القلب مش المثال في الكتاب.","B":"زرع الكلى مش المذكور.","D":"فتح البطن جراحة كبرى مش إجراء بسيط."},"bs":["بعد إجراء بسيط","C"],"n":9},{"st":"Hemophilia · الأعراض","s":"Orificial bleeding in hemophilia includes:","sa":"النزيف من الفتحات (orificial) في الهيموفيليا بيشمل:","o":["CNS hemorrhage only","Epistaxis, bleeding gums, GIT bleeding and hematuria","Bleeding from the umbilical stump only","No orificial bleeding at all"],"oa":["نزيف المخ بس","نزيف الأنف ونزيف اللثة ونزيف الجهاز الهضمي والدم في البول","نزيف السرة بس","مفيش نزيف من الفتحات خالص"],"a":1,"w":"الكتاب: orificial bleeding: Epistaxis, Bleeding gums, GIT bleeding, Hematuria.","x":{"A":"نزيف المخ في حديثي الولادة مش orificial.","C":"نزيف السرة في المولود مش orificial.","D":"الـ orificial bleeding موجود ومهم."},"bs":["orificial bleeding","B"],"n":10},{"st":"Hemophilia · hemarthrosis","s":"Hemoarthrosis in hemophilia affects mainly:","sa":"نزيف المفصل (hemoarthrosis) في الهيموفيليا بيصيب أساسًا:","o":["Small joints of the hand","The hip only","The shoulder only","Big joints: knee, ankle and elbow"],"oa":["المفاصل الصغيرة في اليد","الحوض بس","الكتف بس","المفاصل الكبيرة: الركبة والكاحل والكوع"],"a":3,"w":"الكتاب: Hemoarthrosis of big joints: knee, ankle and elbow.","x":{"A":"المفاصل الصغيرة مش المذكورة.","B":"الحوض مش من الثلاثة.","C":"الكتف مش من الثلاثة."},"bs":["مفاصل الـ hemarthrosis","D"],"n":11},{"st":"Hemophilia · hemarthrosis","s":"A joint with hemarthrosis in hemophilia is:","sa":"المفصل اللي فيه نزيف في الهيموفيليا بيكون:","o":["Cold, pale and painless","Hot, red, tender and painful","Swollen but never painful","Normal on examination"],"oa":["بارد وشاحب وغير مؤلم","ساخن وأحمر ومؤلم عند اللمس ومؤلم","متورم لكن مش مؤلم أبدًا","طبيعي في الفحص"],"a":1,"w":"الكتاب: Joint will be hot, red, tender and painful.","x":{"A":"بالعكس، الجلد ساخن وأحمر.","C":"الألم من أهم العلامات.","D":"المفصل متورم ومؤلم."},"bs":["علامات المفصل","B"],"n":12},{"st":"Hemophilia · hemarthrosis","s":"Limitation of movement in hemarthrosis is due to:","sa":"محدودية الحركة في نزيف المفصل سببها:","o":["Ankylosis","Muscle wasting","Nerve injury","Joint infection"],"oa":["التيبس (ankylosis)","ضمور العضلات","إصابة العصب","عدوى المفصل"],"a":0,"w":"الكتاب: limping, limitation of movement due to ankylosis.","x":{"B":"ضمور العضلات مش المذكور.","C":"إصابة العصب مش السبب.","D":"العدوى مش التفسير في الكتاب."},"bs":["سبب محدودية الحركة","A"],"n":13},{"st":"Hemophilia · الفحوصات","s":"Which of the following is prolonged in hemophilia?","sa":"أي من الآتي بيكون مطوّل في الهيموفيليا؟","o":["Platelet count","Coagulation time (CT) and activated partial thromboplastin time (APTT)","Bleeding time only","ESR"],"oa":["عدد الصفائح","زمن التجلط (CT) وزمن الثرومبوبلاستين الجزئي المنشط (APTT)","زمن النزيف بس","سرعة الترسيب"],"a":1,"w":"الكتاب: Prolonged coagulation time (CT) و Prolonged activated partial thromboplastin time (APTT).","x":{"A":"عدد الصفائح طبيعي في الهيموفيليا.","C":"زمن النزيف مش هو المذكور للهيموفيليا.","D":"سرعة الترسيب مش لها علاقة."},"bs":["فحوصات مطوّلة","B"],"n":14},{"st":"Hemophilia · الفحوصات","s":"Deficient factor VIII is confirmed by:","sa":"نقص العامل الثامن بيتأكد بـ:","o":["Bone marrow examination","Chest X-ray","Urine analysis","Specific factor assay"],"oa":["فحص نخاع العظم","أشعة على الصدر","تحليل البول","فحص خاص للعامل"],"a":3,"w":"الكتاب: Deficient factor VIII by specific factor assay.","x":{"A":"نخاع العظم للـ ITP.","B":"الأشعة مش بتقيس العوامل.","C":"تحليل البول مش تشخيصي للهيموفيليا."},"bs":["تأكيد نقص العامل","D"],"n":15},{"st":"Hemophilia · الفحوصات","s":"Prenatal diagnosis of hemophilia can be done by:","sa":"التشخيص قبل الولادة للهيموفيليا ممكن يتم بـ:","o":["Maternal urine test","Amniocentesis or chorionic villus sampling","Routine ultrasound only","Maternal blood pressure measurement"],"oa":["تحليل بول الأم","سحب السائل الأمنيوسي أو عينة الزغابات المشيمية","السونار الروتيني بس","قياس ضغط الأم"],"a":1,"w":"الكتاب: Prenatal diagnosis by amniocentesis or chorionic villus sampling.","x":{"A":"تحليل بول الأم مش طريقة للتشخيص.","C":"السونار وحده مش تشخيص.","D":"ضغط الأم ملوش علاقة."},"bs":["التشخيص قبل الولادة","B"],"n":16},{"st":"Hemophilia · العلاج","s":"Which of the following should be avoided in a child with hemophilia?","sa":"أي من الآتي لازم نتجنبه في طفل عنده هيموفيليا؟","o":["Trauma, I.M injections and surgical procedures","Cold compresses","Pressure bandage","Thrombin preparations on small wounds"],"oa":["الرضوض والحقن العضلي والعمليات الجراحية","الكمادات الباردة","الرباط الضاغط","مستحضرات الثرومبين على الجروح الصغيرة"],"a":0,"w":"الكتاب: Avoid: Trauma, I.M injections, Surgical procedures.","x":{"B":"الكمادات الباردة من العلاج.","C":"الرباط الضاغط من العلاج.","D":"الثرومبين بيتحط على الجروح الصغيرة كعلاج موضعي."},"bs":["نتجنب إيه","A"],"n":17},{"st":"Hemophilia · العلاج","s":"Local measures to control bleeding in hemophilia include:","sa":"التدابير الموضعية لوقف النزيف في الهيموفيليا تشمل:","o":["Hot foments and massage","Aspirin and exercise","Pressure bandage, cold compresses and thrombin preparations on small wounds","Warm packs only"],"oa":["كمادات ساخنة وماساج","أسبرين وتمرين","رباط ضاغط وكمادات باردة ومستحضرات ثرومبين على الجروح الصغيرة","كمادات دافية بس"],"a":2,"w":"الكتاب: Local measures: Pressure bandage, Cold compresses, Application of thrombin preparations on small wounds.","x":{"A":"الحرارة والماساج بيزودوا النزيف.","B":"الأسبرين بيزود النزيف ومش علاج.","D":"الكمادات الساخنة غلط."},"bs":["التدابير الموضعية","C"],"n":18},{"st":"Hemophilia · العلاج","s":"For hemarthrosis in hemophilia, the book advises:","sa":"لنزيف المفصل في الهيموفيليا، الكتاب بينصح بـ:","o":["Massage and movement","Rest of the joint and cold packs","Warm compresses","Immediate surgery"],"oa":["ماساج وحركة","راحة المفصل وكمادات باردة","كمادات ساخنة","جراحة فورية"],"a":1,"w":"الكتاب: Hemoarthrosis: Rest of the joint, Cold packs.","x":{"A":"الماساج والحركة بيزودوا النزيف.","C":"الكمادات الساخنة مش المذكورة.","D":"الجراحة مش الخطوة الأولى."},"bs":["hemarthrosis","B"],"n":19},{"st":"Hemophilia · العلاج","s":"Passive physiotherapy is used in hemarthrosis to:","sa":"العلاج الطبيعي السلبي في نزيف المفصل بيستخدم عشان:","o":["Avoid ankylosis","Increase bleeding","Replace factor VIII","Treat infection"],"oa":["تجنب التيبس (ankylosis)","زيادة النزيف","تعويض العامل الثامن","علاج العدوى"],"a":0,"w":"الكتاب: Physiotherapy (passive) to avoid ankylosis.","x":{"B":"بالعكس، الهدف منع التيبس.","C":"تعويض العامل حاجة تانية (replacement therapy).","D":"العدوى مش الهدف."},"bs":["passive physiotherapy","A"],"n":20},{"st":"Hemophilia · العلاج","s":"Corticosteroids in hemophilia are given for:","sa":"الكورتيزون في الهيموفيليا بيتعطى في:","o":["All neonates","Replacing factor VIII","Preventing infection","Recurrent cases"],"oa":["كل حديثي الولادة","تعويض العامل الثامن","منع العدوى","الحالات المتكررة"],"a":3,"w":"الكتاب: Corticosteroids for recurrent cases.","x":{"A":"مش لكل مولود.","B":"الكورتيزون مش عامل تجلط.","C":"العدوى بتتعالج بمضاد حيوي مش كورتيزون."},"bs":["corticosteroids","D"],"n":21},{"st":"Hemophilia · صور الكتاب","s":"The book's pictures of 'Primary Hemostatic defect' show petechiae and gum bleeding, while 'Secondary Hemostatic defect' pictures show:","sa":"صور الكتاب تحت Primary Hemostatic defect بتبيّن نقط ونزيف لثة، أما صور Secondary Hemostatic defect فبتبيّن:","o":["Petechiae only","Gum bleeding only","Hemarthrosis of the knees and a large deep bruise","A rash on the face"],"oa":["نقط صغيرة بس","نزيف لثة بس","نزيف في مفاصل الركب وكدمة كبيرة عميقة","طفح في الوجه"],"a":2,"w":"صور الـ Secondary في الكتاب: ركبتين متورمين (hemarthrosis) وكدمة كبيرة عميقة، لأن المشكلة في عوامل التجلط.","x":{"A":"النقط الصغيرة هي الـ Primary مش الـ Secondary.","B":"نزيف اللثة من الـ Primary.","D":"طفح الوجه مش من صور الكتاب."},"bs":["صور Secondary","C"],"n":22},{"st":"Hemophilia · العلاج","s":"The aim of replacement therapy in hemophilia A is to:","sa":"هدف العلاج بالتعويض في الهيموفيليا A هو:","o":["Increase platelet count","Increase level of factor VIII in plasma (prevent hemorrhage)","Increase red blood cells","Decrease factor VIII"],"oa":["زيادة عدد الصفائح","رفع مستوى العامل الثامن في البلازما (لمنع النزيف)","زيادة كريات الدم الحمراء","تقليل العامل الثامن"],"a":1,"w":"الكتاب: Increase level of factor VIII in plasma (prevent hemorrhage).","x":{"A":"المشكلة مش في الصفائح.","C":"الهدف مش كريات الدم الحمراء.","D":"بالعكس، محتاجين نزوّد العامل."},"bs":["هدف التعويض","B"],"n":23},{"st":"Hemophilia · العلاج","s":"Fresh frozen plasma in hemophilia A is given as:","sa":"البلازما الطازجة المجمدة في الهيموفيليا A بتتعطى إزاي؟","o":["10-15 ml/kg/12h, keeping factor VIII between 10-20% of normal","60 mg/m2/day orally","75 μg/kg IV over 3-5 minutes","250-1500 IU per vial"],"oa":["10-15 مل/كجم كل 12 ساعة، وبيحافظ على العامل الثامن بين 10-20% من الطبيعي","60 مجم/م2/يوم بالفم","75 ميكروجرام/كجم وريدي في 3-5 دقايق","250-1500 وحدة في الفيال"],"a":0,"w":"الكتاب: Fresh frozen plasma 10-15 ml/kg/12h، وبيخلي العامل VIII بين 10-20% من الطبيعي.","x":{"B":"ده البريدنيزون في ITP.","C":"ده Anti-Rh D.","D":"ده الـ Factor VIII concentrate."},"bs":["FFP","A"],"n":24},{"st":"Hemophilia · العلاج","s":"Each unit of cryoprecipitate contains:","sa":"كل وحدة كرايو (cryoprecipitate) بتحتوي على:","o":["250-1500 IU of factor VIII","10-20 ml/kg of blood","75 μg/kg of factor VIII","80-100 IU of factor VIII"],"oa":["250-1500 وحدة من العامل الثامن","10-20 مل/كجم دم","75 ميكروجرام/كجم من العامل الثامن","80-100 وحدة من العامل الثامن"],"a":3,"w":"الكتاب: Cryoprecipitate. Each unit contain 80-100 IU of factor VIII.","x":{"A":"ده الـ Factor VIII concentrate (فيال 25 مل).","B":"ده حجم الدم الطازج.","C":"ده جرعة Anti-Rh D."},"bs":["cryoprecipitate","D"],"n":25},{"st":"Hemophilia · العلاج","s":"Each vial (25 ml) of factor VIII concentrate contains:","sa":"كل فيال (25 مل) من مركّز العامل الثامن بتحتوي على:","o":["80-100 IU","10-20 IU","250-1500 IU","25 IU"],"oa":["80-100 وحدة","10-20 وحدة","250-1500 وحدة","25 وحدة"],"a":2,"w":"الكتاب: Factor VIII concentrate: Each vial (25 ml) contains 250-1500 IU of factor VIII.","x":{"A":"ده الـ cryoprecipitate.","B":"10-20% نسبة مش وحدات.","D":"25 مل هو حجم الفيال مش عدد الوحدات."},"bs":["concentrate","C"],"n":26},{"st":"Hemophilia · العلاج","s":"Fresh blood transfusion is used in hemophilia A because factor VIII is:","sa":"بنستخدم نقل الدم الطازج في الهيموفيليا A لأن العامل الثامن:","o":["Stable in stored blood","Unstable, at 10-20 ml/kg for correlation of blood loss","Present in platelets only","Not needed at all"],"oa":["مستقر في الدم المخزّن","غير مستقر، والجرعة 10-20 مل/كجم لتعويض فقد الدم","موجود في الصفائح بس","مش محتاجينه خالص"],"a":1,"w":"الكتاب: Fresh blood transfusion because factor VIII is unstable for correlation of blood loss: 10-20 ml/kg.","x":{"A":"العامل VIII غير مستقر، والعامل XI هو المستقر.","C":"العامل VIII في البلازما مش الصفائح بس.","D":"الكتاب ذكره كخيار نقل."},"bs":["fresh blood","B"],"n":27},{"st":"Hemophilia · العلاج","s":"DDAVP stands for:","sa":"الـ DDAVP اختصار لـ:","o":["Deamino-8-D-arginine vasopressin","Desmopressin-8-D-arginine vitamin","Deamino-8-D-arginine vitamin","Deamino-8-D-antigen vasopressin"],"oa":["دي أمينو 8 دي أرجينين فازوبريسين","ديسموبريسين 8 دي أرجينين فيتامين","دي أمينو 8 دي أرجينين فيتامين","دي أمينو 8 دي أنتيجين فازوبريسين"],"a":0,"w":"الكتاب: Desmopressin (DDAVP): Deamino-8-D-arginine vasopressin.","x":{"B":"مش vitamin، دي vasopressin.","C":"نفس الغلط: vitamin بدل vasopressin.","D":"مش antigen، دي arginine."},"bs":["DDAVP","A"],"n":28},{"st":"Hemophilia B","s":"Which statement about hemophilia B is correct?","sa":"أي عبارة عن الهيموفيليا B صحيحة؟","o":["It is autosomal recessive and due to factor XI deficiency","It is X-linked recessive and due to factor VIII deficiency","It is X-linked recessive, due to factor IX (Christmas factor) deficiency, and hemarthrosis is less common than in type A","It is not a hereditary disease"],"oa":["متنحية جسدية وبسبب نقص العامل XI","مرتبطة بـ X ومتنحية وبسبب نقص العامل VIII","مرتبطة بـ X ومتنحية، بسبب نقص العامل IX (عامل الكريسماس)، ونزيف المفاصل أقل شيوعًا من النوع A","مش مرض وراثي"],"a":2,"w":"الكتاب: Hemophilia B هو X linked recessive، بسبب نقص factor IX (Christmas factor)، والـ hemoarthrosis أقل شيوعًا من النوع A.","x":{"A":"ده وصف hemophilia C مش B.","B":"نقص العامل VIII هو hemophilia A.","D":"الهيموفيليا مرض وراثي."},"bs":["Hemophilia B","C"],"n":29},{"st":"Hemophilia C","s":"Which statement about hemophilia C is correct?","sa":"أي عبارة عن الهيموفيليا C صحيحة؟","o":["X-linked recessive due to factor IX deficiency","X-linked recessive due to factor VIII deficiency","Commonest hereditary coagulation disorder with frequent hemarthrosis","Autosomal recessive due to factor XI deficiency, and it can be treated with stored blood because factor XI is stable"],"oa":["مرتبطة بـ X ومتنحية بسبب نقص العامل IX","مرتبطة بـ X ومتنحية بسبب نقص العامل VIII","أشهر اضطراب وراثي ونزيف المفاصل فيه متكرر","متنحية جسدية بسبب نقص العامل XI، وممكن تتعالج بدم مخزّن لأن العامل XI مستقر"],"a":3,"w":"الكتاب: Hemophilia C هو autosomal recessive، بسبب نقص factor XI (Plasma thromboplastin antecedent)، وبيتعالج بـ stored blood لأن factor XI stable.","x":{"A":"ده hemophilia B.","B":"ده hemophilia A.","C":"أشهر نوع هو A، والـ hemarthrosis في C مش شائع."},"bs":["Hemophilia C","D"],"n":30}]</script>
+<script>
+var DATA=JSON.parse(document.getElementById('data').textContent);
+var KEY='mw-peds-hemophilia-v1', VKEY='mw-en3-verse';
+var S={q:[],i:0,picks:{},stage:0,vi:null,mt:{}};
+var REV={ar:0,bs:0}, SEL={l:null,r:null};
+var ALL=DATA.map(function(_,i){return i});
+function esc(s){return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function load(){try{var r=localStorage.getItem(KEY);if(!r)return;var o=JSON.parse(r);if(o&&o.q&&o.q.length){S=o;S.picks=S.picks||{};S.mt=S.mt||{};S.stage=S.stage||0;if(S.i>S.q.length-1)S.i=S.q.length-1}}catch(e){}}
+function okItem(idx){var q=DATA[idx];
+ if(q.ty==='m'){var st=S.mt[idx];return !!(st&&Object.keys(st.pairs).length===q.pr.length&&st.wrong===0)}
+ var p=S.picks[idx];return !!p&&p==='ABCD'[q.a]}
+function answered(idx){var q=DATA[idx];
+ if(q.ty==='m'){var st=S.mt[idx];return !!(st&&Object.keys(st.pairs).length===q.pr.length)}
+ return !!S.picks[idx]}
+function score(){var c=0;S.q.forEach(function(i){if(okItem(i))c++});return c}
+function maxMarks(){return (S.q.length||DATA.length)*2}
+function tone(kind){
+ try{
+  var AC=window.__ac||(window.__ac=new (window.AudioContext||window.webkitAudioContext)());
+  if(AC.state==='suspended')AC.resume();
+  var seq=kind==='ok'?[[523.25,0,.15],[659.25,.1,.15],[783.99,.2,.22]]:[[196,0,.25],[164.81,.14,.28]];
+  seq.forEach(function(p){
+   var o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+p[1];
+   o.type='sine';o.frequency.setValueAtTime(p[0],t);
+   g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(p[2],t+.03);
+   g.gain.exponentialRampToValueAtTime(.0001,t+p[2]+.16);
+   o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+p[2]+.2);
+  });
+ }catch(e){}
+}
+function buzz(k){try{if(navigator.vibrate)navigator.vibrate(k==='ok'?[28]:[60,50,80])}catch(e){}}
+function optHTML(L,txt,q,pick){
+ var corr='ABCD'[q.a],cls='',mk='';
+ if(pick){
+  if(L===corr){cls=' correct';mk='<span class="mk" style="color:#8ce3b7">✓</span>'}
+  else if(L===pick){cls=' wrong';mk='<span class="mk" style="color:#ff9b9b">✕</span>'}
+ }
+ return '<button class="opt'+cls+'" data-l="'+L+'"'+(pick?' disabled':'')+'>'+
+  '<span class="lt">'+L+'</span><span class="ot" dir="ltr">'+esc(txt)+'</span>'+mk+'</button>';
+}
+
+function render(){
+ var app=document.getElementById('app'), total=S.q.length||DATA.length;
+ document.getElementById('pnum').textContent=(S.stage>0?total:(S.i+1))+' / '+total;
+ document.getElementById('scnum').textContent=score();
+ document.getElementById('pfill').style.width=((S.stage>0?1:S.i/total)*100)+'%';
+ if(S.stage===1){app.innerHTML=verseHTML();bindVerse();window.scrollTo(0,0);return}
+ if(S.stage===2){app.innerHTML=doneHTML();bindDone();window.scrollTo(0,0);return}
+ var idx=S.q[S.i],q=DATA[idx];
+ if(q.ty==='m'){matchRender(app,idx,q,total);return}
+ var pick=S.picks[idx]||null;
+ var h='<section class="card"><div class="qhead"><span class="chip set">'+esc(q.st)+'</span><span class="qidx">سؤال '+(S.i+1)+' من '+total+'</span></div>'+
+  '<div class="stem" dir="ltr">'+esc(q.s)+'</div><div class="opts">';
+ q.o.forEach(function(t,i){h+=optHTML('ABCD'[i],t,q,pick)});
+ h+='</div></section>';
+ if(pick){
+  var corr='ABCD'[q.a];
+  if(pick!==corr){
+   h+='<div class="fb bad"><h4>ليه اختيارك «'+pick+'» غلط</h4><p>'+esc(q.x[pick]||'')+'</p></div>';
+   h+='<div class="fb good"><h4>وليه «'+corr+'» هي الصح</h4><p>'+esc(q.w)+'</p></div>';
+  }else{
+   h+='<div class="fb good"><h4>صح</h4><p>'+esc(q.w)+'</p></div>';
+  }
+  if(q.nt)h+='<div class="fb note"><h4>خد بالك</h4><p>'+esc(q.nt)+'</p></div>';
+ }
+ h+=panels(q);
+ h+='<div class="row"><button class="btn back" id="back"'+(S.i===0?' disabled':'')+'>→ رجوع</button><button class="btn primary" id="next">'+(S.i+1>=total?'خلّص وشوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+ if(!pick)h+='<div class="hint">اختار إجابة من الأربعة، وهتعرف على طول ليه هي صح أو غلط.<br>«اشرح وترجم» يفتح الترجمة، و«البصمجة» تفتح بصمة السؤال.</div>';
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('.opt'),function(b){b.onclick=function(){pickOpt(b.getAttribute('data-l'))}});
+ bindCommon(idx);
+}
+function panels(q){
+ var h='<div class="row"><button class="btn'+(REV.ar?' on':'')+'" id="bar">اشرح وترجم</button><button class="btn'+(REV.bs?' on':'')+'" id="bbs">البصمجة</button></div>';
+ if(REV.ar){
+  h+='<div class="panel"><div class="pt">ترجمة السؤال</div><div style="margin-bottom:8px">'+esc(q.sa)+'</div>';
+  if(q.ty==='m'){
+   h+='<div class="pt">ترجمة العمودين</div>';
+   q.pr.forEach(function(p,i){h+='<div class="tr"><b>'+(i+1)+'</b>'+esc(p[2])+' = '+esc(p[3])+'</div>'});
+  }else{
+   h+='<div class="pt">ترجمة الاختيارات</div>';
+   q.o.forEach(function(t,i){h+='<div class="tr"><b>'+'ABCD'[i]+'</b>'+esc(q.oa[i])+'</div>'});
+  }
+  h+='</div>';
+ }
+ if(REV.bs){
+  var ans=q.bs[1], ansTxt=/^[A-D]$/.test(ans)?('الاختيار '+ans):ans;
+  h+='<div class="panel gold"><div class="pt">بصمة السؤال</div><div class="bsline">'+esc(q.bs[0])+' ← <em>'+esc(ansTxt)+'</em></div></div>';
+ }
+ return h;
+}
+function bindCommon(idx){
+ document.getElementById('bar').onclick=function(){REV.ar=REV.ar?0:1;render()};
+ document.getElementById('bbs').onclick=function(){REV.bs=REV.bs?0:1;render()};
+ document.getElementById('back').onclick=function(){if(S.i<=0)return;S.i--;REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0)};
+ document.getElementById('next').onclick=function(){
+  if(!answered(S.q[S.i])){var c=document.querySelector('.card');c.style.transition='transform .12s';c.style.transform='translateX(-4px)';setTimeout(function(){c.style.transform='none'},120);return}
+  if(S.i+1>=S.q.length){S.stage=1;save();render();return}
+  S.i++;REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0);
+ };
+}
+function pickOpt(L){
+ var idx=S.q[S.i];if(S.picks[idx])return;
+ S.picks[idx]=L;save();
+ var ok=L==='ABCD'[DATA[idx].a];tone(ok?'ok':'no');buzz(ok?'ok':'no');
+ render();
+}
+
+function matchRender(app,idx,q,total){
+ var st=S.mt[idx]||(S.mt[idx]={pairs:{},wrong:0});
+ var done=Object.keys(st.pairs).length===q.pr.length;
+ var h='<section class="card"><div class="qhead"><span class="chip set">'+esc(q.st)+'</span><span class="qidx">سؤال '+(S.i+1)+' من '+total+'</span></div>';
+ h+='<div class="mstem">'+esc(q.s)+'<span class="msa">'+esc(q.sa)+'</span></div><div class="mgrid"><div class="mcol">';
+ q.pr.forEach(function(p,i){
+  var m=st.pairs[i]!==undefined;
+  h+='<button class="mitem'+(m?' ok':'')+(SEL.l===i?' sel':'')+'" data-side="l" data-i="'+i+'"'+(m?' disabled':'')+'>'+esc(p[0])+(REV.ar?'<span class="mar">'+esc(p[2])+'</span>':'')+'</button>';
+ });
+ h+='</div><div class="mcol">';
+ q.ord.forEach(function(j){
+  var m=false;for(var k in st.pairs){if(st.pairs[k]===j){m=true;break}}
+  h+='<button class="mitem'+(m?' ok':'')+(SEL.r===j?' sel':'')+'" data-side="r" data-i="'+j+'"'+(m?' disabled':'')+'>'+esc(q.pr[j][1])+(REV.ar?'<span class="mar">'+esc(q.pr[j][3])+'</span>':'')+'</button>';
+ });
+ h+='</div></div><div class="mstat">'+(done?(st.wrong?('خلّصت الخمسة، بس وقعت في '+st.wrong+' غلط'):'الخمسة كلهم صح'):('اتوصّل '+Object.keys(st.pairs).length+' من '+q.pr.length+' · دوس على كلمة من الشمال وبعدها معناها من اليمين'))+'</div>';
+ h+='</section>';
+ if(done){
+  h+=st.wrong?'<div class="fb bad"><h4>السؤال ده محسوب غلط</h4><p>كل غلطة في التوصيل بتلغيه، لأن كل جزء بيتقاس لوحده.</p></div>':'<div class="fb good"><h4>صح</h4><p>'+esc(q.w)+'</p></div>';
+ }
+ h+=panels(q);
+ h+='<div class="row"><button class="btn back" id="back"'+(S.i===0?' disabled':'')+'>→ رجوع</button><button class="btn primary" id="next">'+(S.i+1>=total?'خلّص وشوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('.mitem'),function(b){
+  b.onclick=function(){
+   var side=b.getAttribute('data-side'),i=parseInt(b.getAttribute('data-i'),10);
+   if(side==='l')SEL.l=(SEL.l===i?null:i);else SEL.r=(SEL.r===i?null:i);
+   if(SEL.l!==null&&SEL.r!==null)checkPair(idx,q);else render();
+  };
+ });
+ bindCommon(idx);
+}
+function checkPair(idx,q){
+ var st=S.mt[idx];
+ if(SEL.l===SEL.r){
+  st.pairs[SEL.l]=SEL.r;SEL={l:null,r:null};tone('ok');buzz('ok');save();render();
+ }else{
+  st.wrong++;tone('no');buzz('no');save();
+  [].forEach.call(document.querySelectorAll('.mitem.sel'),function(b){b.classList.add('bad')});
+  SEL={l:null,r:null};
+  setTimeout(function(){render()},430);
+ }
+}
+function verseHTML(){
+ var v=verseOf();
+ return '<section class="card"><div class="qhead"><span class="chip set">قبل النتيجة</span><span class="qidx">'+S.q.length+' / '+S.q.length+'</span></div>'+
+  '<div class="verse" style="margin-top:2px"><div class="vt">'+esc(v.t)+'</div><div class="vr">'+esc(v.r)+'</div><div class="vs">صدقة على روح بابا حبيبي</div></div>'+
+  '<div class="row"><button class="btn primary" id="vgo">اسمع الآية على روح بابا محمد وائل</button></div>'+
+  '</section>';
+}
+function bindVerse(){
+ var v=verseOf(),btn=document.getElementById('vgo');
+ btn.onclick=function(){playVerse(v,btn);S.stage=2;save();render();window.scrollTo(0,0)};
+}
+function doneHTML(){
+ var total=S.q.length,mk=score(),max=total,pct=max?Math.round(mk/max*100):0;
+ var wrong=S.q.filter(function(i){return !okItem(i)});
+ var msg=pct>=90?'ممتاز، إنت جاهز للامتحان.':pct>=75?'كويس جدًا، باقي حاجات صغيرة تراجعها.':pct>=50?'مقبول، راجع الغلط وبعدين أعد.':'محتاج مراجعة، ابدأ بالغلط وبعدين أعد الامتحان.';
+ var h='<section class="card done"><div class="big" dir="ltr">'+mk+'<span> / '+max+'</span></div><p class="dmsg">'+msg+'</p><p class="dsub">'+pct+'% · غلط '+wrong.length+' · كل سؤال بدرجة</p>';
+ h+='<div class="row">'+(wrong.length?'<button class="btn" id="onlywrong">افتح الغلط بس ('+wrong.length+')</button>':'')+'<button class="btn primary" id="again">أعد من الأول</button></div>';
+ h+='<a class="home" href="index.html">رجوع للرئيسية</a></section>';
+ return h;
+}
+function bindDone(){
+ var ow=document.getElementById('onlywrong');
+ if(ow)ow.onclick=function(){
+  var w=S.q.filter(function(i){return !okItem(i)});
+  S.q=w;S.i=0;S.stage=0;REV.ar=0;REV.bs=0;SEL={l:null,r:null};S.mt={};
+  S.picks={};save();render();window.scrollTo(0,0);
+ };
+ document.getElementById('again').onclick=function(){
+  S={q:ALL.slice(),i:0,picks:{},stage:0,vi:null,mt:{}};REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0);
+ };
+}
+
+var VERSES=[
+ {t:'وَقُل رَّبِّ زِدْنِي عِلْمًا',r:'سورة طه: 114',a:['020114']},
+ {t:'يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ',r:'سورة المجادلة: 11',a:['058011']},
+ {t:'هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ',r:'سورة الزمر: 9',a:['039009']},
+ {t:'إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ',r:'سورة فاطر: 28',a:['035028']},
+ {t:'اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ',r:'سورة العلق: 1',a:['096001']},
+ {t:'يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ',r:'سورة البقرة: 153',a:['002153']},
+ {t:'وَبَشِّرِ الصَّابِرِينَ الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ',r:'سورة البقرة: 155-156',a:['002155','002156']},
+ {t:'فَإِنَّ مَعَ الْعُسْرِ يُسْرًا إِنَّ مَعَ الْعُسْرِ يُسْرًا',r:'سورة الشرح: 5-6',a:['094005','094006']},
+ {t:'وَمَن يَصْبِرْ وَيَغْفِرْ إِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ',r:'سورة الشورى: 43',a:['042043']},
+ {t:'إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ',r:'سورة الزمر: 10',a:['039010']},
+ {t:'وَاصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ',r:'سورة هود: 115',a:['011115']},
+ {t:'رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي',r:'سورة طه: 25-26',a:['020025','020026']}
+];
+
+var AYAH='https://everyayah.com/data/Minshawy_Murattal_128kbps/';
+var VAUD=null;
+function nextVerseIndex(){var i=-1;try{i=parseInt(localStorage.getItem(VKEY)||'-1',10)}catch(e){}i=(i+1)%VERSES.length;try{localStorage.setItem(VKEY,String(i))}catch(e){}return i}
+function playVerse(v,btn){
+ btn=btn||document.getElementById('vplay');
+ var list=v.a||[];if(!list.length){if(btn)btn.textContent='مفيش تسجيل للسورة دي';return}
+ try{if(VAUD)VAUD.pause()}catch(e){}
+ var i=0;if(btn){btn.disabled=true;btn.textContent='بيتشغّل…'}
+ function fail(){if(btn){btn.disabled=false;btn.textContent='مش قادر يشغّل الصوت'}}
+ function step(){
+  if(i>=list.length){if(btn){btn.disabled=false;btn.textContent='اسمع الآية على روح بابا محمد وائل'}return}
+  var a=new Audio(AYAH+list[i]+'.mp3');VAUD=a;i++;
+  a.onended=step;a.onerror=fail;
+  var p=a.play();if(p&&p.catch)p.catch(fail);
+ }
+ step();
+}
+
+
+
+function verseOf(){if(S.vi===null||S.vi===undefined){S.vi=nextVerseIndex();save()}return VERSES[S.vi%VERSES.length]}
+load();
+if(!S.q.length)S.q=ALL.slice();
+render();
+
+</script>
+</body>
+</html>

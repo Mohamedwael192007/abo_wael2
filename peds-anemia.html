@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071c19">
+<title>طب أطفال · أنيميا الأطفال · ٣٠ سؤال</title>
+<meta name="description" content="كويز أنيميا الأطفال من صفحات كتابه 2-8: نقص الحديد وتكسر الكرات الوراثي، ٣٠ سؤال، تصحيح فوري وشرح وترجمة وبصمة.">
+<style>
+html{background:#071c19}
+:root{--bg:#071c19;--text:#effaf5;--muted:#a7c2b7;--line:rgba(210,255,235,.14);--glass:rgba(255,255,255,.055);--mint:#8ce3b7;--gold:#d8bd78;--red:#ff9b9b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{display:flex;flex-direction:column;margin:0;background:radial-gradient(ellipse at 80% 0%,#17483a 0,transparent 42%),linear-gradient(160deg,#071c19,#09251f 55%,#061613);color:var(--text);font-family:'Cairo','Noto Sans Arabic','Noto Kufi Arabic',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;min-height:100vh;line-height:1.7;font-size:15px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:9px 13px;background:rgba(7,28,25,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:9px;flex:1;min-width:0}
+.bmark{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;font-weight:800;font-size:14px;letter-spacing:-.5px}
+.brand b{display:block;font-size:12.5px;line-height:1.15}
+.brand small{display:block;font-size:7.5px;letter-spacing:.7px;color:var(--gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hud{display:flex;gap:7px;align-items:center}
+.hud div{background:var(--glass);border:1px solid var(--line);border-radius:11px;padding:4px 9px;text-align:center;min-width:52px}
+.hud b{display:block;font-size:12.5px;color:var(--mint);line-height:1.3;white-space:nowrap}
+.hud div{padding:4px 10px}
+.hud span{display:block;font-size:8.5px;color:var(--muted)}
+.pbar{height:3px;background:rgba(255,255,255,.07)}
+.pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4aa980,#a0edc5);transition:width .3s}
+.wrap{width:min(680px,100% - 22px);margin:0 auto;padding:14px 0 20px;flex:1}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:12px 13px 13px}
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+.chip{font-size:10px;font-weight:700;color:var(--gold);border:1px solid rgba(216,189,120,.4);background:rgba(216,189,120,.1);border-radius:9px;padding:2px 8px}
+.qidx{font-size:10.5px;color:var(--muted)}
+.stem{direction:ltr;text-align:left;font-size:17px;font-weight:700;line-height:1.42;letter-spacing:-.2px;margin:2px 0 11px;unicode-bidi:isolate}
+.opt{display:flex;align-items:center;gap:10px;width:100%;text-align:right;background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:13px;padding:9px 11px;margin-bottom:7px;transition:background .15s,border-color .15s}
+.opt:last-child{margin-bottom:0}
+.opt .lt{flex:0 0 25px;height:25px;border-radius:8px;display:grid;place-items:center;background:rgba(140,227,183,.13);color:var(--mint);font-weight:800;font-size:11.5px}
+.opt .ot{flex:1;direction:ltr;text-align:left;unicode-bidi:isolate;font-size:14px;line-height:1.35}
+.opt .mk{flex:0 0 auto;font-size:14px;font-weight:800}
+.opt.correct{border-color:rgba(140,227,183,.65);background:rgba(140,227,183,.13)}
+.opt.correct .lt{background:rgba(140,227,183,.3)}
+.opt.wrong{border-color:rgba(255,140,140,.6);background:rgba(255,110,110,.11)}
+.opt.wrong .lt{background:rgba(255,140,140,.25);color:#ffd0d0}
+.opt:disabled{opacity:1}
+.fb{border-radius:14px;padding:9px 11px;margin-top:8px;font-size:13px;line-height:1.8}
+.fb.bad{border:1px solid rgba(255,140,140,.35);background:rgba(255,110,110,.08)}
+.fb.good{border:1px solid rgba(140,227,183,.35);background:rgba(140,227,183,.08)}
+.fb.note{border:1px dashed rgba(216,189,120,.5);background:rgba(216,189,120,.07)}
+.fb h4{margin:0 0 3px;font-size:11.5px;font-weight:800;letter-spacing:.2px}
+.fb.bad h4{color:#ffbcbc}.fb.good h4{color:var(--mint)}.fb.note h4{color:var(--gold)}
+.fb p{margin:0}
+.row{display:flex;gap:8px;margin-top:9px}
+.btn{flex:1;border-radius:13px;padding:11px 10px;font-size:13px;font-weight:800;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--text)}
+.btn.on{border-color:rgba(140,227,183,.55);background:rgba(140,227,183,.13);color:var(--mint)}
+.btn.primary{background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;border:0;font-size:14px}
+.panel{margin-top:8px;border:1px solid var(--line);background:rgba(0,0,0,.18);border-radius:14px;padding:10px 11px;font-size:13px;line-height:1.85}
+.panel .pt{font-size:10.5px;font-weight:800;color:var(--gold);margin-bottom:5px;letter-spacing:.3px}
+.tr{margin-bottom:4px;padding-right:2px}
+.tr b{display:inline-block;min-width:16px;color:var(--gold);font-size:11.5px;font-weight:800;margin-left:6px}
+.hint{color:var(--muted);font-size:11.5px;text-align:center;margin-top:13px;line-height:1.9;opacity:.9}
+.panel.gold{border-color:rgba(216,189,120,.4);background:rgba(216,189,120,.09)}
+.bsline{font-size:14px;font-weight:700;color:#f3e7c4}
+.bsline em{font-style:normal;color:var(--gold);font-weight:800}
+.done{text-align:center}
+.big{font-size:52px;font-weight:800;line-height:1;color:var(--mint);letter-spacing:-2px}
+.big span{font-size:19px;color:var(--muted);letter-spacing:0;font-weight:700}
+.dmsg{margin:9px 0 3px;font-size:14px}
+.dsub{color:var(--muted);font-size:12px;margin:0 0 14px}
+.verse{margin-top:16px;border:1px solid rgba(216,189,120,.4);background:linear-gradient(160deg,rgba(216,189,120,.14),rgba(255,255,255,.03));border-radius:16px;padding:15px;text-align:center}
+.verse .vt{font-size:16px;font-weight:700;color:#f3e7c4;line-height:1.95}
+.verse .vr{font-size:11px;color:var(--gold);margin-top:7px}
+.verse .vs{font-size:11px;color:var(--muted);margin-top:5px}
+.verse .vplay{display:inline-block;margin-top:11px;padding:8px 15px;border-radius:11px;border:1px solid rgba(216,189,120,.55);background:rgba(216,189,120,.12);color:#f0dca6;font-size:12px;font-weight:800}
+.verse .vplay:disabled{opacity:.65}
+.home{display:block;text-align:center;margin-top:13px;font-size:12px;color:var(--muted);text-decoration:none;border-bottom:1px dashed rgba(210,255,235,.25);padding-bottom:2px;width:fit-content;margin-left:auto;margin-right:auto}
+.foot{text-align:center;color:var(--muted);font-size:10.5px;padding:12px 0 14px;border-top:1px solid var(--line)}
+
+.hbtn{flex:0 0 auto;width:35px;height:35px;border-radius:11px;display:grid;place-items:center;border:1px solid var(--line);background:var(--glass);color:var(--mint);font-size:17px;text-decoration:none;line-height:1}
+.hbtn:active{background:rgba(140,227,183,.14)}
+.row .btn.back{flex:0 0 94px;color:var(--muted);font-size:12.5px}
+.btn:disabled{opacity:.38}
+.chip.set{color:#bfe9d4;border-color:rgba(140,227,183,.35);background:rgba(140,227,183,.09)}
+.mstem{font-size:14px;font-weight:700;line-height:1.5;margin:2px 0 10px;direction:ltr;text-align:left}
+.mstem .msa{display:block;direction:rtl;text-align:right;font-size:12px;color:var(--muted);font-weight:600;margin-top:4px;line-height:1.7}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;direction:ltr}
+.mcol{display:flex;flex-direction:column;gap:7px}
+.mitem{flex:1;border:1px solid var(--line);background:rgba(255,255,255,.045);border-radius:12px;padding:8px 9px;font-size:12px;line-height:1.35;text-align:left;direction:ltr;unicode-bidi:isolate;transition:background .15s,border-color .15s}
+.mitem.sel{border-color:rgba(216,189,120,.7);background:rgba(216,189,120,.14)}
+.mitem.ok{border-color:rgba(140,227,183,.8);background:rgba(140,227,183,.2);color:#dcfaec}
+.mitem.ok::after{content:"✓";float:right;color:#8ce3b7;font-weight:800;margin-left:6px}
+.mitem.bad{border-color:rgba(255,140,140,.75);background:rgba(255,110,110,.14)}
+.mitem .mar{display:block;direction:rtl;text-align:right;font-size:10.5px;color:var(--muted);margin-top:3px;line-height:1.6}
+.mitem:disabled{opacity:1}
+.mstat{margin-top:9px;font-size:11px;color:var(--muted);text-align:center;line-height:1.7}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="brand"><div class="bmark">MW</div><div><b>محمد وائل</b><small>PEDS · ANEMIA · 30Q</small></div></div>
+ <div class="hud"><div><b id="scnum">0</b><span>درجة</span></div><div><b id="pnum" dir="ltr">1 / 30</b><span>سؤال</span></div></div>
+ <a class="hbtn" href="index.html" aria-label="الرئيسية" title="الرئيسية">&#8962;</a>
+</header>
+<div class="pbar"><i id="pfill"></i></div>
+<main class="wrap" id="app"></main>
+<div class="foot">محمد وائل فؤاد حلمي · 01033567285</div>
+<script id="data" type="application/json">[{"st": "Anemia · Definition", "s": "Anemia in childhood is defined as a decreased concentration of RBC mass and/or hemoglobin compared with that in ______, or 2 SD below the mean for the age and sex.", "sa": "أنيميا الأطفال بتتعرف كنقص في تركيز كتلة كرات الدم الحمراء و/أو الهيموجلوبين مقارنة بـ ______، أو أقل من المتوسط بـ 2 SD للسن والجنس.", "o": ["adults of the same sex", "the child's own earlier values", "age-matched controls", "the normal adult range"], "oa": ["كبار في نفس الجنس", "قيم الطفل نفسه قبل كده", "أطفال في نفس السن (مجموعة ضابطة)", "المعدل الطبيعي للكبار"], "a": 2, "w": "التعريف في الكتاب بيقارن الطفل بأطفال في نفس سنه (age-matched controls)، أو أقل من المتوسط بـ 2 SD للسن والجنس.", "x": {"A": "الكبار مش مرجع للطفل، لأن الهيموجلوبين الطبيعي بيختلف مع السن.", "B": "التعريف مش بيقارن بقيم الطفل نفسه قبل كده.", "D": "نفس الغلط: مرجع الكبار مش الطفل."}, "bs": ["تعريف الأنيميا", "age-matched controls"], "n": 1}, {"st": "Anemia · Classification", "s": "According to the classification depending on etiology, blood loss causes ______", "sa": "حسب التصنيف بالسبب، فقد الدم بيسبب ______", "o": ["hemorrhagic anemia", "hemolytic anemia", "macrocytic anemia", "dyshematopoietic anemia"], "oa": ["أنيميا نزفية", "أنيميا انحلالية", "أنيميا كبيرة الحجم", "أنيميا خلل التكون الدموي"], "a": 0, "w": "الكتاب بيقول Blood loss (hemorrhagic anemia): فقد الدم اسمه أنيميا نزفية.", "x": {"B": "hemolytic هي تكسّر الكرات، ودي مجموعة تانية خالص.", "C": "macrocytic تصنيف بالشكل مش بالسبب.", "D": "dyshematopoietic تحت impaired red cell formation."}, "bs": ["فقد دم", "hemorrhagic anemia"], "n": 2}, {"st": "Anemia · Classification", "s": "Which of the following is NOT one of the causes of impaired red cell formation?", "sa": "أنهي واحد مش من أسباب ضعف تكوين كرات الدم الحمراء؟", "o": ["deficiency", "bone marrow failure", "dyshematopoietic anemia", "blood loss"], "oa": ["نقص (عنصر غذائي)", "فشل النخاع العظمي", "أنيميا خلل التكون الدموي", "فقد دم"], "a": 3, "w": "تحت impaired red cell formation فيه تلاتة بس: deficiency و bone marrow failure و dyshematopoietic anemia. أما blood loss فمجموعة لوحدها في التصنيف.", "x": {"A": "deficiency موجودة تحت impaired red cell formation.", "B": "bone marrow failure موجودة تحت نفس البند.", "C": "dyshematopoietic anemia موجودة تحت نفس البند."}, "bs": ["مش من impaired formation", "blood loss"], "n": 3}, {"st": "Anemia · Classification", "s": "Which of the following is a classification of anemia according to the morphology of RBC?", "sa": "أنهي واحد تصنيف للأنيميا حسب شكل كرات الدم الحمراء؟", "o": ["hemolytic anemia", "macrocytic anemia", "hemorrhagic anemia", "dyshematopoietic anemia"], "oa": ["أنيميا انحلالية", "أنيميا كبيرة الحجم", "أنيميا نزفية", "أنيميا خلل التكون الدموي"], "a": 1, "w": "التصنيف بالشكل تلاتة بس: microcytic و normocytic و macrocytic. الباقي كله تصنيف بالسبب.", "x": {"A": "hemolytic بالسبب مش بالشكل.", "C": "hemorrhagic (فقد دم) بالسبب.", "D": "dyshematopoietic بالسبب."}, "bs": ["تصنيف بالشكل", "macrocytic"], "n": 4}, {"st": "Anemia · History", "s": "Which of the following is one of the symptoms recorded in the history of a child with anemia?", "sa": "أنهي واحد من الأعراض اللي بتتسجل في التاريخ المرضي لطفل عنده أنيميا؟", "o": ["hematuria", "polyuria", "tinnitus", "hematemesis"], "oa": ["دم في البول", "بول كتير", "طنين في الودن", "ترجيع دم"], "a": 2, "w": "أعراض التاريخ في الكتاب: صداع، ضيق نفس مع المجهود، تعب، دوخة، ضعف، تقلبات مزاج أو نوم، وطنين (tinnitus).", "x": {"A": "hematuria مش من أعراض الأنيميا في الكتاب.", "B": "polyuria مش منها.", "D": "hematemesis مش منها."}, "bs": ["عرض في التاريخ", "tinnitus"], "n": 5}, {"st": "Anemia · Diagnosis", "s": "In the approach to diagnosis, the peripheral blood smear includes all of the following EXCEPT:", "sa": "في طريقة التشخيص، مسحة الدم الطرفية بتشمل كل دول ما عدا:", "o": ["red cell morphology", "MCV", "RDW", "bone marrow cellularity"], "oa": ["شكل كرات الدم", "متوسط حجم الكرة", "مدى اختلاف الأحجام", "خلوية نخاع العظم"], "a": 3, "w": "المسحة بتشمل red cell morphology و MCV و RDW و WBC and platelet morphology. أما نخاع العظم فبند لوحده اسمه bone marrow evaluation.", "x": {"A": "red cell morphology من بنود المسحة.", "B": "MCV من بنود المسحة.", "C": "RDW من بنود المسحة."}, "bs": ["مش من بنود المسحة", "bone marrow cellularity"], "n": 6}, {"st": "Anemia · Smear", "s": "In the peripheral blood smear, MCV is described as ______", "sa": "في مسحة الدم الطرفية، MCV بيتوصف إنه ______", "o": ["a measured value on the counter", "a calculated value", "a red cell morphology", "the reticulocyte count"], "oa": ["قيمة مقاسة على الجهاز", "قيمة محسوبة", "شكل كرات الدم", "عدد الخلايا الشبكية"], "a": 1, "w": "الكتاب بيقول MCV - a calculated value، يعني بيتحسب مش بيتقاس مباشرة.", "x": {"A": "مش مقاس على الجهاز، ده محسوب.", "C": "red cell morphology بند تاني في نفس السطر.", "D": "عدد الخلايا الشبكية بند منفصل في المسحة."}, "bs": ["MCV", "a calculated value"], "n": 7}, {"st": "Anemia · Examination", "s": "Which of the following is a physical examination finding in a child with anemia?", "sa": "أنهي واحد بيتلاقى في الفحص الإكلينيكي لطفل عنده أنيميا؟", "o": ["target cells", "spherocytes", "increased osmotic fragility", "venous hum"], "oa": ["خلايا هدف", "سبيروسايت", "زيادة الهشاشة الأسموزية", "لغط وريدي"], "a": 3, "w": "الفحص بيشمل venous hum و systolic ejection murmur و peripheral edema مع الشحوب والصفار.", "x": {"A": "target cells بتظهر في المسحة مش بالفحص بالعين.", "B": "spherocytes في شريحة الدم.", "C": "osmotic fragility تحليل معملي."}, "bs": ["فحص إكلينيكي", "venous hum"], "n": 8}, {"st": "IDA · Basics", "s": "The most common cause of anemia in pediatrics is ______", "sa": "أشهر سبب للأنيميا في الأطفال هو ______", "o": ["hemolytic anemia", "thalassemia", "iron deficiency anemia", "hereditary spherocytosis"], "oa": ["الأنيميا الانحلالية", "الثلاسيميا", "أنيميا نقص الحديد", "تكسر الكرات الوراثي"], "a": 2, "w": "الكتاب بيقول عن نقص الحديد: The most common cause of anemia in pediatrics.", "x": {"A": "الانحلالية مش الأشهر كسبب أنيميا في الأطفال.", "B": "الثلاسيميا مش هي اللي الكتاب وصفها بكده.", "D": "السبيروسايتوسيز مش الأشهر."}, "bs": ["أشهر سبب أنيميا في الأطفال", "iron deficiency anemia"], "n": 9}, {"st": "IDA · Basics", "s": "Iron deficiency anemia is most common between ______ of life.", "sa": "أنيميا نقص الحديد أشيع بين ______ من العمر.", "o": ["birth and 3 months", "6 and 24 months", "2 and 5 years", "6 and 12 years"], "oa": ["الولادة و 3 شهور", "6 و 24 شهر", "سنتين و 5 سنين", "6 و 12 سنة"], "a": 1, "w": "الكتاب: most common between 6 - 24 months of life.", "x": {"A": "قبل 6 شهور بيحصل بس لو مخزون الحديد وقت الولادة قليل.", "C": "مش الفترة اللي في الكتاب.", "D": "مش الفترة اللي في الكتاب."}, "bs": ["سن نقص الحديد", "6 - 24 شهر"], "n": 10}, {"st": "IDA · Basics", "s": "A deficiency of iron earlier than age 6 months may occur if ______", "sa": "نقص الحديد قبل سن 6 شهور ممكن يحصل لو ______", "o": ["the child is breastfed", "the child has pica", "iron stores at birth are reduced", "the child has gallstones"], "oa": ["الطفل بيرضع طبيعي", "الطفل عنده بيكا", "مخزون الحديد وقت الولادة قليل", "الطفل عنده حصاوي مرارة"], "a": 2, "w": "الكتاب: A deficiency earlier than age 6 months may occur if iron stores at birth are reduced.", "x": {"A": "الكتاب مش رابط النقص المبكر بالرضاعة.", "B": "pica عرض من أعراض النقص مش سبب لنقص مبكر.", "D": "حصاوي المرارة بند في تاريخ السبيروسايتوسيز."}, "bs": ["نقص قبل 6 شهور", "iron stores at birth reduced"], "n": 11}, {"st": "IDA · Causes", "s": "Which of the following is a cause of iron deficiency anemia?", "sa": "أنهي واحد من أسباب أنيميا نقص الحديد؟", "o": ["increased demand (growth)", "spectrin deficiency", "increased osmotic fragility", "globin chain imbalance"], "oa": ["زيادة الطلب (النمو)", "نقص السبيكترين", "زيادة الهشاشة الأسموزية", "عدم توازن سلاسل الجلوبين"], "a": 0, "w": "أسباب نقص الحديد: dietary deficiency، increased demand (growth)، impaired absorption، blood loss.", "x": {"B": "spectrin deficiency سبب سبيروسايتوسيز.", "C": "osmotic fragility تحليل في السبيروسايتوسيز.", "D": "globin chain imbalance في الثلاسيميا."}, "bs": ["أسباب نقص الحديد", "increased demand (growth)"], "n": 12}, {"st": "IDA · Causes", "s": "Blood loss as a cause of iron deficiency anemia in children includes ______", "sa": "فقد الدم كسبب لأنيميا نقص الحديد في الأطفال بيشمل ______", "o": ["gallstones and jaundice", "bone marrow failure", "impaired absorption", "gut problems, nose, and menstrual problems"], "oa": ["حصاوي مرارة وصفار", "فشل النخاع العظمي", "ضعف الامتصاص", "مشاكل الأمعاء والأنف والدورة الشهرية"], "a": 3, "w": "الكتاب: Blood loss (gut problems, nose, menstrual problems).", "x": {"A": "حصاوي وصفار بند في التاريخ العائلي للسبيروسايتوسيز.", "B": "فشل النخاع نوع من impaired red cell formation.", "C": "ضعف الامتصاص سبب منفصل مش فقد دم."}, "bs": ["فقد دم في نقص الحديد", "gut / nose / menstrual"], "n": 13}, {"st": "IDA · Symptoms", "s": "Which of the following is listed under GIT symptoms of iron deficiency anemia?", "sa": "أنهي واحد مذكور تحت أعراض الجهاز الهضمي في أنيميا نقص الحديد؟", "o": ["pica", "irritability", "fatigue", "cardiac hypertrophy"], "oa": ["بيكا (أكل حاجات غريبة)", "عصبية", "تعب", "تضخم عضلة القلب"], "a": 0, "w": "أعراض GIT في الكتاب: anorexia، pica، atrophic glossitis، guaiac positive stool.", "x": {"B": "irritability من أعراض CNS.", "C": "fatigue من أعراض CNS.", "D": "cardiac hypertrophy من أعراض القلب."}, "bs": ["عرض GIT", "pica"], "n": 14}, {"st": "IDA · Symptoms", "s": "CNS symptoms of iron deficiency anemia are ______", "sa": "أعراض الجهاز العصبي في أنيميا نقص الحديد هي ______", "o": ["anorexia and pica", "tachycardia and tachypnea", "fatigue and irritability", "impaired exercise performance"], "oa": ["فقدان الشهية والبيكا", "سرعة النبض والتنفس", "تعب وعصبية", "ضعف الأداء الرياضي"], "a": 2, "w": "الكتاب: CNS (fatigue, irritability).", "x": {"A": "anorexia و pica من أعراض GIT.", "B": "tachycardia و tachypnea من الفحص الإكلينيكي.", "D": "دي من musculoskeletal."}, "bs": ["أعراض CNS", "fatigue + irritability"], "n": 15}, {"st": "IDA · Symptoms", "s": "Cardiac findings in iron deficiency anemia include ______", "sa": "اللي بيتلاقى على القلب في أنيميا نقص الحديد بيشمل ______", "o": ["decreased cardiac output", "increased cardiac output and cardiac hypertrophy", "peripheral edema only", "systolic ejection murmur only"], "oa": ["نقص كمية الدم اللي القلب بيضخها", "زيادة كمية الدم اللي بتتضخ وتضخم عضلة القلب", "تورم الأطراف بس", "نفخة انقباضية بس"], "a": 1, "w": "الكتاب: Cardiac (increased cardiac output, cardiac hypertrophy).", "x": {"A": "بالعكس: كمية الدم اللي القلب بيضخها بتزيد.", "C": "peripheral edema بند في الفحص الإكلينيكي.", "D": "النفخة بند في الفحص الإكلينيكي مش بند القلب في الأعراض."}, "bs": ["أعراض القلب", "increased output + hypertrophy"], "n": 16}, {"st": "IDA · Labs", "s": "In severe iron deficiency anemia, the hemoglobin level may be as low as ______", "sa": "في الحالات الشديدة من أنيميا نقص الحديد، الهيموجلوبين ممكن يوصل لـ ______", "o": ["8–9 g/dL", "6–7 g/dL", "3–4 g/dL", "10–11 g/dL"], "oa": ["8–9 جم/دل", "6–7 جم/دل", "3–4 جم/دل", "10–11 جم/دل"], "a": 2, "w": "الكتاب: Hemoglobin level may be as low as 3–4 g/dL in severe cases.", "x": {"A": "أعلى من الرقم اللي في الكتاب.", "B": "مش الرقم اللي في الكتاب.", "D": "دي قيمة قريبة من الطبيعي مش شديدة النقص."}, "bs": ["هيموجلوبين في الحالات الشديدة", "3–4 g/dL"], "n": 17}, {"st": "IDA · Labs", "s": "In iron deficiency anemia, the red cells are ______ and the reticulocyte count is usually ______", "sa": "في أنيميا نقص الحديد، كرات الدم ______ وعدد الخلايا الشبكية عادة ______", "o": ["normocytic and normochromic — increased", "macrocytic — normal", "microcytic and hypochromic — increased", "microcytic and hypochromic — normal"], "oa": ["طبيعية الحجم والصبغة — زايد", "كبيرة الحجم — طبيعي", "صغيرة الحجم وقليلة الصبغة — زايد", "صغيرة الحجم وقليلة الصبغة — طبيعي"], "a": 3, "w": "الكتاب: Red cells are microcytic and hypochromic، و The reticulocyte count is usually normal.", "x": {"A": "دي صورة السبيروسايتوسيز: طبيعية الحجم والصبغة والشبكية زايدة.", "B": "macrocytic مش في نقص الحديد.", "C": "الشبكية في نقص الحديد عادة طبيعية مش زايدة."}, "bs": ["شكل الكرات + الشبكية", "microcytic hypochromic + retic normal"], "n": 18}, {"st": "IDA · Labs", "s": "Which pattern of iron studies fits iron deficiency anemia?", "sa": "أنهي نمط لتحاليل الحديد يناسب أنيميا نقص الحديد؟", "o": ["↑ serum ferritin, ↑ serum iron, ↓ total iron-binding capacity", "↓ serum ferritin, ↓ serum iron, ↑ total iron-binding capacity", "↓ serum ferritin, ↑ serum iron, ↑ total iron-binding capacity", "normal ferritin with ↓ transferrin saturation"], "oa": ["فيريتين زايد، حديد زايد، سعة ارتباط قليلة", "فيريتين قليل، حديد قليل، سعة ارتباط زايدة", "فيريتين قليل، حديد زايد، سعة ارتباط زايدة", "فيريتين طبيعي مع نقص تشبع الترانسفيرين"], "a": 1, "w": "الكتاب: ↓ serum ferritin، ↓ serum iron، ↑ total iron-binding capacity، ↓ transferrin saturation.", "x": {"A": "دي عكس صورة نقص الحديد تمامًا.", "C": "serum iron بينقص في نقص الحديد مش بيزيد.", "D": "الفيريتين بينقص في نقص الحديد، مش يفضل طبيعي."}, "bs": ["تحاليل الحديد", "↓ ferritin ↓ iron ↑ TIBC"], "n": 19}, {"st": "IDA · Labs", "s": "In iron deficiency anemia, the leukocytes are ______ and the platelet count is ______ with normal morphology.", "sa": "في أنيميا نقص الحديد، كرات الدم البيضاء ______ وعدد الصفيحات ______ بشكل طبيعي.", "o": ["normal — increased", "increased — normal", "normal — decreased", "decreased — increased"], "oa": ["طبيعية — زايد", "زايدة — طبيعي", "طبيعية — قليل", "قليلة — زايد"], "a": 0, "w": "الكتاب: Leukocytes are normal، و Platelet count is increased with normal morphology.", "x": {"B": "البيضاء طبيعية مش زايدة.", "C": "الصفيحات بتزيد مش بتقل.", "D": "البيضاء طبيعية مش قليلة."}, "bs": ["البيضاء والصفيحات", "normal leukocytes + platelets increased"], "n": 20}, {"st": "IDA · Treatment", "s": "The dose of oral iron in iron deficiency anemia is ______ of elemental iron.", "sa": "جرعة الحديد بالفم في أنيميا نقص الحديد هي ______ من الحديد العنصري.", "o": ["2 mg/kg/day", "4 mg/kg/day", "6 mg/kg/day", "12 mg/kg/day"], "oa": ["2 مجم/كجم/يوم", "4 مجم/كجم/يوم", "6 مجم/كجم/يوم", "12 مجم/كجم/يوم"], "a": 2, "w": "الكتاب: oral iron supplementation 6mg/kg/day of elemental iron.", "x": {"A": "أقل من الجرعة اللي في الكتاب.", "B": "أقل من الجرعة.", "D": "ضعف الجرعة."}, "bs": ["جرعة الحديد", "6 مجم/كجم/يوم"], "n": 21}, {"st": "IDA · Treatment", "s": "Oral iron should be given for at least ______, and the reticulocyte count is checked after ______", "sa": "الحديد بالفم بيتدي لمدة ______ على الأقل، وعدد الخلايا الشبكية بيتشاف بعد ______", "o": ["3 weeks — 2 months", "3 months — 2 weeks", "2 weeks — 3 months", "6 months — 2 weeks"], "oa": ["3 أسابيع — شهرين", "3 شهور — أسبوعين", "أسبوعين — 3 شهور", "6 شهور — أسبوعين"], "a": 1, "w": "الكتاب: for at least 3 months، و check retic. count after 2 weeks.", "x": {"A": "المدة 3 شهور مش 3 أسابيع.", "C": "مقلوبة: المدة 3 شهور والمتابعة بعد أسبوعين.", "D": "المدة 3 شهور مش 6."}, "bs": ["المدة والمتابعة", "3 شهور + retic بعد أسبوعين"], "n": 22}, {"st": "IDA · Treatment", "s": "The goal of iron treatment is ______", "sa": "هدف علاج الحديد هو ______", "o": ["to raise circulating hemoglobin only", "to stop pica only", "to correct radiographic changes only", "to replace iron stores, not just circulating Hgb"], "oa": ["يرفع الهيموجلوبين اللي في الدم بس", "يوقف البيكا بس", "يصلّح تغيرات الأشعة بس", "يعوّض مخزون الحديد، مش الهيموجلوبين بس"], "a": 3, "w": "الكتاب: goal: to replace iron stores, not just circulating Hgb.", "x": {"A": "لو وقفت عند الهيموجلوبين، المخزون يفضل ناقص.", "B": "pica عرض بيروح مع العلاج بس مش هدف العلاج.", "C": "تغيرات الأشعة مش هدف العلاج."}, "bs": ["هدف العلاج", "يملي المخزون مش الهيموجلوبين بس"], "n": 23}, {"st": "HS · Basics", "s": "Hereditary spherocytosis is usually the result of a partial deficiency of ______", "sa": "تكسر الكرات الوراثي غالبًا ناتج عن نقص جزئي في ______", "o": ["globin chains", "spectrin", "G6PD", "ferritin"], "oa": ["سلاسل الجلوبين", "السبيكترين", "إنزيم G6PD", "الفيريتين"], "a": 1, "w": "الكتاب: partial deficiency of spectrin، بروتين هيكلي مهم في غشاء كرات الدم الحمراء.", "x": {"A": "globin chain imbalance دي في الثلاسيميا.", "C": "نقص G6PD مرض تاني خالص.", "D": "ferritin ده مخزون الحديد."}, "bs": ["نقص إيه في السبيروسايتوسيز", "spectrin"], "n": 24}, {"st": "HS · Basics", "s": "The inheritance of hereditary spherocytosis is ______", "sa": "وراثة تكسر الكرات الوراثي هي ______", "o": ["autosomal dominant", "X-linked recessive", "autosomal recessive", "mitochondrial"], "oa": ["سائدة جسمية", "مرتبطة بالكروموسوم X متنحية", "متنحية جسمية", "من الميتوكوندريا"], "a": 0, "w": "الكتاب: Autosomal dominant.", "x": {"B": "X-linked recessive دي وراثة G6PD.", "C": "الكتاب قال autosomal dominant.", "D": "مش من الكتاب."}, "bs": ["وراثة السبيروسايتوسيز", "autosomal dominant"], "n": 25}, {"st": "HS · Clinical", "s": "The clinical presentation of hereditary spherocytosis includes ______", "sa": "الصورة الإكلينيكية لتكسر الكرات الوراثي بتشمل ______", "o": ["anemia, pica, glossitis", "jaundice, hemoglobinuria, fava beans", "anemia, jaundice, splenomegaly", "target cells, elevated HbA2"], "oa": ["أنيميا، بيكا، التهاب لسان", "صفار، دم في البول، فول", "أنيميا، صفار، تضخم الطحال", "خلايا هدف، HbA2 مرتفع"], "a": 2, "w": "الكتاب: Anemia, jaundice, Splenomegaly.", "x": {"A": "pica و glossitis من نقص الحديد.", "B": "دي صورة G6PD.", "D": "target cells و HbA2 من الثلاسيميا."}, "bs": ["الصورة الكلاسيكية", "أنيميا + صفار + طحال كبير"], "n": 26}, {"st": "HS · Clinical", "s": "Neonatal hyperbilirubinemia occurs in ______ of children affected by hereditary spherocytosis.", "sa": "ارتفاع البيليروبين في حديثي الولادة بيحصل في ______ من الأطفال المصابين بتكسر الكرات الوراثي.", "o": ["10%", "25%", "50%", "90%"], "oa": ["10%", "25%", "50%", "90%"], "a": 2, "w": "الكتاب: Neonatal hyperbilirubinemia in 50% of affected children.", "x": {"A": "النسبة في الكتاب 50%.", "B": "النسبة في الكتاب 50%.", "D": "النسبة في الكتاب 50%."}, "bs": ["نسبة الصفار في البيبي", "50%"], "n": 27}, {"st": "HS · Investigations", "s": "Which investigation finding is characteristic of hereditary spherocytosis?", "sa": "أنهي نتيجة تحليل مميزة لتكسر الكرات الوراثي؟", "o": ["↓ serum ferritin", "elevated HbA2", "target cells", "increased osmotic fragility"], "oa": ["نقص الفيريتين", "ارتفاع HbA2", "خلايا هدف", "زيادة الهشاشة الأسموزية"], "a": 3, "w": "فحوصات السبيروسايتوسيز: normocytic normochromic، increased reticulocytes، spherocyte في المسحة، increased osmotic fragility.", "x": {"A": "↓ ferritin في نقص الحديد.", "B": "HbA2 المرتفع في الثلاسيميا.", "C": "target cells في الثلاسيميا."}, "bs": ["تحليل السبيروسايتوسيز", "increased osmotic fragility"], "n": 28}, {"st": "HS · Treatment", "s": "Folic acid is given in hereditary spherocytosis to prevent ______", "sa": "حمض الفوليك بيتدي في تكسر الكرات الوراثي لمنع ______", "o": ["red cell hypoplasia due to folate deficiency", "iron overload", "postsplenectomy sepsis", "gallstones"], "oa": ["نقص تكوين كرات الدم بسبب نقص الفولات", "زيادة تحميل الحديد", "تسمم الدم بعد استئصال الطحال", "حصاوي المرارة"], "a": 0, "w": "الكتاب: folic acid to prevent the development of red cell hypoplasia due to folate deficiency.", "x": {"B": "iron overload مش السبب المذكور لإعطاء الفوليك.", "C": "sepsis خطر استئصال الطحال.", "D": "حصاوي بند في التاريخ العائلي."}, "bs": ["حمض الفوليك", "يمنع red cell hypoplasia"], "n": 29}, {"st": "HS · Treatment", "s": "Splenectomy in hereditary spherocytosis should be postponed until the child is at least ______ because of the greater risk of postsplenectomy sepsis.", "sa": "استئصال الطحال في تكسر الكرات الوراثي بيتأجل لحد ما الطفل يوصل ______ على الأقل، بسبب زيادة خطر تسمم الدم بعد استئصال الطحال.", "o": ["1 year", "3 years", "5 years", "10 years"], "oa": ["سنة", "3 سنين", "5 سنين", "10 سنين"], "a": 2, "w": "الكتاب: postponed until the child is at least age 5 years.", "x": {"A": "السن في الكتاب 5 سنين.", "B": "5 سنين مش 3.", "D": "5 سنين مش 10."}, "bs": ["استئصال الطحال", "5 سنين"], "n": 30}]</script>
+<script>
+var DATA=JSON.parse(document.getElementById('data').textContent);
+var KEY='mw-peds-anemia-v1', VKEY='mw-peds-anemia-verse';
+var S={q:[],i:0,picks:{},stage:0,vi:null,mt:{}};
+var REV={ar:0,bs:0}, SEL={l:null,r:null};
+var ALL=DATA.map(function(_,i){return i});
+function esc(s){return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function load(){try{var r=localStorage.getItem(KEY);if(!r)return;var o=JSON.parse(r);if(o&&o.q&&o.q.length){S=o;S.picks=S.picks||{};S.mt=S.mt||{};S.stage=S.stage||0;if(S.i>S.q.length-1)S.i=S.q.length-1}}catch(e){}}
+function okItem(idx){var q=DATA[idx];
+ if(q.ty==='m'){var st=S.mt[idx];return !!(st&&Object.keys(st.pairs).length===q.pr.length&&st.wrong===0)}
+ var p=S.picks[idx];return !!p&&p==='ABCD'[q.a]}
+function answered(idx){var q=DATA[idx];
+ if(q.ty==='m'){var st=S.mt[idx];return !!(st&&Object.keys(st.pairs).length===q.pr.length)}
+ return !!S.picks[idx]}
+function score(){var c=0;S.q.forEach(function(i){if(okItem(i))c++});return c}
+function maxMarks(){return (S.q.length||DATA.length)}
+function tone(kind){
+ try{
+  var AC=window.__ac||(window.__ac=new (window.AudioContext||window.webkitAudioContext)());
+  if(AC.state==='suspended')AC.resume();
+  var seq=kind==='ok'?[[523.25,0,.15],[659.25,.1,.15],[783.99,.2,.22]]:[[196,0,.25],[164.81,.14,.28]];
+  seq.forEach(function(p){
+   var o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+p[1];
+   o.type='sine';o.frequency.setValueAtTime(p[0],t);
+   g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(p[2],t+.03);
+   g.gain.exponentialRampToValueAtTime(.0001,t+p[2]+.16);
+   o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+p[2]+.2);
+  });
+ }catch(e){}
+}
+function buzz(k){try{if(navigator.vibrate)navigator.vibrate(k==='ok'?[28]:[60,50,80])}catch(e){}}
+function optHTML(L,txt,q,pick){
+ var corr='ABCD'[q.a],cls='',mk='';
+ if(pick){
+  if(L===corr){cls=' correct';mk='<span class="mk" style="color:#8ce3b7">✓</span>'}
+  else if(L===pick){cls=' wrong';mk='<span class="mk" style="color:#ff9b9b">✕</span>'}
+ }
+ return '<button class="opt'+cls+'" data-l="'+L+'"'+(pick?' disabled':'')+'>'+
+  '<span class="lt">'+L+'</span><span class="ot" dir="ltr">'+esc(txt)+'</span>'+mk+'</button>';
+}
+
+function render(){
+ var app=document.getElementById('app'), total=S.q.length||DATA.length;
+ document.getElementById('pnum').textContent=(S.stage>0?total:(S.i+1))+' / '+total;
+ document.getElementById('scnum').textContent=score();
+ document.getElementById('pfill').style.width=((S.stage>0?1:S.i/total)*100)+'%';
+ if(S.stage===1){app.innerHTML=verseHTML();bindVerse();window.scrollTo(0,0);return}
+ if(S.stage===2){app.innerHTML=doneHTML();bindDone();window.scrollTo(0,0);return}
+ var idx=S.q[S.i],q=DATA[idx];
+ if(q.ty==='m'){matchRender(app,idx,q,total);return}
+ var pick=S.picks[idx]||null;
+ var h='<section class="card"><div class="qhead"><span class="chip set">'+esc(q.st)+'</span><span class="qidx">سؤال '+(S.i+1)+' من '+total+'</span></div>'+
+  '<div class="stem" dir="ltr">'+esc(q.s)+'</div><div class="opts">';
+ q.o.forEach(function(t,i){h+=optHTML('ABCD'[i],t,q,pick)});
+ h+='</div></section>';
+ if(pick){
+  var corr='ABCD'[q.a];
+  if(pick!==corr){
+   h+='<div class="fb bad"><h4>ليه اختيارك «'+pick+'» غلط</h4><p>'+esc(q.x[pick]||'')+'</p></div>';
+   h+='<div class="fb good"><h4>وليه «'+corr+'» هي الصح</h4><p>'+esc(q.w)+'</p></div>';
+  }else{
+   h+='<div class="fb good"><h4>صح</h4><p>'+esc(q.w)+'</p></div>';
+  }
+  if(q.nt)h+='<div class="fb note"><h4>خد بالك</h4><p>'+esc(q.nt)+'</p></div>';
+ }
+ h+=panels(q);
+ h+='<div class="row"><button class="btn back" id="back"'+(S.i===0?' disabled':'')+'>→ رجوع</button><button class="btn primary" id="next">'+(S.i+1>=total?'خلّص وشوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+ if(!pick)h+='<div class="hint">اختار إجابة من الأربعة، وهتعرف على طول ليه هي صح أو غلط.<br>«اشرح وترجم» يفتح الترجمة، و«البصمجة» تفتح بصمة السؤال.</div>';
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('.opt'),function(b){b.onclick=function(){pickOpt(b.getAttribute('data-l'))}});
+ bindCommon(idx);
+}
+function panels(q){
+ var h='<div class="row"><button class="btn'+(REV.ar?' on':'')+'" id="bar">اشرح وترجم</button><button class="btn'+(REV.bs?' on':'')+'" id="bbs">البصمجة</button></div>';
+ if(REV.ar){
+  h+='<div class="panel"><div class="pt">ترجمة السؤال</div><div style="margin-bottom:8px">'+esc(q.sa)+'</div>';
+  if(q.ty==='m'){
+   h+='<div class="pt">ترجمة العمودين</div>';
+   q.pr.forEach(function(p,i){h+='<div class="tr"><b>'+(i+1)+'</b>'+esc(p[2])+' = '+esc(p[3])+'</div>'});
+  }else{
+   h+='<div class="pt">ترجمة الاختيارات</div>';
+   q.o.forEach(function(t,i){h+='<div class="tr"><b>'+'ABCD'[i]+'</b>'+esc(q.oa[i])+'</div>'});
+  }
+  h+='</div>';
+ }
+ if(REV.bs){
+  var ans=q.bs[1], ansTxt=/^[A-D]$/.test(ans)?('الاختيار '+ans):ans;
+  h+='<div class="panel gold"><div class="pt">بصمة السؤال</div><div class="bsline">'+esc(q.bs[0])+' ← <em>'+esc(ansTxt)+'</em></div></div>';
+ }
+ return h;
+}
+function bindCommon(idx){
+ document.getElementById('bar').onclick=function(){REV.ar=REV.ar?0:1;render()};
+ document.getElementById('bbs').onclick=function(){REV.bs=REV.bs?0:1;render()};
+ document.getElementById('back').onclick=function(){if(S.i<=0)return;S.i--;REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0)};
+ document.getElementById('next').onclick=function(){
+  if(!answered(S.q[S.i])){var c=document.querySelector('.card');c.style.transition='transform .12s';c.style.transform='translateX(-4px)';setTimeout(function(){c.style.transform='none'},120);return}
+  if(S.i+1>=S.q.length){S.stage=1;save();render();return}
+  S.i++;REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0);
+ };
+}
+function pickOpt(L){
+ var idx=S.q[S.i];if(S.picks[idx])return;
+ S.picks[idx]=L;save();
+ var ok=L==='ABCD'[DATA[idx].a];tone(ok?'ok':'no');buzz(ok?'ok':'no');
+ render();
+}
+
+function matchRender(app,idx,q,total){
+ var st=S.mt[idx]||(S.mt[idx]={pairs:{},wrong:0});
+ var done=Object.keys(st.pairs).length===q.pr.length;
+ var h='<section class="card"><div class="qhead"><span class="chip set">'+esc(q.st)+'</span><span class="qidx">سؤال '+(S.i+1)+' من '+total+'</span></div>';
+ h+='<div class="mstem">'+esc(q.s)+'<span class="msa">'+esc(q.sa)+'</span></div><div class="mgrid"><div class="mcol">';
+ q.pr.forEach(function(p,i){
+  var m=st.pairs[i]!==undefined;
+  h+='<button class="mitem'+(m?' ok':'')+(SEL.l===i?' sel':'')+'" data-side="l" data-i="'+i+'"'+(m?' disabled':'')+'>'+esc(p[0])+(REV.ar?'<span class="mar">'+esc(p[2])+'</span>':'')+'</button>';
+ });
+ h+='</div><div class="mcol">';
+ q.ord.forEach(function(j){
+  var m=false;for(var k in st.pairs){if(st.pairs[k]===j){m=true;break}}
+  h+='<button class="mitem'+(m?' ok':'')+(SEL.r===j?' sel':'')+'" data-side="r" data-i="'+j+'"'+(m?' disabled':'')+'>'+esc(q.pr[j][1])+(REV.ar?'<span class="mar">'+esc(q.pr[j][3])+'</span>':'')+'</button>';
+ });
+ h+='</div></div><div class="mstat">'+(done?(st.wrong?('خلّصت الخمسة، بس وقعت في '+st.wrong+' غلط'):'الخمسة كلهم صح'):('اتوصّل '+Object.keys(st.pairs).length+' من '+q.pr.length+' · دوس على كلمة من الشمال وبعدها معناها من اليمين'))+'</div>';
+ h+='</section>';
+ if(done){
+  h+=st.wrong?'<div class="fb bad"><h4>السؤال ده محسوب غلط</h4><p>كل غلطة في التوصيل بتلغيه، لأن كل جزء بيتقاس لوحده.</p></div>':'<div class="fb good"><h4>صح</h4><p>'+esc(q.w)+'</p></div>';
+ }
+ h+=panels(q);
+ h+='<div class="row"><button class="btn back" id="back"'+(S.i===0?' disabled':'')+'>→ رجوع</button><button class="btn primary" id="next">'+(S.i+1>=total?'خلّص وشوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('.mitem'),function(b){
+  b.onclick=function(){
+   var side=b.getAttribute('data-side'),i=parseInt(b.getAttribute('data-i'),10);
+   if(side==='l')SEL.l=(SEL.l===i?null:i);else SEL.r=(SEL.r===i?null:i);
+   if(SEL.l!==null&&SEL.r!==null)checkPair(idx,q);else render();
+  };
+ });
+ bindCommon(idx);
+}
+function checkPair(idx,q){
+ var st=S.mt[idx];
+ if(SEL.l===SEL.r){
+  st.pairs[SEL.l]=SEL.r;SEL={l:null,r:null};tone('ok');buzz('ok');save();render();
+ }else{
+  st.wrong++;tone('no');buzz('no');save();
+  [].forEach.call(document.querySelectorAll('.mitem.sel'),function(b){b.classList.add('bad')});
+  SEL={l:null,r:null};
+  setTimeout(function(){render()},430);
+ }
+}
+function verseHTML(){
+ var v=verseOf();
+ return '<section class="card"><div class="qhead"><span class="chip set">قبل النتيجة</span><span class="qidx">'+S.q.length+' / '+S.q.length+'</span></div>'+
+  '<div class="verse" style="margin-top:2px"><div class="vt">'+esc(v.t)+'</div><div class="vr">'+esc(v.r)+'</div><div class="vs">صدقة على روح بابا حبيبي</div></div>'+
+  '<div class="row"><button class="btn primary" id="vgo">اسمع الآية على روح بابا محمد وائل</button></div>'+
+  '</section>';
+}
+function bindVerse(){
+ var v=verseOf(),btn=document.getElementById('vgo');
+ btn.onclick=function(){playVerse(v,btn);S.stage=2;save();render();window.scrollTo(0,0)};
+}
+function doneHTML(){
+ var total=S.q.length,mk=score(),max=total,pct=max?Math.round(mk/max*100):0;
+ var wrong=S.q.filter(function(i){return !okItem(i)});
+ var msg=pct>=90?'ممتاز، إنت جاهز للامتحان.':pct>=75?'كويس جدًا، باقي حاجات صغيرة تراجعها.':pct>=50?'مقبول، راجع الغلط وبعدين أعد.':'محتاج مراجعة، ابدأ بالغلط وبعدين أعد الامتحان.';
+ var h='<section class="card done"><div class="big" dir="ltr">'+mk+'<span> / '+max+'</span></div><p class="dmsg">'+msg+'</p><p class="dsub">'+pct+'% · غلط '+wrong.length+' · كل سؤال درجة</p>';
+ h+='<div class="row">'+(wrong.length?'<button class="btn" id="onlywrong">افتح الغلط بس ('+wrong.length+')</button>':'')+'<button class="btn primary" id="again">أعد من الأول</button></div>';
+ h+='<a class="home" href="index.html">رجوع للرئيسية</a></section>';
+ return h;
+}
+function bindDone(){
+ var ow=document.getElementById('onlywrong');
+ if(ow)ow.onclick=function(){
+  var w=S.q.filter(function(i){return !okItem(i)});
+  S.q=w;S.i=0;S.stage=0;REV.ar=0;REV.bs=0;SEL={l:null,r:null};S.mt={};
+  S.picks={};save();render();window.scrollTo(0,0);
+ };
+ document.getElementById('again').onclick=function(){
+  S={q:ALL.slice(),i:0,picks:{},stage:0,vi:null,mt:{}};REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0);
+ };
+}
+
+var VERSES=[
+ {t:'وَقُل رَّبِّ زِدْنِي عِلْمًا',r:'سورة طه: 114',a:['020114']},
+ {t:'يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ',r:'سورة المجادلة: 11',a:['058011']},
+ {t:'هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ',r:'سورة الزمر: 9',a:['039009']},
+ {t:'إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ',r:'سورة فاطر: 28',a:['035028']},
+ {t:'اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ',r:'سورة العلق: 1',a:['096001']},
+ {t:'يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ',r:'سورة البقرة: 153',a:['002153']},
+ {t:'وَبَشِّرِ الصَّابِرِينَ الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ',r:'سورة البقرة: 155-156',a:['002155','002156']},
+ {t:'فَإِنَّ مَعَ الْعُسْرِ يُسْرًا إِنَّ مَعَ الْعُسْرِ يُسْرًا',r:'سورة الشرح: 5-6',a:['094005','094006']},
+ {t:'وَمَن يَصْبِرْ وَيَغْفِرْ إِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ',r:'سورة الشورى: 43',a:['042043']},
+ {t:'إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ',r:'سورة الزمر: 10',a:['039010']},
+ {t:'وَاصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ',r:'سورة هود: 115',a:['011115']},
+ {t:'رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي',r:'سورة طه: 25-26',a:['020025','020026']}
+];
+
+var AYAH='https://everyayah.com/data/Minshawy_Murattal_128kbps/';
+var VAUD=null;
+function nextVerseIndex(){var i=-1;try{i=parseInt(localStorage.getItem(VKEY)||'-1',10)}catch(e){}i=(i+1)%VERSES.length;try{localStorage.setItem(VKEY,String(i))}catch(e){}return i}
+function playVerse(v,btn){
+ btn=btn||document.getElementById('vplay');
+ var list=v.a||[];if(!list.length){if(btn)btn.textContent='مفيش تسجيل للسورة دي';return}
+ try{if(VAUD)VAUD.pause()}catch(e){}
+ var i=0;if(btn){btn.disabled=true;btn.textContent='بيتشغّل…'}
+ function fail(){if(btn){btn.disabled=false;btn.textContent='مش قادر يشغّل الصوت'}}
+ function step(){
+  if(i>=list.length){if(btn){btn.disabled=false;btn.textContent='اسمع الآية على روح بابا محمد وائل'}return}
+  var a=new Audio(AYAH+list[i]+'.mp3');VAUD=a;i++;
+  a.onended=step;a.onerror=fail;
+  var p=a.play();if(p&&p.catch)p.catch(fail);
+ }
+ step();
+}
+
+
+
+function verseOf(){if(S.vi===null||S.vi===undefined){S.vi=nextVerseIndex();save()}return VERSES[S.vi%VERSES.length]}
+load();
+if(!S.q.length)S.q=ALL.slice();
+render();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071c19">
+<title>التهاب الكُبية · Glomerulonephritis</title>
+<meta name="description" content="التهاب الكُبية · Glomerulonephritis — ٣٠ سؤال من الكتاب مع تصحيح فوري وشرح وترجمة وبصمجة.">
+<style>
+html{background:#071c19}
+:root{--bg:#071c19;--text:#effaf5;--muted:#a7c2b7;--line:rgba(210,255,235,.14);--glass:rgba(255,255,255,.055);--mint:#8ce3b7;--gold:#d8bd78;--red:#ff9b9b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{display:flex;flex-direction:column;margin:0;background:radial-gradient(ellipse at 80% 0%,#17483a 0,transparent 42%),linear-gradient(160deg,#071c19,#09251f 55%,#061613);color:var(--text);font-family:'Cairo','Noto Sans Arabic','Noto Kufi Arabic',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;min-height:100vh;line-height:1.7;font-size:15px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:9px 13px;background:rgba(7,28,25,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:9px;flex:1;min-width:0}
+.bmark{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;font-weight:800;font-size:14px;letter-spacing:-.5px}
+.brand b{display:block;font-size:12.5px;line-height:1.15}
+.brand small{display:block;font-size:7.5px;letter-spacing:1.8px;color:var(--gold)}
+.hud{display:flex;gap:7px;align-items:center}
+.hud div{background:var(--glass);border:1px solid var(--line);border-radius:11px;padding:4px 9px;text-align:center;min-width:52px}
+.hud b{display:block;font-size:12.5px;color:var(--mint);line-height:1.3;white-space:nowrap}
+.hud div{padding:4px 10px}
+.hud span{display:block;font-size:8.5px;color:var(--muted)}
+.pbar{height:3px;background:rgba(255,255,255,.07)}
+.pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4aa980,#a0edc5);transition:width .3s}
+.wrap{width:min(680px,100% - 22px);margin:0 auto;padding:14px 0 20px;flex:1}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:12px 13px 13px}
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+.chip{font-size:10px;font-weight:700;color:var(--gold);border:1px solid rgba(216,189,120,.4);background:rgba(216,189,120,.1);border-radius:9px;padding:2px 8px}
+.qidx{font-size:10.5px;color:var(--muted)}
+.stem{direction:ltr;text-align:left;font-size:17px;font-weight:700;line-height:1.42;letter-spacing:-.2px;margin:2px 0 11px;unicode-bidi:isolate}
+.opt{display:flex;align-items:center;gap:10px;width:100%;text-align:right;background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:13px;padding:9px 11px;margin-bottom:7px;transition:background .15s,border-color .15s}
+.opt:last-child{margin-bottom:0}
+.opt .lt{flex:0 0 25px;height:25px;border-radius:8px;display:grid;place-items:center;background:rgba(140,227,183,.13);color:var(--mint);font-weight:800;font-size:11.5px}
+.opt .ot{flex:1;direction:ltr;text-align:left;unicode-bidi:isolate;font-size:14px;line-height:1.35}
+.opt .mk{flex:0 0 auto;font-size:14px;font-weight:800}
+.opt.correct{border-color:rgba(140,227,183,.65);background:rgba(140,227,183,.13)}
+.opt.correct .lt{background:rgba(140,227,183,.3)}
+.opt.wrong{border-color:rgba(255,140,140,.6);background:rgba(255,110,110,.11)}
+.opt.wrong .lt{background:rgba(255,140,140,.25);color:#ffd0d0}
+.opt:disabled{opacity:1}
+.fb{border-radius:14px;padding:9px 11px;margin-top:8px;font-size:13px;line-height:1.8}
+.fb.bad{border:1px solid rgba(255,140,140,.35);background:rgba(255,110,110,.08)}
+.fb.good{border:1px solid rgba(140,227,183,.35);background:rgba(140,227,183,.08)}
+.fb.note{border:1px dashed rgba(216,189,120,.5);background:rgba(216,189,120,.07)}
+.fb h4{margin:0 0 3px;font-size:11.5px;font-weight:800;letter-spacing:.2px}
+.fb.bad h4{color:#ffbcbc}.fb.good h4{color:var(--mint)}.fb.note h4{color:var(--gold)}
+.fb p{margin:0}
+.row{display:flex;gap:8px;margin-top:9px}
+.btn{flex:1;border-radius:13px;padding:11px 10px;font-size:13px;font-weight:800;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--text)}
+.btn.on{border-color:rgba(140,227,183,.55);background:rgba(140,227,183,.13);color:var(--mint)}
+.btn.primary{background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;border:0;font-size:14px}
+.panel{margin-top:8px;border:1px solid var(--line);background:rgba(0,0,0,.18);border-radius:14px;padding:10px 11px;font-size:13px;line-height:1.85}
+.panel .pt{font-size:10.5px;font-weight:800;color:var(--gold);margin-bottom:5px;letter-spacing:.3px}
+.tr{margin-bottom:4px;padding-right:2px}
+.tr b{display:inline-block;min-width:16px;color:var(--gold);font-size:11.5px;font-weight:800;margin-left:6px}
+.hint{color:var(--muted);font-size:11.5px;text-align:center;margin-top:13px;line-height:1.9;opacity:.9}
+.panel.gold{border-color:rgba(216,189,120,.4);background:rgba(216,189,120,.09)}
+.bsline{font-size:14px;font-weight:700;color:#f3e7c4}
+.bsline em{font-style:normal;color:var(--gold);font-weight:800}
+.done{text-align:center}
+.big{font-size:52px;font-weight:800;line-height:1;color:var(--mint);letter-spacing:-2px}
+.big span{font-size:19px;color:var(--muted);letter-spacing:0;font-weight:700}
+.dmsg{margin:9px 0 3px;font-size:14px}
+.dsub{color:var(--muted);font-size:12px;margin:0 0 14px}
+.verse{margin-top:16px;border:1px solid rgba(216,189,120,.4);background:linear-gradient(160deg,rgba(216,189,120,.14),rgba(255,255,255,.03));border-radius:16px;padding:15px;text-align:center}
+.verse .vt{font-size:16px;font-weight:700;color:#f3e7c4;line-height:1.95}
+.verse .vr{font-size:11px;color:var(--gold);margin-top:7px}
+.verse .vs{font-size:11px;color:var(--muted);margin-top:5px}
+.verse .vplay{display:inline-block;margin-top:11px;padding:8px 15px;border-radius:11px;border:1px solid rgba(216,189,120,.55);background:rgba(216,189,120,.12);color:#f0dca6;font-size:12px;font-weight:800}
+.verse .vplay:disabled{opacity:.65}
+.home{display:block;text-align:center;margin-top:13px;font-size:12px;color:var(--muted);text-decoration:none;border-bottom:1px dashed rgba(210,255,235,.25);padding-bottom:2px;width:fit-content;margin-left:auto;margin-right:auto}
+.foot{text-align:center;color:var(--muted);font-size:10.5px;padding:12px 0 14px;border-top:1px solid var(--line)}
+
+.hbtn{flex:0 0 auto;width:35px;height:35px;border-radius:11px;display:grid;place-items:center;border:1px solid var(--line);background:var(--glass);color:var(--mint);font-size:17px;text-decoration:none;line-height:1}
+.hbtn:active{background:rgba(140,227,183,.14)}
+.row .btn.back{flex:0 0 94px;color:var(--muted);font-size:12.5px}
+.btn:disabled{opacity:.38}
+.chip.set{color:#bfe9d4;border-color:rgba(140,227,183,.35);background:rgba(140,227,183,.09)}
+.mstem{font-size:14px;font-weight:700;line-height:1.5;margin:2px 0 10px;direction:ltr;text-align:left}
+.mstem .msa{display:block;direction:rtl;text-align:right;font-size:12px;color:var(--muted);font-weight:600;margin-top:4px;line-height:1.7}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;direction:ltr}
+.mcol{display:flex;flex-direction:column;gap:7px}
+.mitem{flex:1;border:1px solid var(--line);background:rgba(255,255,255,.045);border-radius:12px;padding:8px 9px;font-size:12px;line-height:1.35;text-align:left;direction:ltr;unicode-bidi:isolate;transition:background .15s,border-color .15s}
+.mitem.sel{border-color:rgba(216,189,120,.7);background:rgba(216,189,120,.14)}
+.mitem.ok{border-color:rgba(140,227,183,.8);background:rgba(140,227,183,.2);color:#dcfaec}
+.mitem.ok::after{content:"✓";float:right;color:#8ce3b7;font-weight:800;margin-left:6px}
+.mitem.bad{border-color:rgba(255,140,140,.75);background:rgba(255,110,110,.14)}
+.mitem .mar{display:block;direction:rtl;text-align:right;font-size:10.5px;color:var(--muted);margin-top:3px;line-height:1.6}
+.mitem:disabled{opacity:1}
+.mstat{margin-top:9px;font-size:11px;color:var(--muted);text-align:center;line-height:1.7}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="brand"><div class="bmark">MW</div><div><b>محمد وائل</b><small>PEDIATRIC MEDICINE · 30 Q</small></div></div>
+ <div class="hud"><div><b id="scnum">0</b><span>درجة</span></div><div><b id="pnum" dir="ltr">1 / 30</b><span>سؤال</span></div></div>
+ <a class="hbtn" href="index.html" aria-label="الرئيسية" title="الرئيسية">&#8962;</a>
+</header>
+<div class="pbar"><i id="pfill"></i></div>
+<main class="wrap" id="app"></main>
+<div class="foot">محمد وائل فؤاد حلمي · 01033567285</div>
+<script id="data" type="application/json">[{"st": "التعريف", "s": "Pathologically, glomerulonephritis is ______.", "sa": "من ناحية الباثولوجي، التهاب الكُبية هو ______.", "o": ["a fibrosis of the renal tubules", "an infection of the urinary bladder", "a stone in the ureter", "an inflammation of glomeruli"], "oa": ["تليّف في أنابيب الكُلية", "عدوى في المثانة البولية", "حصوة في الحالب", "التهاب في الكُبيبات"], "a": 3, "w": "الكتاب: Pathologically — It is an inflammation of glomeruli", "x": {"A": "التليّف في الأنابيب مش تعريف التهاب الكُبية.", "B": "عدوى المثانة مرض تاني خالص.", "C": "الحصوة مش التهاب كُبيبات."}, "bs": ["تعريف باثولوجي", "inflammation of glomeruli"], "nt": "", "n": 1}, {"st": "التعريف", "s": "Clinically, glomerulonephritis is a triad of ______.", "sa": "إكلينيكيًا، التهاب الكُبية ثالوث من ______.", "o": ["proteinuria, edema and hypoalbuminemia", "hematuria, hypertension and azotemia", "fever, rash and arthritis", "oliguria, jaundice and pallor"], "oa": ["بروتين في البول وتورم ونقص ألبومين", "دم في البول، وارتفاع ضغط الدم، وارتفاع اليوريا في الدم", "حُمّى وطفح وآلام مفاصل", "قلة بول وصفرا وشحوب"], "a": 1, "w": "الكتاب: Clinically — A triad of hematuria, hypertension and azotemia", "x": {"A": "دي خصائص المتلازمة الكلوية مش الثالوث.", "C": "الحمى والطفح والمفاصل مش الثالوث.", "D": "قلة البول والصفرا والشحوب مش الثالوث."}, "bs": ["ثالوث التهاب الكُبية", "hematuria + hypertension + azotemia"], "nt": "", "n": 2}, {"st": "التعريف", "s": "Which of the following is NOT part of the clinical triad of glomerulonephritis?", "sa": "أي مما يلي ليس جزءًا من الثالوث الإكلينيكي لالتهاب الكُبية؟", "o": ["Oliguria", "Hematuria", "Hypertension", "Azotemia"], "oa": ["قلة إدرار البول", "دم في البول", "ارتفاع ضغط الدم", "ارتفاع اليوريا في الدم"], "a": 0, "w": "الثالوث هو hematuria و hypertension و azotemia؛ قلة البول من الصورة الإكلينيكية لكنها مش جزء من الثالوث.", "x": {"B": "الدم في البول جزء من الثالوث.", "C": "ارتفاع الضغط جزء من الثالوث.", "D": "الـ azotemia جزء من الثالوث."}, "bs": ["مش من الثالوث", "oliguria"], "nt": "", "n": 3}, {"st": "الأسباب", "s": "The most common cause of glomerulonephritis is ______.", "sa": "أشهر سبب لالتهاب الكُبية هو ______.", "o": ["diabetic nephropathy", "lupus nephritis", "post streptococcal glomerulonephritis", "amyloidosis"], "oa": ["اعتلال الكُلى السكري", "التهاب الكُلى الذئبي", "التهاب الكُبية بعد المكورات السبحية", "الداء النشواني"], "a": 2, "w": "الكتاب: Most common is post streptococcal glomerulonephritis", "x": {"A": "اعتلال الكُلى السكري مش أشهر سبب هنا.", "B": "الذئبة مش المذكورة كأشهر سبب.", "D": "الداء النشواني مش مذكور."}, "bs": ["أشهر سبب", "post streptococcal"], "nt": "", "n": 4}, {"st": "الأسباب", "s": "Post streptococcal glomerulonephritis follows infection caused by ______.", "sa": "التهاب الكُبية بعد المكورات السبحية بيحصل بعد عدوى سببها ______.", "o": ["E. coli", "Staphylococcus aureus", "Pneumococci", "Group A beta hemolytic streptococci"], "oa": ["الإشريكية القولونية", "المكور العنقودي الذهبي", "المكورات الرئوية", "المكورات السبحية بيتا من المجموعة A"], "a": 3, "w": "الكتاب: caused by Group A beta hemolytic streptococci", "x": {"A": "الإشريكية القولونية مش الميكروب المذكور.", "B": "المكور العنقودي مش المذكور.", "C": "المكورات الرئوية ميكروب أشهر عدوى النفروز مش هنا."}, "bs": ["الميكروب", "Group A beta hemolytic streptococci"], "nt": "", "n": 5}, {"st": "الأسباب", "s": "Post streptococcal glomerulonephritis follows ______ infection.", "sa": "التهاب الكُبية بعد المكورات السبحية بيحصل بعد عدوى ______.", "o": ["urinary tract", "throat or skin", "chest", "dental"], "oa": ["المسالك البولية", "الحلق أو الجلد", "الصدر", "الأسنان"], "a": 1, "w": "الكتاب: following throat or skin infection", "x": {"A": "المسالك البولية مش المذكورة.", "C": "عدوى الصدر مش المذكورة.", "D": "عدوى الأسنان مش المذكورة."}, "bs": ["عدوى فين", "throat or skin"], "nt": "", "n": 6}, {"st": "الصورة الإكلينيكية", "s": "Which of the following is included in the clinical picture of glomerulonephritis?", "sa": "أي مما يلي داخل في الصورة الإكلينيكية لالتهاب الكُبية؟", "o": ["Oliguria", "Polyuria", "Polyphagia", "Jaundice"], "oa": ["قلة إدرار البول", "كثرة إدرار البول", "زيادة الشهية للأكل", "الصفرا"], "a": 0, "w": "الكتاب تحت Clinical Picture: Oliguria، ومعاها edema و hematuria و hypertension", "x": {"B": "كثرة البول مش من الصورة، بالعكس البول بيقل.", "C": "زيادة الشهية مش من الصورة.", "D": "الصفرا مش من صورة التهاب الكُبية."}, "bs": ["من الصورة", "oliguria"], "nt": "", "n": 7}, {"st": "الصورة الإكلينيكية", "s": "Hematuria in glomerulonephritis may be ______.", "sa": "الدم في البول في التهاب الكُبية ممكن يكون ______.", "o": ["microscopic only", "gross only", "gross or microscopic", "absent in all cases"], "oa": ["مجهري فقط", "ظاهر فقط", "ظاهر بالعين أو مجهري", "غائب في كل الحالات"], "a": 2, "w": "الكتاب: Hematuria: gross or microscopic", "x": {"A": "مش مجهري بس، ممكن يكون ظاهر.", "B": "مش ظاهر بس، ممكن يكون مجهري.", "D": "الدم موجود، هو جزء من الثالوث."}, "bs": ["نوع الدم في البول", "gross أو microscopic"], "nt": "", "n": 8}, {"st": "المضاعفات", "s": "Which of the following is a complication of glomerulonephritis?", "sa": "أي مما يلي من مضاعفات التهاب الكُبية؟", "o": ["Kernicterus", "Hypoglycemia", "Nephrotic syndrome", "Heart failure"], "oa": ["الكيرنيكتيروس", "نقص سكر الدم", "المتلازمة الكلوية", "هبوط القلب"], "a": 3, "w": "الكتاب: Complications — Heart Failure, Encephalopathy, Renal failure", "x": {"A": "الكيرنيكتيروس مضاعفة الصفرا مش التهاب الكُبية.", "B": "نقص السكر مش من المضاعفات المذكورة.", "C": "المتلازمة الكلوية مرض تاني مش مضاعفة هنا."}, "bs": ["مضاعفة", "heart failure"], "nt": "", "n": 9}, {"st": "المضاعفات", "s": "Complications of glomerulonephritis include ______.", "sa": "مضاعفات التهاب الكُبية تشمل ______.", "o": ["peritonitis, pneumonia and sepsis", "heart failure, encephalopathy and renal failure", "renal vein thrombosis and pulmonary embolus", "kernicterus and deafness"], "oa": ["التهاب الصفاق والالتهاب الرئوي وتسمم الدم", "هبوط القلب، واعتلال الدماغ، والفشل الكلوي", "جلطة الوريد الكلوي والانصمام الرئوي", "الكيرنيكتيروس والصمم"], "a": 1, "w": "الكتاب: Heart Failure, Encephalopathy, Renal failure", "x": {"A": "دي مضاعفات المتلازمة الكلوية (عدوى)", "C": "دي مضاعفات التجلط في المتلازمة الكلوية.", "D": "دي مضاعفات الصفرا."}, "bs": ["المضاعفات الثلاثة", "HF · encephalopathy · renal failure"], "nt": "", "n": 10}, {"st": "الفحوصات", "s": "Urine analysis in glomerulonephritis shows ______.", "sa": "تحليل البول في التهاب الكُبية بيبيّن ______.", "o": ["hematuria, RBC cast and proteinuria", "glycosuria only", "no red blood cells", "urobilin only"], "oa": ["دم، وأسطوانات كرات دم حمراء، وبروتين", "سكر في البول فقط", "لا توجد كرات دم حمراء", "يوروبيلين فقط"], "a": 0, "w": "الكتاب: Urine analysis: Hematuria, RBC cast, proteinuria", "x": {"B": "السكر مش المذكور في تحليل البول هنا.", "C": "كرات الدم موجودة، هو جزء من الصورة.", "D": "اليوروبيلين مش المذكور هنا."}, "bs": ["تحليل البول", "hematuria + RBC cast + proteinuria"], "nt": "", "n": 11}, {"st": "الفحوصات", "s": "Which cast is seen in the urine analysis of glomerulonephritis?", "sa": "أي أسطوانة بتُشاهد في تحليل بول التهاب الكُبية؟", "o": ["Fatty cast only", "WBC cast only", "RBC cast", "No casts at all"], "oa": ["أسطوانة دهنية فقط", "أسطوانة كرات بيضاء فقط", "أسطوانة كرات الدم الحمراء", "لا توجد أسطوانات"], "a": 2, "w": "الكتاب بيذكر RBC cast في تحليل البول.", "x": {"A": "الأسطوانة الدهنية مش المذكورة هنا.", "B": "أسطوانة كرات الدم البيضاء مش المذكورة.", "D": "الأسطوانات موجودة فعلًا في التحليل."}, "bs": ["نوع الأسطوانة", "RBC cast"], "nt": "", "n": 12}, {"st": "الفحوصات", "s": "Renal function tests in glomerulonephritis include ______.", "sa": "وظائف الكُلى في التهاب الكُبية تشمل ______.", "o": ["serum albumin and lipid profile", "ASO titre only", "serum complement only", "serum creatinine and BUN"], "oa": ["ألبومين الدم وصورة الدهون", "عيار ASO فقط", "الكُمبلت فقط", "كرياتينين الدم واليوريا"], "a": 3, "w": "الكتاب: Renal function tests: serum creatinine, BUN", "x": {"A": "الألبومين والدهون من فحوصات المتلازمة الكلوية.", "B": "ASO تحليل عدوى سبحية مش وظائف كُلى.", "C": "الكُمبلت تحليل منفصل."}, "bs": ["وظائف الكُلى", "creatinine + BUN"], "nt": "", "n": 13}, {"st": "الفحوصات", "s": "Serum complement C3 in glomerulonephritis is ______.", "sa": "الكُمبلت C3 في الدم في التهاب الكُبية ______.", "o": ["high", "low", "normal from the start", "absent completely"], "oa": ["مرتفع", "منخفض", "طبيعي من البداية", "غائب تمامًا"], "a": 1, "w": "الكتاب: Serum complement C3: low", "x": {"A": "مش مرتفع، هو منخفض.", "C": "الطبيعي من البداية من دواعي العينة لأنه غير معتاد.", "D": "الكُمبلت بيقل مش بيغيب تمامًا."}, "bs": ["C3 في GN", "low"], "nt": "", "n": 14}, {"st": "الفحوصات", "s": "Which antibody titre is measured to support the diagnosis of post streptococcal glomerulonephritis?", "sa": "أي عيار أجسام مضادة بيتقاس لدعم تشخيص التهاب الكُبية بعد المكورات السبحية؟", "o": ["Anti-streptolysin O (ASO) titre", "Anti-CCP", "ANA", "Anti-TPO"], "oa": ["عيار مضاد الستربتوليسين O", "مضاد الببتيد السيتروليني", "الأجسام المضادة للنواة", "مضاد الغدة الدرقية"], "a": 0, "w": "الكتاب: Anti-streptolysin O (ASO) titre, anti-hyalorindase, anti-DNAse B", "x": {"B": "Anti-CCP للروماتويد مش للعدوى السبحية.", "C": "ANA للذئبة وأمراض المناعة.", "D": "Anti-TPO لأمراض الغدة الدرقية."}, "bs": ["تحليل عدوى سبحية", "ASO"], "nt": "", "n": 15}, {"st": "الفحوصات", "s": "Anti-hyaluronidase and anti-DNase B are ______.", "sa": "مضاد الهيالورونيداز ومضاد الدناز B هما ______.", "o": ["renal function tests", "diuretics", "streptococcal antibody tests", "antibiotics"], "oa": ["وظائف كُلى", "مدرات بول", "تحاليل أجسام مضادة سبحية", "مضادات حيوية"], "a": 2, "w": "الكتاب بيذكرهم مع ASO كتحاليل أجسام مضادة للعدوى السبحية.", "x": {"A": "وظائف الكُلى هي الكرياتينين واليوريا.", "B": "المدرات أدوية مش تحاليل.", "D": "المضادات الحيوية أدوية مش تحاليل."}, "bs": ["دليل عدوى سبحية", "anti-hyaluronidase · anti-DNase B"], "nt": "", "n": 16}, {"st": "عينة الكُلى", "s": "Renal biopsy in glomerulonephritis is indicated in ______.", "sa": "عينة الكُلى في التهاب الكُبية بتتعمل في ______.", "o": ["a mild first episode", "simple microscopic hematuria only", "mild edema only", "rapidly progressive glomerulonephritis"], "oa": ["نوبة أولى بسيطة", "دم مجهري بسيط فقط", "تورم بسيط فقط", "التهاب الكُبية سريع التطور"], "a": 3, "w": "الكتاب: Renal biopsy indicated in rapidly progressive glomerulonephritis", "x": {"A": "النوبة البسيطة مش من الدواعي المذكورة.", "B": "الدم المجهري البسيط مش من الدواعي.", "C": "التورم البسيط مش من الدواعي."}, "bs": ["دواعي العينة", "rapidly progressive GN"], "nt": "", "n": 17}, {"st": "عينة الكُلى", "s": "Renal biopsy is indicated if complement does not return to normal levels within ______.", "sa": "عينة الكُلى بتتعمل لو الكُمبلت مرجعش طبيعي خلال ______.", "o": ["24 hours", "6–8 weeks", "3 days", "one year"], "oa": ["24 ساعة", "6–8 أسابيع", "3 أيام", "سنة"], "a": 1, "w": "الكتاب: Complement does not return to normal levels within 6-8 weeks", "x": {"A": "24 ساعة مدة قصيرة جدًا للمتابعة.", "C": "3 أيام مش المدة المذكورة.", "D": "سنة مدة طويلة جدًا."}, "bs": ["مدة رجوع الكُمبلت", "6–8 weeks"], "nt": "", "n": 18}, {"st": "عينة الكُلى", "s": "Renal biopsy in glomerulonephritis is indicated at the age of ______.", "sa": "عينة الكُلى في التهاب الكُبية بتتعمل في العمر ______.", "o": ["less than 1 year or more than 10 years", "5 to 10 years only", "any age without exception", "adults only"], "oa": ["أقل من سنة أو أكثر من 10 سنوات", "من 5 إلى 10 سنوات فقط", "أي عمر بدون استثناء", "الكبار فقط"], "a": 0, "w": "الكتاب: Age <1y or >10y من دواعي العينة.", "x": {"B": "5–10 سنوات هو السن المعتاد مش دواعي العينة.", "C": "مش أي عمر، فيه معايير.", "D": "مش الكبار بس، الموضوع أطفال."}, "bs": ["سن العينة", "<1y أو >10y"], "nt": "", "n": 19}, {"st": "عينة الكُلى", "s": "Which of the following is an indication for renal biopsy in glomerulonephritis?", "sa": "أي مما يلي من دواعي عينة الكُلى في التهاب الكُبية؟", "o": ["Low complement", "Proteinuria", "Normal complement", "Microscopic hematuria"], "oa": ["كُمبلت منخفض", "بروتين في البول", "كُمبلت طبيعي", "دم مجهري في البول"], "a": 2, "w": "الكتاب: Normal complement من دواعي العينة، لأن الشكل التقليدي بيكون C3 منخفض.", "x": {"A": "انخفاض C3 هو الشكل المعتاد، مش داعي للعينة.", "B": "البروتين جزء من الصورة.", "D": "الدم المجهري جزء من الصورة."}, "bs": ["دواعي غير معتادة", "normal complement"], "nt": "", "n": 20}, {"st": "عينة الكُلى", "s": "Renal biopsy is indicated when there is ______.", "sa": "عينة الكُلى بتتعمل لما يكون فيه ______.", "o": ["clear evidence of streptococcal infection", "a low C3 that is improving", "a normal blood pressure", "no evidence of streptococcal infection"], "oa": ["دليل واضح على عدوى سبحية", "C3 منخفض وبيتحسن", "ضغط دم طبيعي", "مفيش دليل على عدوى سبحية"], "a": 3, "w": "الكتاب: No evidence of streptococcal infection من دواعي العينة.", "x": {"A": "وجود دليل سبحي بيدعم التشخيص مش يدّي داعي للعينة.", "B": "C3 المنخفض المعتاد بيرجع طبيعي في 6–8 أسابيع.", "C": "الضغط الطبيعي مش من الدواعي."}, "bs": ["مفيش دليل سبحي", "no evidence of streptococcal infection"], "nt": "", "n": 21}, {"st": "العلاج", "s": "Treatment of glomerulonephritis includes ______.", "sa": "علاج التهاب الكُبية يشمل ______.", "o": ["discharge home without follow-up", "admission", "no salt restriction at all", "immediate surgery"], "oa": ["الخروج للبيت بدون متابعة", "الحجز في المستشفى", "بدون أي تقليل للملح", "جراحة فورية"], "a": 1, "w": "الكتاب: Treatment — Admission", "x": {"A": "المتابعة مطلوبة، والحالة بتتحجز.", "C": "تقليل الملح جزء أساسي من العلاج.", "D": "الجراحة مش من العلاج."}, "bs": ["أول خطوة في العلاج", "admission"], "nt": "", "n": 22}, {"st": "العلاج", "s": "Which of the following is part of the treatment of glomerulonephritis?", "sa": "أي مما يلي جزء من علاج التهاب الكُبية؟", "o": ["Salt and water restriction", "A high-salt diet", "Forcing fluids", "No restriction of salt or water"], "oa": ["تقليل الملح والماء", "نظام عالي الملح", "إجبار الطفل على شرب سوائل كثيرة", "بدون تقليل للملح أو الماء"], "a": 0, "w": "الكتاب: Salt and water restriction", "x": {"B": "الملح العالي يزوّد التورم والضغط.", "C": "السوائل الزيادة تزوّد التورم.", "D": "التقليل مطلوب في العلاج."}, "bs": ["ملح وماء", "restriction"], "nt": "", "n": 23}, {"st": "العلاج", "s": "Which diuretic is used to manage hypertension in glomerulonephritis?", "sa": "أي مدر بولي بيُستخدم لعلاج ارتفاع الضغط في التهاب الكُبية؟", "o": ["Nifedipine", "Captopril", "Furosemide", "Penicillin"], "oa": ["النيفيديبين", "الكابتوبريل", "الفوروسيميد", "البنسلين"], "a": 2, "w": "الكتاب: diuretics e.g furosemide", "x": {"A": "النيفيديبين حاصر قناة كالسيوم مش مدر.", "B": "الكابتوبريل مثبط ACE مش مدر.", "D": "البنسلين مضاد حيوي."}, "bs": ["المدر", "furosemide"], "nt": "", "n": 24}, {"st": "العلاج", "s": "Which Ca-channel blocker is used in glomerulonephritis?", "sa": "أي حاصر لقنوات الكالسيوم بيُستخدم في التهاب الكُبية؟", "o": ["Captopril", "Furosemide", "Penicillin", "Nifedipine"], "oa": ["الكابتوبريل", "الفوروسيميد", "البنسلين", "النيفيديبين"], "a": 3, "w": "الكتاب: Ca-channel blocker e.g Nefidipine", "x": {"A": "الكابتوبريل مثبط ACE", "B": "الفوروسيميد مدر بولي.", "C": "البنسلين مضاد حيوي."}, "bs": ["حاصر الكالسيوم", "nifedipine"], "nt": "", "n": 25}, {"st": "العلاج", "s": "Which angiotensin converting enzyme inhibitor is used in glomerulonephritis?", "sa": "أي مثبط لإنزيم تحويل الأنجيوتنسين بيُستخدم في التهاب الكُبية؟", "o": ["Nifedipine", "Captopril", "Furosemide", "Penicillin"], "oa": ["النيفيديبين", "الكابتوبريل", "الفوروسيميد", "البنسلين"], "a": 1, "w": "الكتاب: Angiotensin converting enzyme inhibitors e.g. captopril", "x": {"A": "النيفيديبين حاصر قناة كالسيوم.", "C": "الفوروسيميد مدر.", "D": "البنسلين مضاد حيوي."}, "bs": ["مثبط ACE", "captopril"], "nt": "", "n": 26}, {"st": "العلاج", "s": "Antibiotics in glomerulonephritis are given to ______.", "sa": "المضادات الحيوية في التهاب الكُبية بتُعطى عشان ______.", "o": ["eradicate streptococcal infections", "treat renal failure", "lower blood pressure", "reduce edema"], "oa": ["القضاء على العدوى السبحية", "علاج الفشل الكلوي", "تقليل ضغط الدم", "تقليل التورم"], "a": 0, "w": "الكتاب: Antibiotics to eradicate streptococcal infections", "x": {"B": "الفشل الكلوي بيتعالج كت مضاعفة مش بالمضاد الحيوي.", "C": "الضغط بيتظبط بالمدرات وحاصرات الكالسيوم ومثبطات ACE", "D": "التورم بيتظبط بتقليل الملح والماء."}, "bs": ["هدف المضاد الحيوي", "eradicate streptococcal infection"], "nt": "", "n": 27}, {"st": "العلاج", "s": "Penicillin in glomerulonephritis is given for ______.", "sa": "البنسلين في التهاب الكُبية بيتعطى لمدة ______.", "o": ["6–8 weeks", "12 weeks", "10 days", "4 weeks"], "oa": ["6–8 أسابيع", "12 أسبوعًا", "10 أيام", "4 أسابيع"], "a": 2, "w": "الكتاب: penicillin for 10 days", "x": {"A": "6–8 أسابيع مدة رجوع الكُمبلت.", "B": "12 أسبوع مدة صيانة الكورتيزون في النفروز.", "D": "4 أسابيع أقصى مدة جرعة البريدنيزون."}, "bs": ["مدة البنسلين", "10 days"], "nt": "", "n": 28}, {"st": "العلاج", "s": "Treatment of complications of glomerulonephritis includes treatment of ______.", "sa": "علاج مضاعفات التهاب الكُبية يشمل علاج ______.", "o": ["kernicterus", "neonatal jaundice", "hypoglycemia", "renal failure"], "oa": ["الكيرنيكتيروس", "صفرا المواليد", "نقص سكر الدم", "الفشل الكلوي"], "a": 3, "w": "الكتاب: Treatment of complications e.g renal failure", "x": {"A": "الكيرنيكتيروس مضاعفة الصفرا.", "B": "صفرا المواليد موضوع تاني خالص.", "C": "نقص السكر مش من المضاعفات المذكورة."}, "bs": ["مضاعفة بتتعالج", "renal failure"], "nt": "", "n": 29}, {"st": "الفحوصات", "s": "Which of the following is NOT an investigation used in glomerulonephritis?", "sa": "أي مما يلي ليس من الفحوصات المستخدمة في التهاب الكُبية؟", "o": ["Urine analysis", "Lipid profile", "ASO titre", "Serum complement C3"], "oa": ["تحليل البول", "صورة دهون الدم", "عيار ASO", "الكُمبلت C3 في الدم"], "a": 1, "w": "قائمة فحوصات التهاب الكُبية في الكتاب: تحليل بول، وظائف كُلى، C3، ASO و anti-DNAse B، وعينة الكُلى — مفيش صورة دهون.", "x": {"A": "تحليل البول من الفحوصات الأساسية.", "C": "ASO من التحاليل المذكورة.", "D": "C3 من التحاليل المذكورة."}, "bs": ["مش من فحوصات GN", "lipid profile (دي للنفروز)"], "nt": "", "n": 30}]</script>
+<script>
+var DATA=JSON.parse(document.getElementById('data').textContent);
+var KEY='mw-peds-gn-v1', VKEY='mw-en3-verse';
+var S={q:[],i:0,picks:{},stage:0,vi:null,mt:{}};
+var REV={ar:0,bs:0}, SEL={l:null,r:null};
+var ALL=DATA.map(function(_,i){return i});
+function esc(s){return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function load(){try{var r=localStorage.getItem(KEY);if(!r)return;var o=JSON.parse(r);if(o&&o.q&&o.q.length){S=o;S.picks=S.picks||{};S.mt=S.mt||{};S.stage=S.stage||0;if(S.i>S.q.length-1)S.i=S.q.length-1}}catch(e){}}
+function okItem(idx){var q=DATA[idx];
+ if(q.ty==='m'){var st=S.mt[idx];return !!(st&&Object.keys(st.pairs).length===q.pr.length&&st.wrong===0)}
+ var p=S.picks[idx];return !!p&&p==='ABCD'[q.a]}
+function answered(idx){var q=DATA[idx];
+ if(q.ty==='m'){var st=S.mt[idx];return !!(st&&Object.keys(st.pairs).length===q.pr.length)}
+ return !!S.picks[idx]}
+function score(){var c=0;S.q.forEach(function(i){if(okItem(i))c++});return c*2}
+function maxMarks(){return (S.q.length||DATA.length)*2}
+function tone(kind){
+ try{
+  var AC=window.__ac||(window.__ac=new (window.AudioContext||window.webkitAudioContext)());
+  if(AC.state==='suspended')AC.resume();
+  var seq=kind==='ok'?[[523.25,0,.15],[659.25,.1,.15],[783.99,.2,.22]]:[[196,0,.25],[164.81,.14,.28]];
+  seq.forEach(function(p){
+   var o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+p[1];
+   o.type='sine';o.frequency.setValueAtTime(p[0],t);
+   g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(p[2],t+.03);
+   g.gain.exponentialRampToValueAtTime(.0001,t+p[2]+.16);
+   o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+p[2]+.2);
+  });
+ }catch(e){}
+}
+function buzz(k){try{if(navigator.vibrate)navigator.vibrate(k==='ok'?[28]:[60,50,80])}catch(e){}}
+function optHTML(L,txt,q,pick){
+ var corr='ABCD'[q.a],cls='',mk='';
+ if(pick){
+  if(L===corr){cls=' correct';mk='<span class="mk" style="color:#8ce3b7">✓</span>'}
+  else if(L===pick){cls=' wrong';mk='<span class="mk" style="color:#ff9b9b">✕</span>'}
+ }
+ return '<button class="opt'+cls+'" data-l="'+L+'"'+(pick?' disabled':'')+'>'+
+  '<span class="lt">'+L+'</span><span class="ot" dir="ltr">'+esc(txt)+'</span>'+mk+'</button>';
+}
+
+function render(){
+ var app=document.getElementById('app'), total=S.q.length||DATA.length;
+ document.getElementById('pnum').textContent=(S.stage>0?total:(S.i+1))+' / '+total;
+ document.getElementById('scnum').textContent=score();
+ document.getElementById('pfill').style.width=((S.stage>0?1:S.i/total)*100)+'%';
+ if(S.stage===1){app.innerHTML=verseHTML();bindVerse();window.scrollTo(0,0);return}
+ if(S.stage===2){app.innerHTML=doneHTML();bindDone();window.scrollTo(0,0);return}
+ var idx=S.q[S.i],q=DATA[idx];
+ if(q.ty==='m'){matchRender(app,idx,q,total);return}
+ var pick=S.picks[idx]||null;
+ var h='<section class="card"><div class="qhead"><span class="chip set">'+esc(q.st)+'</span><span class="qidx">سؤال '+(S.i+1)+' من '+total+'</span></div>'+
+  '<div class="stem" dir="ltr">'+esc(q.s)+'</div><div class="opts">';
+ q.o.forEach(function(t,i){h+=optHTML('ABCD'[i],t,q,pick)});
+ h+='</div></section>';
+ if(pick){
+  var corr='ABCD'[q.a];
+  if(pick!==corr){
+   h+='<div class="fb bad"><h4>ليه اختيارك «'+pick+'» غلط</h4><p>'+esc(q.x[pick]||'')+'</p></div>';
+   h+='<div class="fb good"><h4>وليه «'+corr+'» هي الصح</h4><p>'+esc(q.w)+'</p></div>';
+  }else{
+   h+='<div class="fb good"><h4>صح</h4><p>'+esc(q.w)+'</p></div>';
+  }
+  if(q.nt)h+='<div class="fb note"><h4>خد بالك</h4><p>'+esc(q.nt)+'</p></div>';
+ }
+ h+=panels(q);
+ h+='<div class="row"><button class="btn back" id="back"'+(S.i===0?' disabled':'')+'>→ رجوع</button><button class="btn primary" id="next">'+(S.i+1>=total?'خلّص وشوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+ if(!pick)h+='<div class="hint">اختار إجابة من الأربعة، وهتعرف على طول ليه هي صح أو غلط.<br>«اشرح وترجم» يفتح الترجمة، و«البصمجة» تفتح بصمة السؤال.</div>';
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('.opt'),function(b){b.onclick=function(){pickOpt(b.getAttribute('data-l'))}});
+ bindCommon(idx);
+}
+function panels(q){
+ var h='<div class="row"><button class="btn'+(REV.ar?' on':'')+'" id="bar">اشرح وترجم</button><button class="btn'+(REV.bs?' on':'')+'" id="bbs">البصمجة</button></div>';
+ if(REV.ar){
+  h+='<div class="panel"><div class="pt">ترجمة السؤال</div><div style="margin-bottom:8px">'+esc(q.sa)+'</div>';
+  if(q.ty==='m'){
+   h+='<div class="pt">ترجمة العمودين</div>';
+   q.pr.forEach(function(p,i){h+='<div class="tr"><b>'+(i+1)+'</b>'+esc(p[2])+' = '+esc(p[3])+'</div>'});
+  }else{
+   h+='<div class="pt">ترجمة الاختيارات</div>';
+   q.o.forEach(function(t,i){h+='<div class="tr"><b>'+'ABCD'[i]+'</b>'+esc(q.oa[i])+'</div>'});
+  }
+  h+='</div>';
+ }
+ if(REV.bs){
+  var ans=q.bs[1], ansTxt=/^[A-D]$/.test(ans)?('الاختيار '+ans):ans;
+  h+='<div class="panel gold"><div class="pt">بصمة السؤال</div><div class="bsline">'+esc(q.bs[0])+' ← <em>'+esc(ansTxt)+'</em></div></div>';
+ }
+ return h;
+}
+function bindCommon(idx){
+ document.getElementById('bar').onclick=function(){REV.ar=REV.ar?0:1;render()};
+ document.getElementById('bbs').onclick=function(){REV.bs=REV.bs?0:1;render()};
+ document.getElementById('back').onclick=function(){if(S.i<=0)return;S.i--;REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0)};
+ document.getElementById('next').onclick=function(){
+  if(!answered(S.q[S.i])){var c=document.querySelector('.card');c.style.transition='transform .12s';c.style.transform='translateX(-4px)';setTimeout(function(){c.style.transform='none'},120);return}
+  if(S.i+1>=S.q.length){S.stage=1;save();render();return}
+  S.i++;REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0);
+ };
+}
+function pickOpt(L){
+ var idx=S.q[S.i];if(S.picks[idx])return;
+ S.picks[idx]=L;save();
+ var ok=L==='ABCD'[DATA[idx].a];tone(ok?'ok':'no');buzz(ok?'ok':'no');
+ render();
+}
+
+function matchRender(app,idx,q,total){
+ var st=S.mt[idx]||(S.mt[idx]={pairs:{},wrong:0});
+ var done=Object.keys(st.pairs).length===q.pr.length;
+ var h='<section class="card"><div class="qhead"><span class="chip set">'+esc(q.st)+'</span><span class="qidx">سؤال '+(S.i+1)+' من '+total+'</span></div>';
+ h+='<div class="mstem">'+esc(q.s)+'<span class="msa">'+esc(q.sa)+'</span></div><div class="mgrid"><div class="mcol">';
+ q.pr.forEach(function(p,i){
+  var m=st.pairs[i]!==undefined;
+  h+='<button class="mitem'+(m?' ok':'')+(SEL.l===i?' sel':'')+'" data-side="l" data-i="'+i+'"'+(m?' disabled':'')+'>'+esc(p[0])+(REV.ar?'<span class="mar">'+esc(p[2])+'</span>':'')+'</button>';
+ });
+ h+='</div><div class="mcol">';
+ q.ord.forEach(function(j){
+  var m=false;for(var k in st.pairs){if(st.pairs[k]===j){m=true;break}}
+  h+='<button class="mitem'+(m?' ok':'')+(SEL.r===j?' sel':'')+'" data-side="r" data-i="'+j+'"'+(m?' disabled':'')+'>'+esc(q.pr[j][1])+(REV.ar?'<span class="mar">'+esc(q.pr[j][3])+'</span>':'')+'</button>';
+ });
+ h+='</div></div><div class="mstat">'+(done?(st.wrong?('خلّصت الخمسة، بس وقعت في '+st.wrong+' غلط'):'الخمسة كلهم صح'):('اتوصّل '+Object.keys(st.pairs).length+' من '+q.pr.length+' · دوس على كلمة من الشمال وبعدها معناها من اليمين'))+'</div>';
+ h+='</section>';
+ if(done){
+  h+=st.wrong?'<div class="fb bad"><h4>السؤال ده محسوب غلط</h4><p>كل غلطة في التوصيل بتلغيه، لأن كل جزء بيتقاس لوحده.</p></div>':'<div class="fb good"><h4>صح</h4><p>'+esc(q.w)+'</p></div>';
+ }
+ h+=panels(q);
+ h+='<div class="row"><button class="btn back" id="back"'+(S.i===0?' disabled':'')+'>→ رجوع</button><button class="btn primary" id="next">'+(S.i+1>=total?'خلّص وشوف النتيجة':'السؤال اللي بعده')+'</button></div>';
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('.mitem'),function(b){
+  b.onclick=function(){
+   var side=b.getAttribute('data-side'),i=parseInt(b.getAttribute('data-i'),10);
+   if(side==='l')SEL.l=(SEL.l===i?null:i);else SEL.r=(SEL.r===i?null:i);
+   if(SEL.l!==null&&SEL.r!==null)checkPair(idx,q);else render();
+  };
+ });
+ bindCommon(idx);
+}
+function checkPair(idx,q){
+ var st=S.mt[idx];
+ if(SEL.l===SEL.r){
+  st.pairs[SEL.l]=SEL.r;SEL={l:null,r:null};tone('ok');buzz('ok');save();render();
+ }else{
+  st.wrong++;tone('no');buzz('no');save();
+  [].forEach.call(document.querySelectorAll('.mitem.sel'),function(b){b.classList.add('bad')});
+  SEL={l:null,r:null};
+  setTimeout(function(){render()},430);
+ }
+}
+function verseHTML(){
+ var v=verseOf();
+ return '<section class="card"><div class="qhead"><span class="chip set">قبل النتيجة</span><span class="qidx">'+S.q.length+' / '+S.q.length+'</span></div>'+
+  '<div class="verse" style="margin-top:2px"><div class="vt">'+esc(v.t)+'</div><div class="vr">'+esc(v.r)+'</div><div class="vs">صدقة على روح بابا حبيبي</div></div>'+
+  '<div class="row"><button class="btn primary" id="vgo">اسمع الآية على روح بابا محمد وائل</button></div>'+
+  '</section>';
+}
+function bindVerse(){
+ var v=verseOf(),btn=document.getElementById('vgo');
+ btn.onclick=function(){playVerse(v,btn);S.stage=2;save();render();window.scrollTo(0,0)};
+}
+function doneHTML(){
+ var total=S.q.length,mk=score(),max=total*2,pct=max?Math.round(mk/max*100):0;
+ var wrong=S.q.filter(function(i){return !okItem(i)});
+ var msg=pct>=90?'ممتاز، إنت جاهز للامتحان.':pct>=75?'كويس جدًا، باقي حاجات صغيرة تراجعها.':pct>=50?'مقبول، راجع الغلط وبعدين أعد.':'محتاج مراجعة، ابدأ بالغلط وبعدين أعد الامتحان.';
+ var h='<section class="card done"><div class="big" dir="ltr">'+mk+'<span> / '+max+'</span></div><p class="dmsg">'+msg+'</p><p class="dsub">'+pct+'% · غلط '+wrong.length+' · كل سؤال درجتين</p>';
+ h+='<div class="row">'+(wrong.length?'<button class="btn" id="onlywrong">افتح الغلط بس ('+wrong.length+')</button>':'')+'<button class="btn primary" id="again">أعد من الأول</button></div>';
+ h+='<a class="home" href="index.html">رجوع للرئيسية</a></section>';
+ return h;
+}
+function bindDone(){
+ var ow=document.getElementById('onlywrong');
+ if(ow)ow.onclick=function(){
+  var w=S.q.filter(function(i){return !okItem(i)});
+  S.q=w;S.i=0;S.stage=0;REV.ar=0;REV.bs=0;SEL={l:null,r:null};S.mt={};
+  S.picks={};save();render();window.scrollTo(0,0);
+ };
+ document.getElementById('again').onclick=function(){
+  S={q:ALL.slice(),i:0,picks:{},stage:0,vi:null,mt:{}};REV.ar=0;REV.bs=0;SEL={l:null,r:null};save();render();window.scrollTo(0,0);
+ };
+}
+
+var VERSES=[
+ {t:'وَقُل رَّبِّ زِدْنِي عِلْمًا',r:'سورة طه: 114',a:['020114']},
+ {t:'يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ',r:'سورة المجادلة: 11',a:['058011']},
+ {t:'هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ',r:'سورة الزمر: 9',a:['039009']},
+ {t:'إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ',r:'سورة فاطر: 28',a:['035028']},
+ {t:'اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ',r:'سورة العلق: 1',a:['096001']},
+ {t:'يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ',r:'سورة البقرة: 153',a:['002153']},
+ {t:'وَبَشِّرِ الصَّابِرِينَ الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ',r:'سورة البقرة: 155-156',a:['002155','002156']},
+ {t:'فَإِنَّ مَعَ الْعُسْرِ يُسْرًا إِنَّ مَعَ الْعُسْرِ يُسْرًا',r:'سورة الشرح: 5-6',a:['094005','094006']},
+ {t:'وَمَن يَصْبِرْ وَيَغْفِرْ إِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ',r:'سورة الشورى: 43',a:['042043']},
+ {t:'إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ',r:'سورة الزمر: 10',a:['039010']},
+ {t:'وَاصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ',r:'سورة هود: 115',a:['011115']},
+ {t:'رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي',r:'سورة طه: 25-26',a:['020025','020026']}
+];
+
+var AYAH='https://everyayah.com/data/Minshawy_Murattal_128kbps/';
+var VAUD=null;
+function nextVerseIndex(){var i=-1;try{i=parseInt(localStorage.getItem(VKEY)||'-1',10)}catch(e){}i=(i+1)%VERSES.length;try{localStorage.setItem(VKEY,String(i))}catch(e){}return i}
+function playVerse(v,btn){
+ btn=btn||document.getElementById('vplay');
+ var list=v.a||[];if(!list.length){if(btn)btn.textContent='مفيش تسجيل للسورة دي';return}
+ try{if(VAUD)VAUD.pause()}catch(e){}
+ var i=0;if(btn){btn.disabled=true;btn.textContent='بيتشغّل…'}
+ function fail(){if(btn){btn.disabled=false;btn.textContent='مش قادر يشغّل الصوت'}}
+ function step(){
+  if(i>=list.length){if(btn){btn.disabled=false;btn.textContent='اسمع الآية على روح بابا محمد وائل'}return}
+  var a=new Audio(AYAH+list[i]+'.mp3');VAUD=a;i++;
+  a.onended=step;a.onerror=fail;
+  var p=a.play();if(p&&p.catch)p.catch(fail);
+ }
+ step();
+}
+
+
+
+function verseOf(){if(S.vi===null||S.vi===undefined){S.vi=nextVerseIndex();save()}return VERSES[S.vi%VERSES.length]}
+load();
+if(!S.q.length)S.q=ALL.slice();
+render();
+
+</script>
+</body>
+</html>

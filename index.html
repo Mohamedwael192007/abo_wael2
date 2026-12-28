@@ -34,7 +34,7 @@
     <a class="brand" href="#" aria-label="MW Nursing Academy">
       <span class="brand-mark">MW</span><span><b>MW Nursing</b><small>ACADEMY</small></span>
     </a>
-    <nav><a href="#subjects">المواد</a><a href="#english">English 3</a><a href="#tools">أدوات المذاكرة</a><a href="#about">عن المنصة</a></nav>
+    <nav><a href="#peds-medicine">طب أطفال</a><a href="#subjects">المواد</a><a href="#tools">أدوات المذاكرة</a><a href="#about">عن المنصة</a></nav>
     <button id="themeToggle" class="icon-btn" aria-label="تغيير المظهر">☼</button>
   </header>
 
@@ -56,71 +56,97 @@
 
 
 
-    <style>.eng-grid{display:grid;grid-template-columns:1fr;gap:14px}@media(min-width:760px){.eng-grid{grid-template-columns:1fr 1fr}}</style>
-    <section class="section" id="english" style="margin:26px 0 44px">
-      <div class="eng-grid">
-        <a class="glass" href="english-3-quiz.html" style="display:flex;align-items:center;gap:16px;padding:22px 20px;border-radius:22px;text-decoration:none;color:inherit;border:1px solid rgba(101,214,196,.45);background:linear-gradient(180deg,rgba(101,214,196,.14),rgba(101,214,196,.03))">
-          <span style="width:58px;height:58px;border-radius:17px;display:grid;place-items:center;background:rgba(101,214,196,.18);color:#65d6c4;font-size:24px;flex:0 0 auto">A</span>
-          <span style="flex:1;min-width:0">
-            <span style="display:block;font-size:10px;letter-spacing:2px;color:#65d6c4;font-weight:700">ENGLISH 3 · 100 Q</span>
-            <b style="display:block;font-size:20px;margin-top:4px">Linking Words & Irregular Verbs</b>
-            <small style="display:block;color:#a7c2b7;font-size:11.5px;margin-top:4px;line-height:1.7">١٠٠ سؤال اختيار من متعدد، تصحيح فوري، شرح وبصمة لكل سؤال، وامتحان عشوائي.</small>
-          </span>
-          <span style="font-size:24px;color:#65d6c4;flex:0 0 auto">←</span>
+    <style>
+      .peds-grid{display:grid;grid-template-columns:1fr;gap:12px}
+      @media(min-width:760px){.peds-grid{grid-template-columns:1fr 1fr}}
+      .peds-card{display:flex;align-items:center;gap:14px;padding:15px 15px;border-radius:20px;text-decoration:none;color:inherit;border:1px solid rgba(140,227,183,.34);background:linear-gradient(180deg,rgba(140,227,183,.12),rgba(140,227,183,.025))}
+      .peds-card:nth-child(even){border-color:rgba(216,189,120,.34);background:linear-gradient(180deg,rgba(216,189,120,.11),rgba(216,189,120,.02))}
+      .peds-card .n{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:rgba(140,227,183,.16);color:#8ce3b7;font-size:14px;font-weight:800;flex:0 0 auto}
+      .peds-card:nth-child(even) .n{background:rgba(216,189,120,.16);color:#e6d29a}
+      .peds-card .t{flex:1;min-width:0}
+      .peds-card .k{display:block;font-size:9.5px;letter-spacing:1.5px;color:#8ce3b7;font-weight:700}
+      .peds-card:nth-child(even) .k{color:#e6d29a}
+      .peds-card b{display:block;font-size:17px;margin-top:3px;line-height:1.35}
+      .peds-card small{display:block;color:#a7c2b7;font-size:11.5px;margin-top:3px;line-height:1.65}
+      .peds-card .g{font-size:20px;color:#8ce3b7;flex:0 0 auto}
+      .peds-card:nth-child(even) .g{color:#e6d29a}
+      body.light .peds-card{border-color:rgba(18,110,80,.24);background:linear-gradient(180deg,rgba(18,110,80,.07),rgba(18,110,80,.02))}
+      body.light .peds-card:nth-child(even){border-color:rgba(160,120,30,.28);background:linear-gradient(180deg,rgba(180,140,50,.10),rgba(180,140,50,.02))}
+      body.light .peds-card .n{background:rgba(18,110,80,.13);color:#0f6b4f}
+      body.light .peds-card:nth-child(even) .n{background:rgba(170,130,40,.18);color:#7d5b12}
+      body.light .peds-card .k{color:#0f6b4f}
+      body.light .peds-card:nth-child(even) .k{color:#7d5b12}
+      body.light .peds-card .g{color:#0f6b4f}
+      body.light .peds-card:nth-child(even) .g{color:#7d5b12}
+      body.light .peds-card small{color:#58766a}
+    </style>
+    <section class="section" id="peds-medicine" style="margin:26px auto 44px">
+      <div class="section-head"><div><span class="eyebrow">PEDIATRIC MEDICINE · 13 LECTURES</span><h2>طب أطفال</h2><p>١٣ محاضرة، كل محاضرة بكويزها — ٣٨٠ سؤال في المجموع. امتحان طب الأطفال ٣٠ ديسمبر.</p></div></div>
+      <div class="peds-grid">
+        <a class="peds-card glass" href="peds-anemia.html">
+          <span class="n">01</span>
+          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Anemia</b><small>الأنيميا: أنواعها وأسبابها وعلاماتها</small></span>
+          <span class="g">←</span>
         </a>
-        <a class="glass" href="english-3-vocab.html" style="display:flex;align-items:center;gap:16px;padding:22px 20px;border-radius:22px;text-decoration:none;color:inherit;border:1px solid rgba(229,193,120,.45);background:linear-gradient(180deg,rgba(229,193,120,.13),rgba(229,193,120,.03))">
-          <span style="width:58px;height:58px;border-radius:17px;display:grid;place-items:center;background:rgba(229,193,120,.16);color:#e5c178;font-size:24px;flex:0 0 auto">B</span>
-          <span style="flex:1;min-width:0">
-            <span style="display:block;font-size:10px;letter-spacing:2px;color:#e5c178;font-weight:700">ENGLISH 3 · 100 Q</span>
-            <b style="display:block;font-size:20px;margin-top:4px">Conversations Vocabulary</b>
-            <small style="display:block;color:#a7c2b7;font-size:11.5px;margin-top:4px;line-height:1.7">١٠٠ سؤال على كلمات Chapter 2، تصحيح فوري، شرح وبصمة لكل كلمة.</small>
-          </span>
-          <span style="font-size:24px;color:#e5c178;flex:0 0 auto">←</span>
+        <a class="peds-card glass" href="peds-thalassemia.html">
+          <span class="n">02</span>
+          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Thalassemia</b><small>الثلاسيميا (أنيميا البحر المتوسط)</small></span>
+          <span class="g">←</span>
         </a>
-        <a class="glass" href="english-3-part1.html" style="display:flex;align-items:center;gap:16px;padding:22px 20px;border-radius:22px;text-decoration:none;color:inherit;border:1px solid rgba(159,182,255,.45);background:linear-gradient(180deg,rgba(159,182,255,.14),rgba(159,182,255,.03))">
-          <span style="width:58px;height:58px;border-radius:17px;display:grid;place-items:center;background:rgba(159,182,255,.18);color:#9fb6ff;font-size:24px;flex:0 0 auto">C</span>
-          <span style="flex:1;min-width:0">
-            <span style="display:block;font-size:10px;letter-spacing:2px;color:#9fb6ff;font-weight:700">ENGLISH 3 · PART 1 · 408 Q</span>
-            <b style="display:block;font-size:20px;margin-top:4px">Test Your Vocabulary · Part 1</b>
-            <small style="display:block;color:#a7c2b7;font-size:11.5px;margin-top:4px;line-height:1.7">٤٠٨ سؤال على الوحدات ٢٤ كلها من البارت الأول: توصيل، فراغات، وصيغ الكلمات، تصحيح فوري وشرح وبصمة.</small>
-          </span>
-          <span style="font-size:24px;color:#9fb6ff;flex:0 0 auto">←</span>
+        <a class="peds-card glass" href="peds-g6pd.html">
+          <span class="n">03</span>
+          <span class="t"><span class="k">PEDIATRIC MEDICINE · 17 Q</span><b>G6PD Deficiency</b><small>نقص إنزيم G6PD وتكسر الدم</small></span>
+          <span class="g">←</span>
         </a>
-        <a class="glass" href="english-3-explain.html" style="display:flex;align-items:center;gap:16px;padding:22px 20px;border-radius:22px;text-decoration:none;color:inherit;border:1px solid rgba(240,167,184,.45);background:linear-gradient(180deg,rgba(240,167,184,.14),rgba(240,167,184,.03))">
-          <span style="width:58px;height:58px;border-radius:17px;display:grid;place-items:center;background:rgba(240,167,184,.18);color:#f0a7b8;font-size:24px;flex:0 0 auto">D</span>
-          <span style="flex:1;min-width:0">
-            <span style="display:block;font-size:10px;letter-spacing:2px;color:#f0a7b8;font-weight:700">ENGLISH 3 · 100 Q · EXPLAINED</span>
-            <b style="display:block;font-size:20px;margin-top:4px">100 Questions · Explained</b>
-            <small style="display:block;color:#a7c2b7;font-size:11.5px;margin-top:4px;line-height:1.7">نفس الـ١٠٠ سؤال بالشرح: ليه اختيارك غلط، وليه الصح صح، ترجمة وبصمة لكل سؤال، وبيحفظ مكانك.</small>
-          </span>
-          <span style="font-size:24px;color:#f0a7b8;flex:0 0 auto">←</span>
+        <a class="peds-card glass" href="peds-hemostasis.html">
+          <span class="n">04</span>
+          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Hemostasis</b><small>تخثر الدم: خطواته وفحوصاته</small></span>
+          <span class="g">←</span>
         </a>
-        <a class="glass" href="english-3-grammar.html" style="display:flex;align-items:center;gap:16px;padding:22px 20px;border-radius:22px;text-decoration:none;color:inherit;border:1px solid rgba(178,160,247,.45);background:linear-gradient(180deg,rgba(178,160,247,.14),rgba(178,160,247,.03))">
-          <span style="width:58px;height:58px;border-radius:17px;display:grid;place-items:center;background:rgba(178,160,247,.18);color:#b2a0f7;font-size:24px;flex:0 0 auto">E</span>
-          <span style="flex:1;min-width:0">
-            <span style="display:block;font-size:10px;letter-spacing:2px;color:#b2a0f7;font-weight:700">ENGLISH 3 · 50 Q · EXPLAINED</span>
-            <b style="display:block;font-size:20px;margin-top:4px">Future Forms &amp; Giving Reasons</b>
-            <small style="display:block;color:#a7c2b7;font-size:11.5px;margin-top:4px;line-height:1.7">٥٠ سؤال في ملف واحد، ٣٠ مستقبل و٢٠ تعليل: ليه اختيارك غلط، وليه الصح صح، ترجمة وبصمة، وزرار رجوع للسؤال اللي قبله، وبيحفظ مكانك.</small>
-          </span>
-          <span style="font-size:24px;color:#b2a0f7;flex:0 0 auto">←</span>
+        <a class="peds-card glass" href="peds-hemophilia.html">
+          <span class="n">05</span>
+          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Hemophilia</b><small>الهيموفيليا (سيولة الدم)</small></span>
+          <span class="g">←</span>
         </a>
-        <a class="glass" href="english-3-mock.html" style="display:flex;align-items:center;gap:16px;padding:22px 20px;border-radius:22px;text-decoration:none;color:inherit;border:1px solid rgba(140,227,183,.45);background:linear-gradient(180deg,rgba(140,227,183,.14),rgba(140,227,183,.03))">
-          <span style="width:58px;height:58px;border-radius:17px;display:grid;place-items:center;background:rgba(140,227,183,.18);color:#8ce3b7;font-size:24px;flex:0 0 auto">F</span>
-          <span style="flex:1;min-width:0">
-            <span style="display:block;font-size:10px;letter-spacing:2px;color:#8ce3b7;font-weight:700">ENGLISH 3 · 40 Q · 80 MARKS</span>
-            <b style="display:block;font-size:20px;margin-top:4px">Mock Exam · 40 Questions</b>
-            <small style="display:block;color:#a7c2b7;font-size:11.5px;margin-top:4px;line-height:1.7">امتحان شامل ٤٠ سؤال من كل المنهج، كل سؤال درجتين والمجموع ٨٠: روابط، أفعال شاذة، مستقبل، تعليل، كلمات المحادثات، ومفردات الكتاب الطبي — مع توصيل وشرح وبصمة لكل سؤال، وبيحفظ مكانك.</small>
-          </span>
-          <span style="font-size:24px;color:#8ce3b7;flex:0 0 auto">←</span>
+        <a class="peds-card glass" href="peds-jaundice.html">
+          <span class="n">06</span>
+          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Neonatal Jaundice</b><small>الصفراء عند المولود</small></span>
+          <span class="g">←</span>
         </a>
-        <a class="glass" href="english-3-words.html" style="display:flex;align-items:center;gap:16px;padding:22px 20px;border-radius:22px;text-decoration:none;color:inherit;border:1px solid rgba(127,216,208,.45);background:linear-gradient(180deg,rgba(127,216,208,.14),rgba(127,216,208,.03))">
-          <span style="width:58px;height:58px;border-radius:17px;display:grid;place-items:center;background:rgba(127,216,208,.18);color:#7fd8d0;font-size:24px;flex:0 0 auto">G</span>
-          <span style="flex:1;min-width:0">
-            <span style="display:block;font-size:10px;letter-spacing:2px;color:#7fd8d0;font-weight:700">ENGLISH 3 · 57 Q · كتاب الكلمات</span>
-            <b style="display:block;font-size:20px;margin-top:4px">Medical Vocabulary · Book Words</b>
-            <small style="display:block;color:#a7c2b7;font-size:11.5px;margin-top:4px;line-height:1.7">كويز على كلمات كتاب Medical Vocabulary صفحة بصفحة: ترابط الكلمات، صيغ الكلمات، التعبيرات الثنائية، الجمع، العكس والبادئات، الصفات، الأزمنة، الأفعال المركبة، المبني للمجهول، النصائح، المعاني المتعددة والأدوات — مع توصيل وشرح وبصمة لكل سؤال، وبيحفظ مكانك.</small>
-          </span>
-          <span style="font-size:24px;color:#7fd8d0;flex:0 0 auto">←</span>
+        <a class="peds-card glass" href="peds-nephrotic.html">
+          <span class="n">07</span>
+          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Nephrotic Syndrome</b><small>المتلازمة الكلائية (الزلال في البول)</small></span>
+          <span class="g">←</span>
+        </a>
+        <a class="peds-card glass" href="peds-gn.html">
+          <span class="n">08</span>
+          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Glomerulonephritis</b><small>التهاب الكبيبات الكلوية</small></span>
+          <span class="g">←</span>
+        </a>
+        <a class="peds-card glass" href="peds-uti.html">
+          <span class="n">09</span>
+          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Urinary Tract Infection</b><small>التهاب المسالك البولية</small></span>
+          <span class="g">←</span>
+        </a>
+        <a class="peds-card glass" href="peds-nosocomial.html">
+          <span class="n">10</span>
+          <span class="t"><span class="k">PEDIATRIC MEDICINE · 33 Q</span><b>Nosocomial Infection</b><small>العدوى المكتسبة داخل المستشفى</small></span>
+          <span class="g">←</span>
+        </a>
+        <a class="peds-card glass" href="peds-cardiology.html">
+          <span class="n">11</span>
+          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Cardiology</b><small>أمراض القلب عند الأطفال</small></span>
+          <span class="g">←</span>
+        </a>
+        <a class="peds-card glass" href="peds-newborn.html">
+          <span class="n">12</span>
+          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Newborn</b><small>رعاية المولود الجديد</small></span>
+          <span class="g">←</span>
+        </a>
+        <a class="peds-card glass" href="peds-resuscitation.html">
+          <span class="n">13</span>
+          <span class="t"><span class="k">PEDIATRIC MEDICINE · 30 Q</span><b>Resuscitation</b><small>إنعاش المولود الجديد</small></span>
+          <span class="g">←</span>
         </a>
       </div>
     </section>
@@ -148,7 +174,7 @@
 
     <section class="cta glass" id="about"><div><span class="eyebrow">LEARN TOGETHER</span><h2>كل خطوة صغيرة<br>بتفرق في رحلتك.</h2><p>منصة تعليمية بسيطة لطلاب التمريض — هنضيف محتواها واحدة واحدة.</p></div><div class="cta-mark">MW<span>✦</span></div></section>
   </main>
-  <footer><span>© 2026 MW Nursing Academy</span><span>Made for nursing students <b>✦</b></span></footer>
+  <footer><span>محمد وائل فؤاد حلمي · 01033567285</span><span>© 2026 MW Nursing Academy · Made for nursing students <b>✦</b></span></footer>
 
   <dialog id="subjectDialog" class="subject-dialog glass">
     <button class="dialog-close" id="dialogClose" aria-label="إغلاق">×</button>
