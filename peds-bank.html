@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071c19">
+<title>بنك أسئلة طب أطفال · محمد وائل فؤاد حلمي</title>
+<meta name="description" content="بنك أسئلة طب أطفال: نيفروتك، التهاب كبيبات، تجلط ونقص صفائح، عدوى مسالك وعدوى مستشفى، مولود جديد وإنعاش. الإجابات من الكتاب بصفحاته.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#071c19;--text:#effaf5;--muted:#a7c2b7;--line:rgba(210,255,235,.14);--glass:rgba(255,255,255,.065);--mint:#8ce3b7;--gold:#d8bd78}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:radial-gradient(ellipse at 80% 0%,#17483a 0,transparent 40%),linear-gradient(160deg,var(--bg),#09251f 55%,#061613);color:var(--text);font-family:'Cairo',system-ui,sans-serif;min-height:100vh;line-height:1.75}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;color:inherit}
+.wrap{width:min(760px,calc(100% - 24px));margin:0 auto;padding-bottom:40px}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(7,28,25,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:8px;flex:1;min-width:0}
+.bmark{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;font-weight:800;font-size:15px;flex:0 0 auto}
+.brand b{display:block;font-size:12.5px;line-height:1.2}
+.brand small{display:block;font-size:9.5px;letter-spacing:1px;color:var(--gold);direction:ltr;text-align:right}
+.iconbtn{border:1px solid var(--line);background:transparent;border-radius:11px;width:38px;height:38px;font-size:17px;display:grid;place-items:center;flex:0 0 auto}
+h1{font-size:clamp(19px,5vw,25px);margin:16px 0 6px;font-weight:800;letter-spacing:-.4px}
+.lead{color:var(--muted);font-size:12.5px;margin:0 0 14px}
+.qnav{position:sticky;top:58px;z-index:12;background:rgba(7,28,25,.97);border:1px solid var(--line);border-radius:14px;padding:9px 11px;margin:12px 0 10px}
+.qnrow{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:var(--muted)}
+.qnrow .qn b{color:var(--text);font-size:14px}
+.qbar{height:6px;background:rgba(255,255,255,.1);border-radius:9px;overflow:hidden;margin-top:8px}
+.qbar i{display:block;height:100%;background:linear-gradient(90deg,#69c99c,#9cebc0);border-radius:9px;transition:width .25s}
+.qjump{display:flex;gap:6px;margin-top:8px;align-items:center}
+.qjump input{flex:1;min-width:0;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 10px;font-size:12px;text-align:center}
+.jbtn{border:1px solid var(--line);background:transparent;color:var(--text);border-radius:10px;padding:8px 12px;font-size:12px;font-weight:700}
+.jbtn.go{background:rgba(140,227,183,.18);color:var(--mint);border-color:rgba(140,227,183,.45)}
+.jbtn:disabled{opacity:.35}
+.resume{border:1px dashed rgba(216,189,120,.5);background:rgba(216,189,120,.08);border-radius:12px;padding:9px 11px;font-size:11.5px;color:#f3e7c4;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.resume button{border:1px solid rgba(216,189,120,.5);background:transparent;color:var(--gold);border-radius:9px;padding:5px 9px;font-size:11px}
+.qcard{background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:14px}
+.trbtn{display:block;width:100%;border:1px solid rgba(216,189,120,.5);background:rgba(216,189,120,.12);color:var(--gold);border-radius:12px;padding:11px;font-size:12.5px;font-weight:800;margin-bottom:12px}
+.trbtn.on{background:rgba(216,189,120,.22)}
+.qtext{direction:ltr;text-align:left;font-size:14px;font-weight:600;line-height:1.6}
+.qar{font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.75;unicode-bidi:plaintext;text-align:right}
+.hid{display:none!important}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{display:flex;gap:9px;align-items:flex-start;width:100%;text-align:left;border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:12px;padding:10px 11px;font-size:12.5px;line-height:1.5}
+.opt .k{flex:0 0 21px;height:21px;border-radius:7px;display:grid;place-items:center;background:rgba(255,255,255,.09);font-weight:800;font-size:10.5px;color:var(--muted)}
+.opt .ot{flex:1;min-width:0;direction:ltr;text-align:left}
+.opt .oa{display:block;direction:rtl;text-align:right;font-size:11.5px;color:var(--muted);margin-top:3px;unicode-bidi:plaintext}
+.opt.right{border-color:rgba(140,227,183,.6);background:rgba(140,227,183,.14)}
+.opt.right .k{background:var(--mint);color:#06231a}
+.opt.wrong{border-color:rgba(255,150,150,.6);background:rgba(255,120,120,.13)}
+.opt:disabled{opacity:1}
+.opts.tf{grid-template-columns:1fr 1fr}
+.opt.tfo{justify-content:center;font-weight:800;font-size:14px;padding:14px 10px}
+.opt.tfo .k{flex:0 0 22px}
+.fb{display:none;margin-top:12px;border-radius:12px;padding:10px 12px;font-size:12.5px}
+.fb.show{display:block}
+.fb.ok{background:rgba(140,227,183,.14);border:1px solid rgba(140,227,183,.35)}
+.fb.no{background:rgba(255,120,120,.13);border:1px solid rgba(255,150,150,.35)}
+.fb b{font-size:13px}
+.fb .bsma{display:block;margin-top:8px;padding:8px 11px;border-radius:10px;background:rgba(216,189,120,.15);border:1px solid rgba(216,189,120,.45);color:#f0dca6;font-size:12px;line-height:1.8;font-weight:700;direction:rtl;text-align:right}
+.bsma .bk{color:#d8bd78}
+.bsma .bsx{display:block;unicode-bidi:plaintext;text-align:start;color:#eaf6ef;font-weight:700;margin-top:2px}
+.ref{display:block;font-size:11px;color:var(--gold);margin-top:4px}
+.fb .why1,.fb .why2{display:block;margin-top:8px;font-size:12px;line-height:1.85;padding:8px 10px;border-radius:9px}
+.fb .why1{background:rgba(140,227,183,.1);border-right:3px solid rgba(140,227,183,.6);color:#dff5ea}
+.fb .why2{background:rgba(255,150,150,.1);border-right:3px solid rgba(255,150,150,.6);color:#ffe4e4}
+.fb .why1 b,.fb .why2 b{display:block;font-size:10px;letter-spacing:.5px;margin-bottom:3px;opacity:.85}
+.trnote{font-size:10.5px;color:var(--muted);margin-top:6px}
+.navrow{display:flex;gap:8px;margin-top:18px}
+.btn{flex:1;border:1px solid var(--line);background:transparent;border-radius:13px;padding:11px;font-size:12.5px;font-weight:700;text-align:center}
+.btn.primary{background:linear-gradient(120deg,#9cebc0,#69c99c);color:#09271e;border:0}
+.btn:disabled{opacity:.4}
+.qrow{display:flex;gap:8px;margin-top:10px}
+.qrow .btn{font-size:11.5px;padding:9px}
+.qtype{display:inline-block;margin-top:7px;font-size:10px;letter-spacing:.5px;color:#0a2b20;background:rgba(140,227,183,.85);border-radius:7px;padding:2px 8px;font-weight:800}
+.qtext.mt{font-size:13px}
+.rbig{font-size:40px;font-weight:800;color:var(--mint);text-align:center;line-height:1.2}
+.rsub{text-align:center;font-size:12px;color:var(--muted);margin-bottom:8px}
+.rsec{font-size:10.5px;letter-spacing:1px;color:var(--gold);font-weight:800;margin:10px 0 6px}
+.nrow{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:11px;padding:9px 11px;margin-bottom:7px}
+.nrow .en{direction:ltr;text-align:left;font-size:11.5px;color:var(--muted);line-height:1.5}
+.nrow .ty{font-size:9.5px;letter-spacing:.5px;color:#0a2b20;background:rgba(140,227,183,.8);border-radius:6px;padding:1px 7px;display:inline-block;margin-bottom:5px;font-weight:800}
+.arlbl{font-size:9.5px;letter-spacing:1px;color:var(--gold);margin-top:5px}
+.ansl{direction:ltr;text-align:left;font-size:12.5px;line-height:1.5}
+.verse{margin-top:14px;border:1px solid rgba(216,189,120,.4);background:linear-gradient(160deg,rgba(216,189,120,.14),rgba(255,255,255,.03));border-radius:16px;padding:18px 16px;text-align:center}
+.verse .vt{font-size:18px;font-weight:700;color:#f3e7c4;line-height:1.95}
+.verse .vr{font-size:11px;color:var(--gold);margin-top:8px}
+.verse .vs{font-size:11px;color:var(--muted);margin-top:6px}
+.verse .vplay{display:inline-block;margin-top:12px;padding:9px 16px;border-radius:11px;border:1px solid rgba(216,189,120,.55);background:rgba(216,189,120,.12);color:#f0dca6;font-size:12px;font-weight:800;font-family:inherit;cursor:pointer}
+.verse .vplay:disabled{opacity:.65}
+.conf{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
+.conf i{position:absolute;top:-14px;width:7px;height:12px;border-radius:2px;opacity:.95;animation-name:cfall;animation-timing-function:linear;animation-fill-mode:forwards}
+@keyframes cfall{0%{transform:translateY(-20px) rotate(0)}100%{transform:translateY(105vh) rotate(520deg);opacity:.15}}
+.foot{text-align:center;font-size:10px;color:var(--muted);margin:26px 0 10px;line-height:1.9}
+
+/* شريط الترتيب: بالترتيب / عشوائي */
+.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:10px 11px;margin:0 0 12px}
+.modebar .mlbl{flex:0 0 auto;font-size:11.5px;color:var(--muted);font-weight:700}
+.mseg{display:flex;gap:7px;flex:1 1 190px;min-width:0}
+.modebtn{flex:1 1 0;min-width:0;min-height:44px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:11px;padding:8px 10px;font-size:12.5px;font-weight:800;color:var(--muted);line-height:1.25}
+.modebtn.on{background:rgba(140,227,183,.18);border-color:rgba(140,227,183,.55);color:var(--mint)}
+.mnew{flex:1 1 100%;min-height:44px;border:1px dashed rgba(216,189,120,.55);background:rgba(216,189,120,.1);color:var(--gold);border-radius:11px;padding:8px 12px;font-size:12px;font-weight:800}
+.mnew.hid{display:none!important}
+.bsma .mk,.bslink .mk{background:rgba(140,227,183,.22);color:#c8f7e2;border-radius:4px;padding:0 2px;font-weight:800;box-shadow:inset 0 -2px 0 rgba(140,227,183,.85)}
+.bslink{display:block;margin-top:6px;font-size:10.5px;color:#d8bd78;font-weight:700;line-height:1.75}
+.opt .mk{background:rgba(140,227,183,.3);color:#fff;border-radius:4px;padding:0 2px;font-weight:800;box-shadow:inset 0 -2px 0 rgba(140,227,183,.95)}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="iconbtn" href="index.html" aria-label="الرئيسية">⌂</a>
+  <button class="iconbtn" id="bk" aria-label="رجوع">‹</button>
+  <div class="brand"><span class="bmark">MW</span><span><b>محمد وائل فؤاد حلمي</b><small>01033567285</small></span></div>
+</header>
+
+<main class="wrap">
+  <h1 id="ttl">بنك أسئلة طب أطفال</h1>
+  <p class="lead" id="sub">73 سؤال · 53 اختيار من متعدد · 20 صح/غلط · الإجابات من الكتاب بصفحاته</p>
+  <div class="modebar" id="modebar">
+    <span class="mlbl">ترتيب الأسئلة</span>
+    <div class="mseg">
+      <button class="modebtn on" id="mOrd" type="button" aria-pressed="true">بالترتيب</button>
+      <button class="modebtn" id="mRnd" type="button" aria-pressed="false">عشوائي</button>
+    </div>
+    <button class="mnew hid" id="mNew" type="button">ترتيب عشوائي جديد</button>
+  </div>
+  <div id="box"></div>
+</main>
+
+<div class="foot">محمد وائل فؤاد حلمي · 01033567285<br>بنك أسئلة طب أطفال · كل إجابة مكتوب جنبها صفحة الكتاب</div>
+
+<script>
+var ITEMS = [{"k":"m","sec":"Nephrotic syndrome","secar":"النيفروتك","q":"Which of the following is a characteristic feature of nephrotic syndrome?","qa":"أنهي من دول خاصية مميزة للـ nephrotic syndrome؟","o":["Hematuria","Heavy proteinuria","Hypoglycemia","Hypertension"],"oa":["دم في البول","بروتين كتير في البول","نقص سكر الدم","ارتفاع ضغط الدم"],"a":1,"w":"الكتاب بيحط 4 خصائص للنيفروتك: بروتين كتير في البول، نقص الألبومين، ورم معمم، وارتفاع الدهون. فأول خاصية هي البروتين الزيادة.","on":["الدم في البول دي علامة الـ glomerulonephritis مش النيفروتك","","نقص السكر ملوش علاقة بالنيفروتك","الضغط العالي علامة الـ GN مش النيفروتك"],"bs":["Heavy proteinuria","أول وأهم خاصية في تعريف nephrotic syndrome"],"p":24},{"k":"m","sec":"Nephrotic syndrome","secar":"النيفروتك","q":"Hypoalbuminemia in nephrotic syndrome is defined as serum albumin level:","qa":"الـ hypoalbuminemia في النيفروتك بتتعرف إن ألبومين الدم:","o":["Less than 2.5 g/dl","More than 4 g/dl","More than 5 g/dl","Less than 4 g/dl"],"oa":["أقل من 2.5 جم/دسل","أكتر من 4 جم/دسل","أكتر من 5 جم/دسل","أقل من 4 جم/دسل"],"a":0,"w":"الكتاب بيقول hypoalbuminemia يعني ألبومين الدم أقل من 2.5 جم/دسل.","on":["","أكتر من 4 مش نقص أصلاً","أكتر من 5 ده عكس المطلوب","أقل من 4 واسعة؛ الحد اللي الكتاب بيحدده 2.5"],"bs":["< 2.5 g/dl","تعريف الـ hypoalbuminemia"],"p":24},{"k":"m","sec":"Nephrotic syndrome","secar":"النيفروتك","q":"What is the main cause of proteinuria in nephrotic syndrome?","qa":"إيه السبب الأساسي للبروتين في البول في النيفروتك؟","o":["Decreased blood glucose","Increased permeability of the glomerular capillary wall","Increased intestinal absorption","Decreased urine production"],"oa":["نقص سكر الدم","زيادة نفاذية جدار الشعيرات الدموية في الكبيبة","زيادة الامتصاص من الأمعاء","قلة إنتاج البول"],"a":1,"w":"زيادة نفاذية جدار الشعيرات الدموية في الكبيبة بتخلي البروتين يسرب في البول بكميات كبيرة.","on":["السكر مش له علاقة بنفاذية الكلية","","الامتصاص من الأمعاء مش سبب للبروتين في البول","قلة البول نتيجة مش سبب"],"bs":["Permeability ↑","سبب البروتين في البول"],"p":24},{"k":"m","sec":"Nephrotic syndrome","secar":"النيفروتك","q":"Which type represents about 90% of nephrotic syndrome cases?","qa":"أنهي نوع بيمثل حوالي 90% من حالات النيفروتك؟","o":["Congenital","Secondary","Idiopathic","Infectious"],"oa":["خلقي (congenital)","ثانوي (secondary)","مجول السبب (idiopathic)","ميكروبي (infectious)"],"a":2,"w":"الكتاب بيقسم النيفروتك لـ idiopathic وده 90%، وsecondary، وcongenital.","on":["الكونجينيتال نادرة جداً","الثانوي مش 90%","","الميكروبي مش تصنيف في الكتاب"],"bs":["Idiopathic","90% من حالات النيفروتك"],"p":25},{"k":"m","sec":"Nephrotic syndrome","secar":"النيفروتك","q":"The most common organism causing infection in children with nephrotic syndrome is:","qa":"أشهر ميكروب بيسبب عدوى في الأطفال اللي عندهم نيفروتك:","o":["Pneumococcus","E. coli","Salmonella","Staphylococcus aureus"],"oa":["المكور الرئوي (pneumococcus)","الإيكولاي","السالمونيلا","الستاف أوريوس"],"a":0,"w":"فقدان المناعة في البول (immunoglobulin وproperdin factor B) بيخلي أشهر عدوى هي الالتهاب الرئوي والبرتوني والسيبتسيميا، وأشهر ميكروب هو الـ pneumococcus.","on":["","الإيكولاي مش الأشهر في النيفروتك","السالمونيلا مش المذكورة","الستاف مش المذكور كالأشهر"],"bs":["Pneumococcus","أشهر ميكروب في عدوى النيفروتك"],"p":26},{"k":"m","sec":"Nephrotic syndrome","secar":"النيفروتك","q":"Which of the following drugs is used as the initial treatment for nephrotic syndrome?","qa":"أنهي دواء بيستخدم كأول علاج للنيفروتك؟","o":["Insulin","Prednisone","Antibiotics","Antihistamines"],"oa":["إنسولين","بريدنيزون","مضادات حيوية","مضادات هيستامين"],"a":1,"w":"العلاج الأساسي steroids: prednisone 60 مجم/م²/يوم لحد الـ remission، وبعدها كل يومين لمدة 12 أسبوع.","on":["الإنسولين للسكر مش للنيفروتك","","المضاد الحيوي لعلاج العدوى المصاحبة مش العلاج الأساسي","مضادات الهيستامين ملها علاقة"],"bs":["Prednisone","أول علاج للنيفروتك"],"p":26},{"k":"m","sec":"Nephrotic syndrome","secar":"النيفروتك","q":"Which of the following findings is commonly associated with nephrotic syndrome?","qa":"أنهي من النتائج دي عادة مرتبطة بالنيفروتك؟","o":["Generalized edema","Severe dehydration","Hypoalbuminemia absent","Decreased blood lipids"],"oa":["ورم معمم في الجسم","جفاف شديد","نقص الألبومين غايب","نقص دهون الدم"],"a":0,"w":"من الخصائص الأربعة: ورم معمم، ممكن يبدأ حوالين العين أو القدمين أو يكون معمم على الجسم كله.","on":["","النيفروتك بيسبب احتباس سوائل مش جفاف","النقص موجود مش غايب","الدهون بترتفع مش بتقل"],"bs":["Generalized oedema","الورم المعمم"],"p":24},{"k":"m","sec":"Nephrotic syndrome","secar":"النيفروتك","q":"Heavy proteinuria in nephrotic syndrome is indicated by a spot urine protein-to-creatinine ratio exceeding:","qa":"البروتين الشديد في النيفروتك بيتحدد لما نسبة البروتين/الكرياتينين في بول عشوائي تزيد عن:","o":["0.5","1.0","2.0","3.0"],"oa":["0.5","1.0","2.0","3.0"],"a":2,"w":"الكتاب بيقول نسبة البروتين للكرياتينين في بول عشوائي أكبر من 2.0 = بروتين شديد في البول.","on":["0.5 قليل جداً","1.0 لسه أقل من الحد","","3.0 أكبر من الحد؛ الكتاب بيحدد 2.0"],"bs":["Ratio > 2.0","بروتين عشوائي/كرياتينين"],"p":24},{"k":"m","sec":"Nephrotic syndrome","secar":"النيفروتك","q":"Which hormone stimulates water reabsorption in the collecting duct in nephrotic syndrome?","qa":"أنهي هرمون بيحفز إعادة امتصاص المية في الـ collecting duct في النيفروتك؟","o":["Insulin","ADH","Thyroxine","Growth hormone"],"oa":["الإنسولين","الهرمون المضاد للإدرار (ADH)","الثيروكسين","هرمون النمو"],"a":1,"w":"قلة حجم الدم بتزود إفراز ADH، والـ ADH بيزود إعادة امتصاص المية في الـ collecting duct.","on":["الإنسولين للسكر","","الثيروكسين مش له دور هنا","هرمون النمو مش مذكور"],"bs":["ADH","المسؤول عن امتصاص المية في collecting duct"],"p":25},{"k":"m","sec":"Nephrotic syndrome","secar":"النيفروتك","q":"Which of the following investigations is important for assessing protein loss in nephrotic syndrome?","qa":"أنهي فحص مهم لتقييم فقدان البروتين في النيفروتك؟","o":["Urine analysis","ECG","Chest X-ray","Blood glucose test"],"oa":["تحليل البول","رسم قلب (ECG)","أشعة صدر","تحليل سكر الدم"],"a":0,"w":"من الفحوصات: تحليل البول (تجميع 24 ساعة) وقياس البروتين المفقود في البول.","on":["","الإيكج للقلب","الأشعة مش لقياس فقدان البروتين","سكر الدم ملوش علاقة"],"bs":["Urine analysis","لتقييم فقدان البروتين"],"p":25},{"k":"m","sec":"Nephrotic syndrome","secar":"النيفروتك","q":"A child with nephrotic syndrome develops a serious complication due to hypercoagulability. Which of the following is an example?","qa":"طفل عنده نيفروتك جاله مضاعفة خطيرة بسبب زيادة التجلط. أنهي مثال على كده؟","o":["Renal vein thrombosis","Hypoglycemia","Anemia","Asthma"],"oa":["تجلط الوريد الكلوي","نقص سكر الدم","أنيميا","ربو"],"a":0,"w":"من مضاعفات النيفروتك: التجلط وزيادة القابلية للتجلط، وأشهر مثال هو تجلط الوريد الكلوي.","on":["","نقص السكر مش من المضاعفات","الأنيميا مش المضاعفة المذكورة هنا","الربو ملوش علاقة"],"bs":["Renal vein thrombosis","مثال على التجلط"],"p":26},{"k":"m","sec":"Nephrotic syndrome","secar":"النيفروتك","q":"Which of the following measures is included in the supportive management of nephrotic syndrome?","qa":"أنهي إجراء داخل في العلاج الداعم للنيفروتك؟","o":["High-salt diet","Salt and fluid restriction","Increased fluid intake","Avoiding all medications"],"oa":["أكل ملح كتير","تقليل الملح والسوائل","زيادة شرب السوائل","منع كل الأدوية"],"a":1,"w":"العلاج الداعم: تقليل الملح والسوائل، مدرات، ألبومين بدون ملح، وعلاج أي عدوى موجودة.","on":["ملح عالي ده عكس المطلوب","","زيادة السوائل غلط مع الورم","منع كل الأدوية كلام غلط؛ في steroids ودعم"],"bs":["Salt + fluid restriction","دعم النيفروتك"],"p":26},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"Which of the following best describes glomerulonephritis pathologically?","qa":"أنهي وصف يوصف الـ glomerulonephritis باثولوجياً (حسب علم الأمراض)؟","o":["Inflammation of the urinary bladder","Inflammation of the renal tubules","Inflammation of the renal pelvis","Inflammation of the glomeruli"],"oa":["التهاب في المثانة","التهاب في أنابيب الكلية","التهاب في حوض الكلية","التهاب في الكبيبات"],"a":3,"w":"تعريف الـ glomerulonephritis باثولوجياً: التهاب في الكبيبات (glomeruli).","on":["المثانة مش كبيبات","الأنابيب مش كبيبات","حوض الكلية مش كبيبات",""],"bs":["Inflammation of glomeruli","تعريف الـ GN"],"p":27},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"What is the most common cause of post-streptococcal glomerulonephritis?","qa":"أشهر سبب للـ post-streptococcal glomerulonephritis؟","o":["Fungal skin infection","Viral respiratory infection","Group A beta-hemolytic streptococcal infection","Group B streptococcal infection"],"oa":["عدوى فطرية في الجلد","عدوى فيروسية في الجهاز التنفسي","عدوى بـ Group A beta-hemolytic streptococcus","عدوى بـ Group B streptococcus"],"a":2,"w":"أشهر سبب هو post-streptococcal GN بعد التهاب حلق أو جلد بـ Group A beta-hemolytic streptococci.","on":["الفطري مش الأشهر","الفيروسي مش هو السبب","","Group B مش هو السبب"],"bs":["Group A strep","سبب PSGN"],"p":27},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"Which combination represents the clinical triad of glomerulonephritis?","qa":"أنهي مجموعة بتمثل الترياد الكلينيكي للـ glomerulonephritis؟","o":["Oliguria, edema, and fever","Edema, anemia, and dehydration","Hematuria, hypertension, and azotemia","Proteinuria, fever, and vomiting"],"oa":["قلة البول، ورم، وحمى","ورم، أنيميا، وجفاف","دم في البول، ارتفاع ضغط، وazotemia","بروتين في البول، حمى، وقيء"],"a":2,"w":"الترياد الكلينيكي للـ GN: دم في البول + ارتفاع ضغط + azotemia.","on":["الحمى والبوليوريا مش من الترياد","الأنيميا والجفاف مش الترياد","","البروتين والحمى مش الترياد"],"bs":["Hematuria + HTN + azotemia","ترياد الـ GN"],"p":27},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"Which urinary finding is particularly suggestive of glomerular involvement?","qa":"أنهي نتيجة في البول بتدل بشكل خاص على إصابة الكبيبات؟","o":["Red blood cell casts","Ketones in urine","Glucose in urine","Bilirubin in urine"],"oa":["أسطوانات من كريات حمرا (RBC casts)","كيتونات في البول","جلوكوز في البول","بيليروبين في البول"],"a":0,"w":"تحليل البول بيبين دم وRBC casts وبروتين. الـ RBC casts دليل إن المشكلة في الكبيبات.","on":["","الكيتونات مش دليل على الكبيبات","الجلكوز مش دليل","البيليروبين مش دليل"],"bs":["RBC casts","دليل إصابة الكبيبات"],"p":27},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"Which serum complement finding is commonly associated with post-streptococcal glomerulonephritis?","qa":"أنهي نتيجة للـ C3 في الدم عادة مرتبطة بالـ post-streptococcal glomerulonephritis؟","o":["High serum C3 level","Normal serum C3 in all cases","High serum calcium level","Low serum C3 level"],"oa":["C3 عالي","C3 طبيعي في كل الحالات","كالسيوم عالي في الدم","C3 منخفض"],"a":3,"w":"الـ C3 بيبقى منخفض في الـ post-streptococcal GN، وبيرجع طبيعي في 6-8 أسابيع.","on":["بيبقى منخفض مش عالي","مش طبيعي في كل الحالات","الكالسيوم ملوش علاقة",""],"bs":["C3 low","في الـ PSGN"],"p":28},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"Which laboratory tests are used to assess renal function in a patient with glomerulonephritis?","qa":"أنهي تحاليل بتستخدم لتقييم وظائف الكلى في مريض عنده glomerulonephritis؟","o":["Serum creatinine and BUN","Hemoglobin and platelet count","Serum sodium and potassium only","Serum albumin and bilirubin"],"oa":["الكرياتينين والـ BUN","الهيموجلوبين وعدد الصفايح","الصوديوم والبوتاسيوم بس","الألبومين والبيليروبين"],"a":0,"w":"وظائف الكلى في الـ GN: serum creatinine و BUN.","on":["","الهيموجلوبين والصفايح مش وظائف كلى","الصوديوم والبوتاسيوم لوحدهم مش كفاية","الألبومين والبيليروبين مش وظائف كلى"],"bs":["Creatinine + BUN","وظائف الكلى"],"p":28},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"A patient with glomerulonephritis develops severe hypertension. Which medication is listed as a calcium-channel blocker for its management?","qa":"مريض عنده glomerulonephritis جاله ضغط عالي شديد. أنهي دواء مذكور كـ calcium-channel blocker لعلاجه؟","o":["Furosemide","Penicillin","Nifedipine","Captopril"],"oa":["فوروسيميد","بنسلين","نيفيديبين","كابتوبريل"],"a":2,"w":"علاج الضغط في الـ GN: مدرات زي furosemide، Ca-channel blocker زي nifedipine، وACE inhibitor زي captopril.","on":["الفوروسيميد مدر مش Ca blocker","البنسلين مضاد حيوي","","الكابتوبريل ACE inhibitor مش Ca blocker"],"bs":["Nifedipine","Ca-channel blocker"],"p":28},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"What is the recommended duration of penicillin therapy to eradicate streptococcal infection according to the provided content?","qa":"المدة الموصى بيها لعلاج البنسلين للقضاء على عدوى الـ streptococcus حسب المحتوى؟","o":["5 days","7 days","10 days","14 days"],"oa":["5 أيام","7 أيام","10 أيام","14 يوم"],"a":2,"w":"الكتاب بيقول penicillin لمدة 10 أيام للقضاء على الـ streptococcal infection.","on":["5 أيام قليلة","7 أيام قليلة","","14 يوم أكتر من المذكور"],"bs":["10 days","مدة البنسلين"],"p":28},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"A child is diagnosed with glomerulonephritis. Which of the following clinical findings is characteristic of this condition?","qa":"طفل اتشخص glomerulonephritis. أنهي نتيجة كلينيكية مميزة للحالة؟","o":["Hematuria, hypertension, and azotemia","Polyuria, hypotension, and dehydration","Dysuria, fever, and abdominal pain","Proteinuria, hypoglycemia, and anemia"],"oa":["دم في البول، ضغط عالي، وazotemia","بوليوريا، هبوط ضغط، وجفاف","ديزوريا، حمى، وألم بطن","بروتين في البول، نقص سكر، وأنيميا"],"a":0,"w":"نفس الترياد الكلينيكي: دم في البول + ارتفاع ضغط + azotemia.","on":["","البوليوريا وهبوط الضغط عكس الصورة","الديزوريا والحمى صورة عدوى مسالك","البروتين ونقص السكر مش الصورة المميزة"],"bs":["Hematuria + HTN + azotemia","نفس الترياد"],"p":27},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"A child develops glomerulonephritis following a throat infection. Which organism is most likely responsible?","qa":"طفل جاله glomerulonephritis بعد التهاب في الحلق. أنهي ميكروب هو الأرجح؟","o":["Group B beta-hemolytic streptococci","Group A beta-hemolytic streptococci","Staphylococcus aureus","Escherichia coli"],"oa":["Group B beta-hemolytic streptococci","Group A beta-hemolytic streptococci","ستاف أوريوس","إيكولاي"],"a":1,"w":"بعد التهاب الحلق السبب هو Group A beta-hemolytic streptococci.","on":["Group B مش هو","","الستاف مش هو","الإيكولاي مش هو"],"bs":["Group A","بعد التهاب الحلق"],"p":27},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"Which of the following findings is commonly observed in a child with glomerulonephritis?","qa":"أنهي نتيجة عادة بتلاحظ في طفل عنده glomerulonephritis؟","o":["Increased urine output","Severe dehydration","Reduced urine output","Persistent polyuria"],"oa":["زيادة إخراج البول","جفاف شديد","قلة إخراج البول","بوليوريا مستمرة"],"a":2,"w":"من الصورة الكلينيكية: oliguria يعني قلة إخراج البول.","on":["زيادة البول عكس الصورة","الجفاف الشديد مش المذكور","","البوليوريا المستمرة عكس الأوليجوريا"],"bs":["Oliguria","قلة البول"],"p":27},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"Which of the following complications may develop in a child with glomerulonephritis?","qa":"أنهي مضاعفات ممكن تحصل لطفل عنده glomerulonephritis؟","o":["Bronchial asthma","Encephalopathy","Appendicitis","Otitis media"],"oa":["ربو شعبي","اعتلال دماغي (encephalopathy)","التهاب زائدة","التهاب أذن وسطى"],"a":1,"w":"من مضاعفات الـ GN: هبوط القلب، اعتلال دماغي (encephalopathy)، وفشل كلوي.","on":["الربو مش من المضاعفات","","الزائدة مش من المضاعفات","التهاب الأذن مش من المضاعفات"],"bs":["Encephalopathy","من المضاعفات"],"p":27},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"A nurse reviews the laboratory results of a child with suspected glomerulonephritis. Which finding supports the diagnosis?","qa":"ممرضة بتراجع تحاليل طفل مشتبه فيه glomerulonephritis. أنهي نتيجة بتدعم التشخيص؟","o":["Increased serum C3 level","Normal urine analysis","Absence of red blood cells in urine","Presence of proteinuria and RBC casts"],"oa":["C3 عالي","تحليل بول طبيعي","غياب كريات حمرا في البول","وجود بروتين في البول وRBC casts"],"a":3,"w":"تحليل البول بيدّي بروتين وRBC casts، والـ C3 منخفض. دي اللي بتدعم التشخيص.","on":["C3 عالي غلط؛ هو منخفض","تحليل طبيعي مش بيدعم التشخيص","غياب الدم في البول عكس المرض",""],"bs":["Proteinuria + RBC casts","يدعم التشخيص"],"p":27},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"Which investigation is used to detect previous streptococcal infection in a child with glomerulonephritis?","qa":"أنهي فحص بيستخدم لكشف عدوى streptococcus سابقة في طفل عنده glomerulonephritis؟","o":["Anti-streptolysin O (ASO) titre","Serum creatinine","Blood urea nitrogen (BUN)","Serum complement C3"],"oa":["ASO titre","الكرياتينين","BUN","C3"],"a":0,"w":"الـ ASO titre (مع anti-hyaluronidase وanti-DNase B) بيدل على عدوى streptococcus سابقة.","on":["","الكرياتينين لوظائف الكلى مش للعدوى السابقة","BUN وظائف كلى","C3 بيتناقص في المرض مش دليل عدوى سابقة"],"bs":["ASO titre","دليل عدوى strep سابقة"],"p":28},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"A child with glomerulonephritis requires medication to control hypertension. Which of the following medications is an angiotensin-converting enzyme inhibitor?","qa":"طفل عنده glomerulonephritis محتاج دواء يتحكم في الضغط. أنهي دواء ACE inhibitor؟","o":["Furosemide","Nifedipine","Captopril","Penicillin"],"oa":["فوروسيميد","نيفيديبين","كابتوبريل","بنسلين"],"a":2,"w":"الـ captopril هو الـ ACE inhibitor المذكور في الكتاب.","on":["فوروسيميد مدر","نيفيديبين Ca blocker","","البنسلين مضاد حيوي"],"bs":["Captopril","ACE inhibitor"],"p":28},{"k":"m","sec":"Glomerulonephritis","secar":"التهاب الكبيبات","q":"A child is diagnosed with post-streptococcal glomerulonephritis. Which of the following nursing and medical management measures is appropriate?","qa":"طفل اتشخص post-streptococcal glomerulonephritis. أنهي إجراء تمريضي وعلاجي مناسب؟","o":["Encourage unrestricted fluid intake.","Restrict salt and water intake.","Increase dietary salt intake.","Discontinue antibiotic therapy after 3 days."],"oa":["تشجيع شرب سوائل بلا حدود","تقليل الملح والمية","زيادة الملح في الأكل","وقف المضاد الحيوي بعد 3 أيام"],"a":1,"w":"العلاج: دخول المستشفى، تقليل الملح والمية، تحكم في الضغط، مضاد حيوي 10 أيام، وعلاج المضاعفات.","on":["السوائل المفتوحة غلط مع الورم والضغط","","زيادة الملح غلط","وقف المضاد بعد 3 أيام غلط؛ الكتاب بيقول 10 أيام"],"bs":["Salt + water restriction","علاج الـ GN"],"p":28},{"k":"m","sec":"Hemostasis / ITP","secar":"التجلط ونقص الصفائح","q":"Which of the following represents the three main components of hemostasis?","qa":"أنهي مجموعة بتمثل المكونات الثلاثة الأساسية للـ hemostasis؟","o":["Red blood cells, white blood cells, and plasma","Blood vessels, platelets, and coagulation factors","Hemoglobin, platelets, and lymphocytes","Blood vessels, red blood cells, and antibodies"],"oa":["كريات حمرا، كريات بيضا، وبلازما","أوعية دموية، صفايح، وعوامل تجلط","هيموجلوبين، صفايح، وليمفاويات","أوعية دموية، كريات حمرا، وأجسام مضادة"],"a":1,"w":"الـ hemostasis بيعتمد على 3 عوامل: الأوعية الدموية، الصفايح، وميكانيزم التجلط (13 عامل).","on":["الكريات مش من الثلاثة","","الهيموجلوبين والليمفاويات مش من الثلاثة","الأجسام المضادة مش من الثلاثة"],"bs":["3 factors","الأوعية + الصفايح + عوامل التجلط"],"p":12},{"k":"m","sec":"Hemostasis / ITP","secar":"التجلط ونقص الصفائح","q":"Idiopathic Thrombocytopenic Purpura (ITP) is primarily caused by:","qa":"الـ ITP سببه الأساسي:","o":["Increased production of platelets","Deficiency of coagulation factors","Immune-mediated destruction of platelets","Increased production of red blood cells"],"oa":["زيادة إنتاج الصفايح","نقص عوامل التجلط","تدمير الصفايح بواسطة المناعة","زيادة إنتاج كريات الدم الحمرا"],"a":2,"w":"الـ ITP اضطراب مناعي: تدمير الصفايح الطرفية بالأجسام المضادة، وعادة بعد عدوى فيروسية بأسبوعين.","on":["الإنتاج بيقل مش بيزيد","عوامل التجلط مش ناقصة","","الكريات الحمرا ملها علاقة"],"bs":["Autoimmune","تدمير الصفايح بالأجسام المضادة"],"p":13},{"k":"m","sec":"Hemostasis / ITP","secar":"التجلط ونقص الصفائح","q":"Which of the following laboratory findings is characteristic of ITP?","qa":"أنهي نتيجة معملية مميزة للـ ITP؟","o":["Platelet count above 450,000/mm³","Platelet count below 150,000/mm³","Increased red blood cell count","Increased hemoglobin concentration"],"oa":["الصفايح أكتر من 450,000/مم³","الصفايح أقل من 150,000/مم³","زيادة عدد كريات الدم الحمرا","زيادة تركيز الهيموجلوبين"],"a":1,"w":"الـ thrombocytopenia في الـ ITP: الصفايح أقل من 150,000/مم³، وفي الحالات الشديدة أقل من 50,000.","on":["450,000 ده الحد الأعلى الطبيعي مش ITP","","عدد الكريات الحمرا مش هو التشخيص","الهيموجلوبين مش هو"],"bs":["< 150,000/mm³","تعريف نقص الصفايح"],"p":13},{"k":"m","sec":"Hemostasis / ITP","secar":"التجلط ونقص الصفائح","q":"Which of the following is a common clinical manifestation of ITP in children?","qa":"أنهي عرض كلينيكي شائع للـ ITP في الأطفال؟","o":["Generalized lymphadenopathy","Severe splenomegaly in all cases","Petechiae, purpura, and bleeding gums","Persistent hypertension"],"oa":["تضخم ليمفاوي معمم","تضخم طحال شديد في كل الحالات","حبرات ونزيف تحت الجلد ونزيف اللثة","ارتفاع ضغط مستمر"],"a":2,"w":"الصورة الكلينيكية: حبرات ونزيف تحت الجلد في أي مكان، ورعاف ونزيف اللثة، مع حالة عامة كويسة.","on":["الكتاب بيقول no lymphadenopathy","الطحال ممكن يكون بالكاد محسوس مش ضخم في كل الحالات","","الضغط مش من الصورة"],"bs":["Petechiae + purpura","صورة الـ ITP"],"p":13},{"k":"m","sec":"Hemostasis / ITP","secar":"التجلط ونقص الصفائح","q":"Which of the following is the most important diagnostic investigation for ITP according to the provided lecture material?","qa":"أهم فحص تشخيصي للـ ITP حسب المحاضرة؟","o":["Bone marrow examination showing increased megakaryocytes","Chest X-ray","Urinalysis","Hemoglobin electrophoresis"],"oa":["فحص نخاع العظم اللي بيبين زيادة الـ megakaryocytes","أشعة صدر","تحليل بول","فصل كهربي للهيموجلوبين"],"a":0,"w":"الكتاب بيقول فحص نخاع العظم هو أهم فحص تشخيصي، وبيّن زيادة الـ megakaryocytes.","on":["","الأشعة مش التشخيص","تحليل البول مش هو الأساسي هنا","الفصل الكهربي للهيموجلوبين للأنيميا المنجلية والثلاسيميا"],"bs":["Bone marrow","أهم فحص تشخيصي"],"p":14},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Which of the following organisms is a common cause of pyelonephritis?","qa":"أنهي ميكروب شائع كسبب للـ pyelonephritis؟","o":["E. coli","Rotavirus","Candida albicans only","Klebsiella only"],"oa":["إيكولاي","روتا فيروس","كانديدا ألبيكانس بس","كليبسيلا بس"],"a":0,"w":"أشهر ميكروبات الـ pyelonephritis: الإيكولاي والستاف والإنتروكوكس.","on":["","الروتا فيروس مش سبب pyelonephritis","الكانديدا في المرضى المناعيين أو اللي عندهم أدوات مش الأشهر","الكليبسيلا مش هو الأشهر المذكور"],"bs":["E. coli","أشهر سبب للـ pyelonephritis"],"p":29},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Which of the following conditions is classified as an upper urinary tract infection?","qa":"أنهي حالة بتتصنف كعدوى مسالك بولية علوية؟","o":["Cystitis","Urethritis","Pyelonephritis","Gastroenteritis"],"oa":["التهاب المثانة","التهاب الإحليل","التهاب حوض الكلية (pyelonephritis)","نزلة معوية"],"a":2,"w":"التصنيف: الـ upper UTI هي pyelonephritis، والـ lower UTI هي cystitis وurethritis.","on":["Cystitis سفلية مش علوية","Urethritis سفلية","","النزلة المعوية مش عدوى مسالك"],"bs":["Pyelonephritis","العدوى العلوية"],"p":29},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"A child with urinary frequency, urgency, and dysuria most likely has:","qa":"طفل عنده تكرار بول وحاجة ملحة وديزوريا، الأرجح عنده:","o":["Upper UTI","Lower UTI","Pneumonia","Bacteremia"],"oa":["عدوى مسالك علوية","عدوى مسالك سفلية","التهاب رئوي","تجرثم دم"],"a":1,"w":"تكرار البول والحاجة الملحة والديزوريا = صورة الـ lower UTI.","on":["الـ upper بتبقى حمى وألم في الجنب","","الالتهاب الرئوي ملوش علاقة","الباكتريميا مضاعفة مش الصورة"],"bs":["Lower UTI","frequency + urgency + dysuria"],"p":29},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Which investigation is used to identify the causative organism and determine the suitable antibiotic?","qa":"أنهي فحص بيتحدد بيه الميكروب المسبب والمضاد المناسب؟","o":["CBC","Renal ultrasound","Urine culture and sensitivity","DMSA scan"],"oa":["صورة دم كاملة (CBC)","أشعة كلى","مزرعة بول وحساسية","مسح DMSA"],"a":2,"w":"مزرعة البول والحساسية بتحدد الميكروب والمضاد المناسب.","on":["صورة الدم مش بتحدد الميكروب","الأشعة بتشوف التكوين مش الميكروب","","الـ DMSA بتشوف الندبات مش الميكروب"],"bs":["Culture & sensitivity","لتحديد الميكروب"],"p":30},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Which antibiotic may be replaced by cefotaxime in patients with impaired kidney function due to its nephrotoxicity?","qa":"أنهي مضاد حيوي ممكن يتبدل بـ cefotaxime في مريض وظائف كليته متأثرة بسبب سميته للكلى؟","o":["Gentamicin","Cefotaxime","Penicillin","Amoxicillin"],"oa":["جنتاميسين","سيفوتاكسيم","بنسلين","أموكسيسيلين"],"a":0,"w":"الكتاب: الجنتاميسين nephrotoxic، فبيتبدل بـ cefotaxime لو وظائف الكلى متأثرة.","on":["","السيفوتاكسيم هو البديل مش اللي بيتشال","البنسلين مش المذكور هنا","الأموكسيسيلين مش المذكور"],"bs":["Gentamicin","سام للكلى"],"p":30},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Nosocomial infections are usually considered infections occurring:","qa":"العدوى المكتسبة من المستشفى بتعتبر عادة بتحصل:","o":["Before hospital admission","Within the first hour of admission","More than 48 hours after admission","Only after discharge"],"oa":["قبل الدخول للمستشفى","في أول ساعة من الدخول","بعد أكتر من 48 ساعة من الدخول","بعد الخروج بس"],"a":2,"w":"العدوى اللي بتحصل بعد أكتر من 48 ساعة من الدخول بتعتبر nosocomial.","on":["قبل الدخول دي community-acquired","ساعة واحدة قليلة","","بعد الخروج مش من الدخول"],"bs":["48 hours","حد العدوى المكتسبة"],"p":31},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Infection transmitted from another person to a hospitalized patient is called:","qa":"العدوى اللي بتنتقل من شخص تاني لمريض في المستشفى اسمها:","o":["Endogenous infection","Cross infection","Environmental infection","Local infection"],"oa":["عدوى داخلية المنشأ (endogenous)","عدوى متقاطعة (cross)","عدوى بيئية (environmental)","عدوى موضعية"],"a":1,"w":"الـ cross infection جاية من شخص تاني، والـ endogenous من فلورا المريض نفسه، والـ environmental من جسم ملوث.","on":["الـ endogenous من فلورا المريض نفسه","","الـ environmental من أجسام ملوثة","العدوى الموضعية مش تصنيف هنا"],"bs":["Cross infection","من شخص تاني"],"p":32},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Which patient is at increased risk of developing a nosocomial infection?","qa":"أنهي مريض أكتر عرضة للعدوى المكتسبة من المستشفى؟","o":["A healthy adult","A patient with normal immunity","A patient receiving immunosuppressive therapy","A patient without underlying disease"],"oa":["شخص بالغ سليم","مريض مناعته طبيعية","مريض بيتاخد أدوية مثبطة للمناعة","مريض بدون مرض كامن"],"a":2,"w":"من عوامل حساسية المريض: السن، حالة المناعة، الأمراض الكامنة، والتدخلات التشخيصية والعلاجية.","on":["الكبير السليم أقل خطورة","المناعة الطبيعية مش عامل خطر","","مريض بدون مرض كامن أقل خطورة"],"bs":["Immunosuppression","أعلى خطر"],"p":32},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Approximately what percentage of nosocomial urinary tract infections are associated with indwelling catheters according to the lecture?","qa":"تقريباً كام في المية من عدوى المسالك البولية المكتسبة في المستشفى مرتبطة بالقسطرة حسب المحاضرة؟","o":["20%","40%","60%","80%"],"oa":["20%","40%","60%","80%"],"a":3,"w":"الكتاب: 80% من عدوى المسالك البولية المكتسبة في المستشفى مرتبطة بالقسطرة.","on":["20% قليلة","40% قليلة","60% قليلة",""],"bs":["80%","مع القسطرة"],"p":33},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Which of the following is an important measure for preventing nosocomial infections?","qa":"أنهي إجراء مهم لمنع العدوى المكتسبة من المستشفى؟","o":["Frequent patient transfer","Inadequate hand washing","Proper hand hygiene","Unnecessary catheterization"],"oa":["نقل المريض بشكل متكرر","غسل يدين غير كافي","نظافة اليدين بشكل صحيح","قسطرة من غير داعي"],"a":2,"w":"الوقاية: غسل اليدين والجوانتي، aseptic practice، عزل، وتعقيم وتطهير.","on":["نقل المريض كتير عامل خطر مش وقاية","غسل اليدين الناقص عامل خطر","","القسطرة من غير داعي عامل خطر"],"bs":["Hand hygiene","أهم وقاية"],"p":35},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Which of the following organisms may cause UTI in an instrumented or immunocompromised patient?","qa":"أنهي ميكروب ممكن يسبب UTI في مريض عنده أدوات أو مناعته ضعيفة؟","o":["Rotavirus","Pseudomonas","Streptococcus pneumoniae only","Influenza virus"],"oa":["روتا فيروس","سيدوموناس","المكور الرئوي بس","فيروس الإنفلونزا"],"a":1,"w":"المريض اللي عنده أدوات أو مناعته ضعيفة ممكن ياخد pseudomonas وcandida وstaphylococci.","on":["الروتا مش من دول","","المكور الرئوي مش المذكور هنا","الإنفلونزا فيروس مش له علاقة"],"bs":["Pseudomonas","في المرضى بأدوات أو مناعة ضعيفة"],"p":29},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Which of the following is a typical manifestation of pyelonephritis?","qa":"أنهي مظهر نموذجي للـ pyelonephritis؟","o":["Dysuria only","Urinary urgency","Fever and flank pain","Increased appetite"],"oa":["ديزوريا بس","حاجة ملحة للبول","حمى وألم في الجنب","زيادة الشهية"],"a":2,"w":"الـ upper UTI (pyelonephritis) بتجي بحمى وتعب وألم في الجنب (flank pain).","on":["الديزوريا لوحدها صورة lower","الحاجة الملحة صورة lower","","زيادة الشهية مش من الصورة"],"bs":["Fever + flank pain","صورة pyelonephritis"],"p":29},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Which of the following is a method of urine sample collection?","qa":"أنهي طريقة من طرق جمع عينة البول؟","o":["Chest aspiration","Suprapubic aspiration","Gastric lavage","Sputum collection"],"oa":["سحب من الصدر","سحب فوق العانة (suprapubic aspiration)","غسيل معدة","جمع بصاق"],"a":1,"w":"طرق جمع البول: قسطرة، سحب فوق العانة، midstream clean catch، وكيس البول.","on":["السحب من الصدر مش لجمع البول","","غسيل المعدة مش جمع بول","البصاق مش بول"],"bs":["Suprapubic aspiration","طريقة جمع بول"],"p":30},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"A hospitalized child develops a new infection caused by microorganisms normally present in his own body. This type of infection is classified as:","qa":"طفل في المستشفى جاله عدوى جديدة بميكروبات موجودة طبيعي في جسمه. النوع ده بيتصنف:","o":["Cross infection","Environmental infection","Endogenous infection","Community-acquired infection"],"oa":["عدوى متقاطعة","عدوى بيئية","عدوى داخلية المنشأ (endogenous)","عدوى مكتسبة من المجتمع"],"a":2,"w":"العدوى من فلورا المريض نفسه = endogenous infection.","on":["الـ cross من شخص تاني","الـ environmental من جسم ملوث","","المكتسبة من المجتمع مش جوه المستشفى"],"bs":["Endogenous","من فلورا المريض"],"p":32},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"The usual duration of treatment for upper UTI according to the lecture is:","qa":"المدة المعتادة لعلاج الـ upper UTI حسب المحاضرة:","o":["2–3 days","5–7 days","10–14 days","One month"],"oa":["2-3 أيام","5-7 أيام","10-14 يوم","شهر"],"a":2,"w":"الكتاب: علاج الـ upper UTI من 10 لـ 14 يوم.","on":["2-3 أيام قليلة","5-7 أيام قليلة","","شهر أكتر من المذكور"],"bs":["10-14 days","علاج upper UTI"],"p":30},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"An infection caused by the patient's own normal flora is called:","qa":"العدوى اللي سببها الفلورا الطبيعية بتاعة المريض نفسه اسمها:","o":["Cross infection","Environmental infection","Endogenous infection","Community infection"],"oa":["عدوى متقاطعة","عدوى بيئية","عدوى داخلية المنشأ (endogenous)","عدوى مجتمعية"],"a":2,"w":"نفس التعريف: العدوى اللي سببها فلورا المريض الطبيعية = endogenous.","on":["الـ cross من شخص تاني","الـ environmental من جسم ملوث","","المجتمعية مش هي"],"bs":["Endogenous","نفس التعريف"],"p":32},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Which environmental factor increases the risk of nosocomial infections?","qa":"أنهي عامل بيئي بيزود خطر العدوى المكتسبة من المستشفى؟","o":["Adequate spacing between beds","Crowding within hospitals","Proper hand hygiene","Appropriate sterilization"],"oa":["تباعد كافي بين الأسرّة","الزحمة جوه المستشفيات","نظافة اليدين بشكل صحيح","التعقيم المناسب"],"a":1,"w":"من العوامل البيئية: الزحمة جوه المستشفى، النقل المتكرر للمرضى، وتركيز المرضى الحساسين في مكان واحد.","on":["التباعد الكافي بيقلل الخطر","","غسل اليدين وقاية","التعقيم المناسب وقاية"],"bs":["Crowding","عامل بيئي"],"p":32},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Which of the following is a common causative organism of nosocomial gastroenteritis in children?","qa":"أنهي ميكروب شائع كسبب للنزلة المعوية المكتسبة في المستشفى عند الأطفال؟","o":["E. coli only","Rotavirus","Staphylococcus only","Pseudomonas only"],"oa":["إيكولاي بس","روتا فيروس","ستاف بس","سيدوموناس بس"],"a":1,"w":"الكتاب: أشهر عدوى معوية مكتسبة في المستشفى عند الأطفال هي الروتا فيروس.","on":["الإيكولاي مش الأشهر المذكور","","الستاف مش المذكور","السيدوموناس مش المذكور"],"bs":["Rotavirus","أشهر عدوى معوية في الأطفال"],"p":34},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"A patient develops purulent discharge around a surgical wound. This finding suggests:","qa":"مريض عنده إفرازات صديدية حوالين جرح عملية. ده بيدل على:","o":["Surgical site infection","Urinary tract infection","Cystitis","Meningitis"],"oa":["عدوى موضع العملية","عدوى مسالك بولية","التهاب مثانة","التهاب سحايا"],"a":0,"w":"تعريف عدوى موضع العملية: إفرازات صديدية حول الجرح أو التهاب نسيج ضام منتشر منه خلال شهر بعد العملية.","on":["","عدوى المسالك صورة بول","التهاب المثانة صورة بول","التهاب السحايا صورة عصبية"],"bs":["Purulent discharge","surgical site infection"],"p":33},{"k":"m","sec":"UTI & nosocomial","secar":"عدوى المسالك وعدوى المستشفى","q":"Which factor increases the risk of nosocomial bacteremia related to an intravenous catheter?","qa":"أنهي عامل بيزود خطر تجرثم الدم المكتسب في المستشفى والمتعلق بالقسطرة الوريدية؟","o":["Short catheterization period","Proper aseptic technique","Length of catheterization","Early catheter removal"],"oa":["مدة قسطرة قصيرة","أسلوب تعقيم سليم","طول مدة القسطرة","خلع القسطرة بدري"],"a":2,"w":"عوامل الخطر للـ bacteremia: طول مدة القسطرة، مستوى التعقيم عند التركيب، والعناية المستمرة بالقسطرة.","on":["مدة قصيرة بتقلل الخطر","التعقيم الجيد بيقلل الخطر","","الخلع المبكر بيقلل الخطر"],"bs":["Length of catheter","خطر التجرثم"],"p":34},{"k":"t","sec":"The newborn","secar":"المولود الجديد","q":"A newborn is defined as a baby whose age is less than two months.","qa":"المولود الجديد بيتعرف إنه بيبي عمره أقل من شهرين.","a":1,"w":"الكتاب بيقول: المولود الجديد عمره أقل من شهر واحد (one month) مش شهرين.","bs":["Newborn < 1 month","أقل من شهر"],"p":48},{"k":"t","sec":"The newborn","secar":"المولود الجديد","q":"A full-term newborn has a gestational age between 37 and 42 weeks.","qa":"المولود التام (full term) عمره الجنيني بين 37 و42 أسبوع.","a":0,"w":"الكتاب: full term من 37 لـ 42 أسبوع. الجملة صح.","bs":["Full term 37-42 wk","بين 37 و42"],"p":48},{"k":"t","sec":"The newborn","secar":"المولود الجديد","q":"A preterm newborn is born at a gestational age of 37 weeks or more.","qa":"المولود المبتسر (preterm) بيتولد في عمر جنيني 37 أسبوع أو أكتر.","a":1,"w":"الكتاب: preterm أقل من 37 أسبوع (أقل مش أكتر). فالجملة غلط.","bs":["Preterm < 37 wk","أقل من 37"],"p":48},{"k":"t","sec":"The newborn","secar":"المولود الجديد","q":"A post-term newborn has a gestational age of more than 42 weeks.","qa":"المولود بعد الميعاد (post-term) عمره الجنيني أكتر من 42 أسبوع.","a":0,"w":"الكتاب: post-term أكتر من 42 أسبوع. الجملة صح.","bs":["Post-term > 42 wk","أكتر من 42"],"p":48},{"k":"t","sec":"The newborn","secar":"المولود الجديد","q":"Normal birth weight ranges from 2.5 to 4 kg.","qa":"الوزن الطبيعي عند الولادة من 2.5 لـ 4 كجم.","a":0,"w":"الكتاب: normal birth weight من 2.5 لـ 4 كجم. الجملة صح.","bs":["Normal 2.5-4 kg","من 2.5 لـ 4"],"p":48},{"k":"t","sec":"The newborn","secar":"المولود الجديد","q":"Low birth weight is defined as a birth weight of less than 1.5 kg.","qa":"الوزن المنخفض عند الولادة بيتعرف إنه أقل من 1.5 كجم.","a":1,"w":"الكتاب: low birth weight أقل من 2.5 كجم، والـ 1.5 دي تعريف الـ very low. فالجملة غلط.","bs":["LBW < 2.5 kg","مش 1.5"],"p":48},{"k":"t","sec":"The newborn","secar":"المولود الجديد","q":"Very low birth weight is defined as a birth weight of less than 2.5 kg.","qa":"الوزن المنخفض جداً عند الولادة بيتعرف إنه أقل من 2.5 كجم.","a":1,"w":"الكتاب: very low birth weight أقل من 1.5 كجم، والـ 2.5 دي تعريف الـ low. الجملة غلط.","bs":["VLBW < 1.5 kg","مش 2.5"],"p":48},{"k":"t","sec":"The newborn","secar":"المولود الجديد","q":"Appropriate for gestational age (AGA) means that the newborn's weight is below the 10th centile.","qa":"المناسب لعمره الجنيني (AGA) معناه إن وزن المولود أقل من المئين العاشر.","a":1,"w":"الكتاب: AGA وزنه بين المئين العاشر والتسعين. اللي أقل من العاشر ده SGA. الجملة غلط.","bs":["AGA 10th-90th","بين 10 و90"],"p":48},{"k":"t","sec":"The newborn","secar":"المولود الجديد","q":"Small for gestational age (SGA) refers to newborns whose birth weight is below the 10th centile.","qa":"الصغير بالنسبة لعمره الجنيني (SGA) هو المولود اللي وزنه أقل من المئين العاشر.","a":0,"w":"الكتاب: SGA وزنه أقل من المئين العاشر. الجملة صح.","bs":["SGA < 10th","أقل من 10"],"p":48},{"k":"t","sec":"The newborn","secar":"المولود الجديد","q":"Large for gestational age (LGA) refers to newborns whose birth weight is above the 90th centile.","qa":"الكبير بالنسبة لعمره الجنيني (LGA) هو المولود اللي وزنه أكتر من المئين التسعين.","a":0,"w":"الكتاب: LGA وزنه أكتر من المئين التسعين، وعادة أمهاتهم عندهم سكر. الجملة صح.","bs":["LGA > 90th","أكتر من 90"],"p":48},{"k":"t","sec":"Resuscitation","secar":"إنعاش المولود","q":"Most newborn babies are vigorous, and only about 10% require some assistance.","qa":"أغلب المواليد نشيطين، وحوالي 10% بس محتاجين شوية مساعدة.","a":0,"w":"الكتاب: أغلب المواليد vigorous، و10% بس محتاجين مساعدة، و1% محتاجين إنعاش كبير. الجملة صح.","bs":["10% some help","1% major"],"p":49},{"k":"t","sec":"Resuscitation","secar":"إنعاش المولود","q":"Approximately 10% of newborns require major resuscitative measures such as intubation and chest compressions.","qa":"تقريباً 10% من المواليد محتاجين إجراءات إنعاش كبيرة زي التنبيب وضغط الصدر.","a":1,"w":"الكتاب: 1% بس هما اللي محتاجين إنعاش كبير (تنبيب، ضغط صدر، أدوية)، والـ 10% محتاجين مساعدة بسيطة. غلط.","bs":["1% major","مش 10%"],"p":49},{"k":"t","sec":"Resuscitation","secar":"إنعاش المولود","q":"In the fetus, alveoli are filled with lung fluid, and gas exchange depends on the placenta.","qa":"في الجنين، الحويصلات الهوائية مليانة سائل رئوي، وتبادل الغازات بيعتمد على المشيمة.","a":0,"w":"الكتاب: في الجنين الحويصلات مليانة سائل، والجنين بيعتمد على المشيمة في تبادل الغازات. صح.","bs":["Placenta = gas exchange","قبل الولادة"],"p":49},{"k":"t","sec":"Resuscitation","secar":"إنعاش المولود","q":"After delivery, pulmonary arterioles constrict and pulmonary blood flow decreases.","qa":"بعد الولادة، الشرايين الرئوية الصغيرة بتتضيق وتدفق الدم للرئة بيقل.","a":1,"w":"الكتاب: بعد الولادة الشرايين الرئوية بتتوسع (dilate) وتدفق الدم للرئة بيزيد. الجملة عكس ده، فغلط.","bs":["Dilate + flow up","عكس الجملة"],"p":49},{"k":"t","sec":"Resuscitation","secar":"إنعاش المولود","q":"Delaying resuscitation makes the procedure easier and prevents brain damage.","qa":"تأخير الإنعاش بيخلي العملية أسهل ويمنع تلف المخ.","a":1,"w":"الكتاب: نتايج تأخير الإنعاش إنه بيبقى أصعب وتلف المخ ممكن يحصل. فالجملة غلط تماماً.","bs":["Delay = harder","تأخير = تلف"],"p":50},{"k":"t","sec":"Resuscitation","secar":"إنعاش المولود","q":"During airway clearance, suction should be performed in the nose before the mouth.","qa":"أثناء تنظيف مجرى الهواء، الشفط بيتعمل في الأنف قبل الفم.","a":1,"w":"الكتاب بيقول: اسحب من الفم الأول وبعدين الأنف (M قبل N). فالجملة غلط.","bs":["M before N","الفم قبل الأنف"],"p":52},{"k":"t","sec":"Resuscitation","secar":"إنعاش المولود","q":"If a newborn is apneic or has a heart rate below 100 beats per minute, positive-pressure ventilation should be provided.","qa":"لو المولود عنده انقطاع نفس أو نبض أقل من 100 في الدقيقة، لازم ندي تهوية بضغط موجب.","a":0,"w":"الكتاب: لو apneic أو النبض أقل من 100، ادي positive-pressure ventilation. صح.","bs":["Apnea / HR<100","PPV"],"p":52},{"k":"t","sec":"Resuscitation","secar":"إنعاش المولود","q":"A newborn who is breathing, has a heart rate above 100 beats per minute, but is cyanotic does not require supplemental oxygen.","qa":"المولود اللي بيتنفس ونبضه فوق 100 بس عنده ازرقاق مش محتاج أكسجين إضافي.","a":1,"w":"الكتاب: لو بيتنفس والنبض فوق 100 بس فيه cyanosis، لازم ندي أكسجين إضافي بماسك أو أنبوبة. غلط.","bs":["Cyanotic + HR>100","أكسجين إضافي"],"p":52},{"k":"t","sec":"Resuscitation","secar":"إنعاش المولود","q":"If the heart rate remains below 60 beats per minute despite adequate ventilation for 30 seconds, chest compressions should be started while continuing ventilation.","qa":"لو النبض فضل أقل من 60 في الدقيقة رغم تهوية كافية لمدة 30 ثانية، نبدأ ضغط الصدر مع استمرار التهوية.","a":0,"w":"الكتاب: النبض أقل من 60 رغم تهوية كافية 30 ثانية = ابدأ ضغط الصدر مع استمرار التهوية. صح.","bs":["HR<60 after 30s","compressions"],"p":52},{"k":"t","sec":"Resuscitation","secar":"إنعاش المولود","q":"Epinephrine is administered if the heart rate remains below 60 beats per minute despite adequate ventilation and chest compressions.","qa":"الأدرينالين بيتعطى لو النبض فضل أقل من 60 في الدقيقة رغم التهوية الكافية وضغط الصدر.","a":0,"w":"الكتاب: النبض أقل من 60 رغم التهوية وضغط الصدر = ادي epinephrine مع استمرار التهوية والضغط. صح.","bs":["HR<60 + CPR","Epinephrine"],"p":52}];
+var VERSES=[
+ {t:'وَقُل رَّبِّ زِدْنِي عِلْمًا',r:'سورة طه: 114',a:['020114']},
+ {t:'يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ',r:'سورة المجادلة: 11',a:['058011']},
+ {t:'هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ',r:'سورة الزمر: 9',a:['039009']},
+ {t:'إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ',r:'سورة فاطر: 28',a:['035028']},
+ {t:'يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ',r:'سورة البقرة: 153',a:['002153']},
+ {t:'وَبَشِّرِ الصَّابِرِينَ الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ',r:'سورة البقرة: 155-156',a:['002155','002156']},
+ {t:'فَإِنَّ مَعَ الْعُسْرِ يُسْرًا إِنَّ مَعَ الْعُسْرِ يُسْرًا',r:'سورة الشرح: 5-6',a:['094005','094006']},
+ {t:'وَمَن يَصْبِرْ وَيَغْفِرْ إِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ',r:'سورة الشورى: 43',a:['042043']},
+ {t:'إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ',r:'سورة الزمر: 10',a:['039010']},
+ {t:'وَاصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ',r:'سورة هود: 115',a:['011115']},
+ {t:'رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي',r:'سورة طه: 25-26',a:['020025','020026']},
+ {t:'إِنَّ اللَّهَ مَعَ الَّذِينَ اتَّقَوا وَّالَّذِينَ هُم مُّحْسِنُونَ',r:'سورة النحل: 128',a:['016128']}
+];
+function esc(s){return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+var AC=null, VKEY='peds-verse';
+function nextVerse(){var i=0;try{i=parseInt(localStorage.getItem(VKEY)||'-1',10)}catch(e){} i=(i+1)%VERSES.length; try{localStorage.setItem(VKEY,String(i))}catch(e){} return VERSES[i]}
+var AYAH_BASE='https://everyayah.com/data/Minshawy_Murattal_128kbps/';
+var VAUD=null;
+function stopVerse(){try{if(VAUD){VAUD.pause();VAUD=null}}catch(e){}}
+function playVerse(v){
+ var btn=document.getElementById('vplay'); if(!btn) return;
+ var list=v.a||[]; if(!list.length){btn.textContent='مفيش تسجيل للآية دي';return}
+ stopVerse(); var i=0; btn.disabled=true; btn.textContent='بيتشغّل…';
+ function fail(){btn.disabled=false;btn.textContent='مش قادر يشغّل الصوت'}
+ function step(){
+  if(i>=list.length){btn.disabled=false;btn.textContent='\u25b8 اسمع الآية تاني';return}
+  var a=new Audio(AYAH_BASE+list[i]+'.mp3'); VAUD=a; i++;
+  a.onended=step; a.onerror=fail;
+  var p=a.play(); if(p&&p.catch) p.catch(fail);
+ }
+ step();
+}
+function buzz(kind){try{if(navigator.vibrate) navigator.vibrate(kind==='ok'?[35]:[70,60,90])}catch(e){}}
+function tone(kind){
+ try{
+  AC = AC || new (window.AudioContext||window.webkitAudioContext)();
+  if(AC.state==='suspended') AC.resume();
+  var seq = kind==='ok' ? [[523.25,0,0.16],[659.25,0.10,0.16],[783.99,0.21,0.24]]
+                        : [[196,0,0.26],[164.81,0.14,0.30]];
+  seq.forEach(function(p){
+   var o=AC.createOscillator(), g=AC.createGain(), t=AC.currentTime+p[1];
+   o.type='sine'; o.frequency.setValueAtTime(p[0],t);
+   g.gain.setValueAtTime(0.0001,t);
+   g.gain.exponentialRampToValueAtTime(p[2],t+0.03);
+   g.gain.exponentialRampToValueAtTime(0.0001,t+0.34);
+   o.connect(g); g.connect(AC.destination);
+   o.start(t); o.stop(t+0.36);
+  });
+ }catch(e){}
+}
+function confetti(){
+ var c=document.createElement('div'); c.className='conf';
+ var cols=['#8ce3b7','#d8bd78','#a0edc5','#f3e7c4','#69c99c'], h='';
+ for(var k=0;k<22;k++){h+='<i style="left:'+Math.round(Math.random()*96)+'%;background:'+cols[k%cols.length]+';animation-delay:'+(Math.random()*0.35).toFixed(2)+'s;animation-duration:'+(0.9+Math.random()*0.7).toFixed(2)+'s"></i>';}
+ c.innerHTML=h; document.body.appendChild(c);
+ setTimeout(function(){ if(c.parentNode) c.parentNode.removeChild(c); }, 2200);
+}
+var TYPE={m:'اختيار من متعدد',t:'صح / غلط'};
+var box=document.getElementById('box');
+var KEY='peds-bank-v1', S, resumed=false;
+function refOf(it){ return it.p ? 'صفحة الكتاب: '+it.p : 'من الكتاب'; }
+function whyOf(it){ return it.w || 'راجع النقطة دي في الكتاب'; }
+function ansText(it){ if(it.k==='m') return it.o[it.a]; if(it.k==='t') return it.a===0?'صح':'غلط'; return ''; }
+var STOPW={'the':1,'and':1,'of':1,'in':1,'for':1,'to':1,'a':1,'an':1,'is':1,'are':1,'with':1,'or':1,'on':1,'at':1,'by':1,'less':1,'than':1,'from':1,'as':1,'be':1,'it':1,'this':1,'that':1,'not':1};
+function foldCh(c){ c=c.toLowerCase();
+ if(c==='\u0623'||c==='\u0625'||c==='\u0622'||c==='\u0671') return '\u0627';
+ if(c==='\u0649') return '\u064a';
+ if(c==='\u0629') return '\u0647';
+ return c;
+}
+function isWordCh(c){ return /[\p{L}\p{N}]/u.test(c); }
+function isLetterCh(c){ return /[\p{L}]/u.test(c); }
+function toks(s){ var out=[],i=0; while(i<s.length){ if(!isWordCh(s[i])){ i++; continue; } var st=i; while(i<s.length&&isWordCh(s[i])) i++; var raw=s.slice(st,i); out.push({st:st,en:i,raw:raw,key:raw.split('').map(foldCh).join('')}); } return out; }
+function goodTok(t){ if(STOPW[t.key]) return false; if(/^[0-9]+$/.test(t.key)) return true; return t.key.length>=3; }
+function markHtml(s,flags){
+ var out='',buf='',i=0;
+ while(i<s.length){
+  if(flags[i]){ if(buf){ out+=esc(buf); buf=''; } var st=i; while(i<s.length&&flags[i]) i++; out+='<span class="mk">'+esc(s.slice(st,i))+'</span>'; }
+  else { buf+=s[i]; i++; }
+ }
+ if(buf) out+=esc(buf);
+ return out;
+}
+function lcs(k,a){
+ var best=0,bst=0,prev=new Array(a.length+1),i,j;
+ for(i=0;i<=a.length;i++) prev[i]=0;
+ for(i=1;i<=k.length;i++){
+  var cur=new Array(a.length+1); cur[0]=0;
+  for(j=1;j<=a.length;j++){
+   if(isWordCh(k[i-1])&&isWordCh(a[j-1])&&foldCh(k[i-1])===foldCh(a[j-1])){
+    cur[j]=prev[j-1]+1;
+    if(cur[j]>best){ best=cur[j]; bst=i-cur[j]; }
+   } else cur[j]=0;
+  }
+  prev=cur;
+ }
+ return {len:best,s:k.slice(bst,bst+best)};
+}
+function markOcc(s,sub,flags){
+ var key=sub.split('').map(foldCh).join(''), sk=s.split('').map(foldCh).join('');
+ var idx=sk.indexOf(key);
+ while(idx>=0){ for(var i=idx;i<idx+key.length;i++) flags[i]=1; idx=sk.indexOf(key,idx+1); }
+}
+function anyMark(flags){ for(var i=0;i<flags.length;i++){ if(flags[i]) return true; } return false; }
+function bsLink(it){
+ var k=(it.bs&&it.bs[0])||'', a=ansText(it)||'';
+ if(!k||!a) return null;
+ var mk=[], ma=[], words=[], label='', picks=[], i;
+ var kt=toks(k), at=toks(a), acount={};
+ at.forEach(function(t){ if(goodTok(t)) acount[t.key]=(acount[t.key]||0)+1; });
+ kt.forEach(function(t){ if(goodTok(t)&&acount[t.key]){ for(var i=t.st;i<t.en;i++) mk[i]=1; if(words.indexOf(t.key)<0) words.push(t.key); } });
+ if(words.length){
+  at.forEach(function(t){ if(words.indexOf(t.key)>=0){ for(var i=t.st;i<t.en;i++) ma[i]=1; } });
+  picks=words.slice(0,3);
+  label=picks.every(function(w){return /^[0-9]+$/.test(w)})?'الأرقام المشتركة مع الإجابة: ':'الكلمة المشتركة مع الإجابة: ';
+ } else {
+  var L=lcs(k,a);
+  if(L.len>=3&&!STOPW[L.s.toLowerCase()]){
+   markOcc(k,L.s,mk); markOcc(a,L.s,ma);
+   label='المقطع المشترك مع الإجابة: '; picks=[L.s];
+  } else {
+   var ca={},cand=[];
+   for(i=0;i<a.length;i++){ if(isLetterCh(a[i])){ var f=foldCh(a[i]); ca[f]=(ca[f]||0)+1; } }
+   for(i=0;i<k.length;i++){ if(isLetterCh(k[i])){ var f2=foldCh(k[i]); if(ca[f2]&&cand.indexOf(f2)<0) cand.push(f2); } }
+   if(cand.length){
+    cand.sort(function(x,y){ return (ca[x]-ca[y]) || (k.split('').map(foldCh).indexOf(x)-k.split('').map(foldCh).indexOf(y)); });
+    var pk=cand[0];
+    for(i=0;i<k.length;i++){ if(isLetterCh(k[i])&&foldCh(k[i])===pk) mk[i]=1; }
+    for(i=0;i<a.length;i++){ if(isLetterCh(a[i])&&foldCh(a[i])===pk) ma[i]=1; }
+    label='الحرف المشترك مع الإجابة: '; picks=[pk];
+   }
+  }
+ }
+ var hasK=anyMark(mk), hasA=anyMark(ma);
+ var allK=true;
+ for(i=0;i<k.length;i++){ if(isWordCh(k[i])&&!mk[i]){ allK=false; break; } }
+ var cap=(picks.length&&hasK&&!allK)?label+picks.map(function(w){return '<span class="mk">'+esc(w)+'</span>'}).join(' · '):'';
+ return {mk:mk,ma:ma,hasK:hasK,hasA:hasA,picks:picks,cap:cap,kHtml:hasK?markHtml(k,mk):esc(k)};
+}
+function bsOf(it){ return it.bs ? [it.bs[0], it.bs[1]||ansText(it)] : null; }
+function shuffleArr(a){ var b=a.slice(); for(var i=b.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=b[i]; b[i]=b[j]; b[j]=t; } return b; }
+function allIdx(){ return ITEMS.map(function(_,k){return k}); }
+function orderFor(on){ return on? shuffleArr(allIdx()) : allIdx(); }
+function okOrder(q){ if(!q||!q.length||q.length>ITEMS.length) return false; var seen={}; for(var i=0;i<q.length;i++){ var v=q[i]; if(typeof v!=='number'||v<0||v>=ITEMS.length||seen[v]) return false; seen[v]=1; } return true; }
+function fresh(){ var on=!!(S&&S.rnd); return {i:0,right:0,wrong:[],pick:{},q:orderFor(on),vs:false,rnd:on}; }
+function load(){
+ try{ var raw=localStorage.getItem(KEY);
+  if(raw){ var o=JSON.parse(raw); if(o&&typeof o.i==='number'){ S=o; S.pick=S.pick||{}; S.wrong=S.wrong||[]; S.rnd=!!o.rnd;
+   if(!okOrder(S.q)){ S.q=orderFor(S.rnd); S.pick={}; S.wrong=[]; S.right=0; S.i=0; }
+   resumed=(o.i>0||Object.keys(S.pick).length>0); return; } }
+ }catch(e){}
+ S=fresh();
+}
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+function clearState(){ try{ localStorage.removeItem(KEY); }catch(e){} S=fresh(); resumed=false; save(); }
+function paintMode(){
+ var o=document.getElementById('mOrd'), r=document.getElementById('mRnd'), nw=document.getElementById('mNew');
+ if(!o||!r) return;
+ o.classList.toggle('on',!S.rnd); r.classList.toggle('on',!!S.rnd);
+ o.setAttribute('aria-pressed',S.rnd?'false':'true'); r.setAttribute('aria-pressed',S.rnd?'true':'false');
+ if(nw) nw.classList.toggle('hid',!S.rnd);
+}
+function setMode(on,force){
+ if(!force && on===!!S.rnd){ paintMode(); return; }
+ if(S.i>=total()){
+  S={i:0,right:0,wrong:[],pick:{},q:orderFor(on),vs:false,rnd:on}; resumed=false; save(); paintMode(); render(); window.scrollTo(0,0); return;
+ }
+ var answered={}; Object.keys(S.pick).forEach(function(p){ var ix=S.q[+p]; if(ix!==undefined) answered[ix]=S.pick[p]; });
+ var base=S.q.slice(); base = on? shuffleArr(base) : base.sort(function(a,b){return a-b});
+ var np={}, right=0, wrong=[], first=-1;
+ for(var p=0;p<base.length;p++){ var ix=base[p];
+  if(answered[ix]!==undefined){ np[p]=answered[ix]; if(answered[ix]===ITEMS[ix].a) right++; else wrong.push(p); }
+  else if(first<0) first=p;
+ }
+ S.q=base; S.pick=np; S.right=right; S.wrong=wrong; S.rnd=on; S.vs=false;
+ S.i = first<0? base.length : first;
+ resumed=false; save(); paintMode(); render(); window.scrollTo(0,0);
+}
+function bindMode(){
+ var o=document.getElementById('mOrd'), r=document.getElementById('mRnd'), nw=document.getElementById('mNew');
+ if(o) o.addEventListener('click',function(){ setMode(false,false); });
+ if(r) r.addEventListener('click',function(){ setMode(true,false); });
+ if(nw) nw.addEventListener('click',function(){ setMode(true,true); });
+ paintMode();
+}
+function total(){ return S.q.length; }
+function nav(){
+ if(S.i>=total()) return '';
+ var it=ITEMS[S.q[Math.min(S.i,total()-1)]], pos=Math.min(S.i,total()-1)+1;
+ var pct=Math.round(pos/total()*100);
+ return '<div class="qnav"><div class="qnrow"><span class="qn">سؤال <b>'+pos+'</b> من '+total()+'</span><span class="qn2">صح '+S.right+' · غلط '+S.wrong.length+'</span></div>'+
+  '<div class="qtype">'+TYPE[it.k]+' · '+esc(it.secar)+'</div>'+
+  '<div class="qbar"><i style="width:'+pct+'%"></i></div>'+
+  '<div class="qjump"><button class="jbtn" id="jprev"'+(S.i===0?' disabled':'')+'>→</button>'+
+  '<input id="jnum" type="number" min="1" max="'+total()+'" inputmode="numeric" placeholder="رقم السؤال" value="'+pos+'">'+
+  '<button class="jbtn go" id="jgo">روح</button>'+
+  '<button class="jbtn" id="jnext"'+(S.i>=total()-1?' disabled':'')+'>←</button></div></div>';
+}
+function bindNav(){
+ var pv=document.getElementById('jprev'), nx=document.getElementById('jnext'), go=document.getElementById('jgo'), num=document.getElementById('jnum');
+ if(pv) pv.addEventListener('click',function(){ if(S.i>0){ S.i--; S.vs=false; save(); render(); window.scrollTo(0,0); } });
+ if(nx) nx.addEventListener('click',function(){ if(S.i<total()-1){ S.i++; save(); render(); window.scrollTo(0,0); } });
+ if(go) go.addEventListener('click',function(){ jump(parseInt(num.value,10)); });
+ if(num) num.addEventListener('keydown',function(e){ if(e.key==='Enter') jump(parseInt(num.value,10)); });
+}
+function jump(v){ if(!v||isNaN(v)) return; S.i=Math.max(1,Math.min(total(),v))-1; S.vs=false; save(); render(); window.scrollTo(0,0); }
+function trHead(){
+ return '<button class="trbtn" id="tr">اشرح وترجم</button>'+
+  '<div class="trnote hid" id="trnote">الترجمة تحت كل سطر. الإجابة والشرح بيظهروا بعد ما تجاوب.</div>';
+}
+function bindTr(){
+ var tr=document.getElementById('tr'); if(!tr) return;
+ tr.addEventListener('click',function(){
+  var on=!tr.classList.contains('on'); tr.classList.toggle('on',on);
+  tr.textContent = on?'اقفل الترجمة':'اشرح وترجم';
+  document.querySelectorAll('.oa').forEach(function(x){x.classList.toggle('hid',!on)});
+  var qa=document.getElementById('qar'); if(qa) qa.classList.toggle('hid',!on);
+  var tn=document.getElementById('trnote'); if(tn) tn.classList.toggle('hid',!on);
+ });
+}
+function nextBtn(){ return '<div class="navrow"><button class="btn primary" id="nx">'+(S.i>=total()-1?'خلصت · الآية والنتيجة':'السؤال اللي بعده')+'</button></div>'; }
+function bindNext(){ var nx=document.getElementById('nx'); if(nx) nx.addEventListener('click',function(){ S.i++; save(); render(); window.scrollTo(0,0); }); }
+function fbHtml(it,ok,extraWrong){
+ var h='<b>'+(ok?'صح':'غلط')+'</b><span class="ref">'+esc(refOf(it))+'</span>';
+ if(!ok && extraWrong) h+='<span class="why2"><b>ليه اختيارك غلط</b>'+esc(extraWrong)+'</span>';
+ h+='<span class="why1"><b>وليه هي الصح</b>'+esc(whyOf(it))+'</span>';
+ var bs=bsOf(it); if(bs){ var L=bsLink(it);
+  var cap=(L&&L.cap)?'<span class="bslink">'+L.cap+'</span>':'';
+  h+='<span class="bsma"><span class="bk">البصمجة: <bdi>'+(L?L.kHtml:esc(bs[0]))+'</bdi> ←</span><span class="bsx">'+esc(bs[1])+'</span>'+cap+'</span>'; }
+ return h;
+}
+function render(){
+ if(S.i>=total()){ if(!S.vs){ verseStep(); return; } result(); return; }
+ var it=ITEMS[S.q[S.i]];
+ var banner=resumed?'<div class="resume">كملت من حيث وقفت · سؤال '+(S.i+1)+' من '+total()+' <button id="rst">ابدأ من الأول</button></div>':'';
+ var inner = it.k==='m'? cardMcq(it) : cardTf(it);
+ box.innerHTML = banner + nav() + inner;
+ bindNav(); bindTr(); bindNext(); paintMode();
+ var rs=document.getElementById('rst'); if(rs) rs.addEventListener('click',function(){ clearState(); render(); window.scrollTo(0,0); });
+ if(it.k==='m') bindMcq(it); else bindTf(it);
+}
+function cardMcq(it){
+ return '<div class="qcard">'+trHead()+'<div class="qtext">'+esc(it.q)+'</div>'+
+  '<div class="qar hid" id="qar">'+esc(it.qa||'')+'</div>'+
+  '<div class="opts" id="opts">'+it.o.map(function(o,k){return '<button class="opt" data-k="'+k+'"><span class="k">'+'ABCD'[k]+'</span><span class="ot">'+esc(o)+'<span class="oa hid">'+esc((it.oa&&it.oa[k])||'')+'</span></span></button>'}).join('')+'</div>'+
+  '<div class="fb" id="fb"></div>'+nextBtn()+'</div>';
+}
+function bindMcq(it){
+ var picked=S.pick[S.i];
+ document.querySelectorAll('.opt').forEach(function(b){ b.addEventListener('click',function(){ pickMcq(it,+b.dataset.k); }); });
+ if(picked!==undefined) paintMcq(it,picked,false);
+}
+function markOptText(b,text,flags){
+ var ot=b.querySelector('.ot'); if(!ot||!flags) return;
+ var tn=ot.firstChild; if(!tn||tn.nodeType!==3) return;
+ var tmp=document.createElement('div'); tmp.innerHTML=markHtml(text,flags);
+ var frag=document.createDocumentFragment();
+ while(tmp.firstChild) frag.appendChild(tmp.firstChild);
+ ot.insertBefore(frag,tn); ot.removeChild(tn);
+}
+function paintMcq(it,picked,animate){
+ var ok=(picked===it.a);
+ var L=bsLink(it);
+ document.querySelectorAll('.opt').forEach(function(b,idx){
+  b.disabled=true;
+  if(idx===it.a) b.classList.add('right');
+  if(idx===picked&&!ok) b.classList.add('wrong');
+  if(idx===it.a && L && L.hasA) markOptText(b,it.o[idx],L.ma);
+ });
+ var note=(it.on&&it.on[picked])?String(it.on[picked]).trim():'';
+ var fb=document.getElementById('fb');
+ fb.className='fb show '+(ok?'ok':'no');
+ fb.innerHTML=fbHtml(it,ok,ok?'':(note||('«'+it.o[picked]+'» مش هي اللي بتوصف اللي السؤال بيسأل عنه، والإجابة اللي توصفه صح هي «'+it.o[it.a]+'».')));
+ if(animate){ tone(ok?'ok':'no'); buzz(ok?'ok':'no'); if(ok) confetti(); }
+}
+function pickMcq(it,k){
+ if(S.pick[S.i]!==undefined) return;
+ S.pick[S.i]=k;
+ if(k===it.a) S.right++; else S.wrong.push(S.i);
+ resumed=false; save(); paintMcq(it,k,true);
+}
+function cardTf(it){
+ return '<div class="qcard">'+trHead()+'<div class="qtext mt">'+esc(it.q)+'</div>'+
+  '<div class="qar hid" id="qar">'+esc(it.qa||'')+'</div>'+
+  '<div class="opts tf" id="opts"><button class="opt tfo" data-k="0"><span class="k">✓</span><span class="ot">صح</span></button>'+
+  '<button class="opt tfo" data-k="1"><span class="k">✕</span><span class="ot">غلط</span></button></div>'+
+  '<div class="fb" id="fb"></div>'+nextBtn()+'</div>';
+}
+function bindTf(it){
+ document.querySelectorAll('.tfo').forEach(function(b){ b.addEventListener('click',function(){ pickTf(it,+b.dataset.k); }); });
+ if(S.pick[S.i]!==undefined) paintTf(it,S.pick[S.i],false);
+}
+function paintTf(it,picked,animate){
+ var ok=(picked===it.a);
+ document.querySelectorAll('.tfo').forEach(function(b,idx){
+  b.disabled=true;
+  if(idx===it.a) b.classList.add('right');
+  if(idx===picked&&!ok) b.classList.add('wrong');
+ });
+ var fb=document.getElementById('fb');
+ fb.className='fb show '+(ok?'ok':'no');
+ fb.innerHTML=fbHtml(it,ok,ok?'':('الجملة دي '+(it.a===0?'صح':'غلط')+'، واللي إنت اخترته '+(picked===0?'صح':'غلط')+'.'));
+ if(animate){ tone(ok?'ok':'no'); buzz(ok?'ok':'no'); if(ok) confetti(); }
+}
+function pickTf(it,k){
+ if(S.pick[S.i]!==undefined) return;
+ S.pick[S.i]=k;
+ if(k===it.a) S.right++; else S.wrong.push(S.i);
+ resumed=false; save(); paintTf(it,k,true);
+}
+function verseStep(){
+ var v=nextVerse(); S.v=JSON.stringify(v); save();
+ box.innerHTML='<div class="qcard" style="text-align:center;padding:22px 16px">'+
+  '<div class="rsec" style="text-align:center">قبل النتيجة · آية من القرآن</div>'+
+  '<div class="verse"><div class="vt">'+v.t+'</div><div class="vr">'+v.r+'</div><div class="vs">صدقة على روح بابا حبيبي</div>'+
+  '<button class="vplay" id="vplay" type="button">\u25b8 اسمع الآية على روح بابا محمد وائل</button></div>'+
+  '<div class="navrow"><button class="btn primary" id="tos">شوف النتيجة · '+S.right+' صح من '+total()+'</button></div></div>';
+ var vp=document.getElementById('vplay'); if(vp) vp.onclick=function(){ playVerse(v) };
+ document.getElementById('tos').onclick=function(){ stopVerse(); S.vs=true; save(); render(); window.scrollTo(0,0); };
+ window.scrollTo(0,0);
+}
+function result(){
+ var T=total(), pct=Math.round(S.right/T*100);
+ var wq=S.wrong.map(function(ix){ return {ix:ix, it:ITEMS[S.q[ix]]}; });
+ box.innerHTML='<div class="qcard"><div class="rbig">'+pct+'%</div><div class="rsub">'+S.right+' صح من '+T+'</div>'+
+  (wq.length?'<div class="rsec">نقاط ضعفك · '+wq.length+'</div>'+wq.map(function(o){
+   var it=o.it;
+   if(it.k==='m') return '<div class="nrow"><div class="ty">اختيار من متعدد · '+esc(it.secar)+'</div><div class="en">'+esc(it.q)+'</div><div class="arlbl">الإجابة</div><div class="ansl">'+'ABCD'[it.a]+' · '+esc(it.o[it.a])+'</div><div class="arlbl">صفحة الكتاب '+it.p+'</div></div>';
+   return '<div class="nrow"><div class="ty">صح / غلط · '+esc(it.secar)+'</div><div class="en">'+esc(it.q)+'</div><div class="arlbl">الإجابة</div><div class="ansl">'+(it.a===0?'صح':'غلط')+'</div><div class="arlbl">صفحة الكتاب '+it.p+'</div></div>';
+  }).join(''):'<div class="rsec">مفيش غلط · تمام</div>')+
+  '<div class="qrow" style="margin-top:14px">'+(wq.length?'<button class="btn primary" id="onlywrong">افتح الغلط بس ('+wq.length+')</button>':'')+'<button class="btn" id="again">أعد الأسئلة</button></div>'+
+  '<div class="qrow"><a class="btn" href="index.html">رجوع للرئيسية</a></div></div>';
+ var ow=document.getElementById('onlywrong');
+ if(ow) ow.addEventListener('click',function(){ stopVerse(); var wq=S.wrong.map(function(p){return S.q[p]}); S={i:0,right:0,wrong:[],pick:{},q:wq,vs:false,rnd:S.rnd}; save(); render(); window.scrollTo(0,0); });
+ document.getElementById('again').addEventListener('click',function(){ stopVerse(); clearState(); render(); window.scrollTo(0,0); });
+ window.scrollTo(0,0);
+}
+document.getElementById('bk').addEventListener('click',function(){ if(S&&S.i>0){ S.i--; S.vs=false; save(); render(); window.scrollTo(0,0); } else { location.href='index.html'; } });
+load();
+render();
+bindMode();
+</script>
+</body>
+</html>
