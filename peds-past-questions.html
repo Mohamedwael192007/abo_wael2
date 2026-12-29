@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071c19">
+<title>أسئلة سنين سابقة · محمد وائل فؤاد حلمي</title>
+<meta name="description" content="أسئلة سنين سابقة على محاضرتي اليرقان (الصفرا) وكارديو الأطفال. كل إجابة معاها السلايد وصفحة الكتاب وسطرها.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#071c19;--text:#effaf5;--muted:#a7c2b7;--line:rgba(210,255,235,.14);--glass:rgba(255,255,255,.065);--mint:#8ce3b7;--gold:#d8bd78}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:radial-gradient(ellipse at 80% 0%,#17483a 0,transparent 40%),linear-gradient(160deg,var(--bg),#09251f 55%,#061613);color:var(--text);font-family:'Cairo',system-ui,sans-serif;min-height:100vh;line-height:1.75}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;color:inherit}
+.wrap{width:min(760px,calc(100% - 24px));margin:0 auto;padding-bottom:40px}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(7,28,25,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:8px;flex:1;min-width:0}
+.bmark{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(145deg,#a0edc5,#4aa980);color:#09251d;font-weight:800;font-size:15px;flex:0 0 auto}
+.brand b{display:block;font-size:12.5px;line-height:1.2}
+.brand small{display:block;font-size:9.5px;letter-spacing:1px;color:var(--gold);direction:ltr;text-align:right}
+.iconbtn{border:1px solid var(--line);background:transparent;border-radius:11px;width:38px;height:38px;font-size:17px;display:grid;place-items:center;flex:0 0 auto}
+h1{font-size:clamp(19px,5vw,25px);margin:16px 0 6px;font-weight:800;letter-spacing:-.4px}
+.lead{color:var(--muted);font-size:12.5px;margin:0 0 14px}
+.qnav{position:sticky;top:58px;z-index:12;background:rgba(7,28,25,.97);border:1px solid var(--line);border-radius:14px;padding:9px 11px;margin:12px 0 10px}
+.qnrow{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:var(--muted)}
+.qnrow .qn b{color:var(--text);font-size:14px}
+.qbar{height:6px;background:rgba(255,255,255,.1);border-radius:9px;overflow:hidden;margin-top:8px}
+.qbar i{display:block;height:100%;background:linear-gradient(90deg,#69c99c,#9cebc0);border-radius:9px;transition:width .25s}
+.qjump{display:flex;gap:6px;margin-top:8px;align-items:center}
+.qjump input{flex:1;min-width:0;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 10px;font-size:12px;text-align:center}
+.jbtn{border:1px solid var(--line);background:transparent;color:var(--text);border-radius:10px;padding:8px 12px;font-size:12px;font-weight:700}
+.jbtn.go{background:rgba(140,227,183,.18);color:var(--mint);border-color:rgba(140,227,183,.45)}
+.jbtn:disabled{opacity:.35}
+.resume{border:1px dashed rgba(216,189,120,.5);background:rgba(216,189,120,.08);border-radius:12px;padding:9px 11px;font-size:11.5px;color:#f3e7c4;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.resume button{border:1px solid rgba(216,189,120,.5);background:transparent;color:var(--gold);border-radius:9px;padding:5px 9px;font-size:11px}
+.qcard{background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:14px}
+.trbtn{display:block;width:100%;border:1px solid rgba(216,189,120,.5);background:rgba(216,189,120,.12);color:var(--gold);border-radius:12px;padding:11px;font-size:12.5px;font-weight:800;margin-bottom:12px}
+.trbtn.on{background:rgba(216,189,120,.22)}
+.qtext{direction:ltr;text-align:left;font-size:14px;font-weight:600;line-height:1.6}
+.qar{font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.75;unicode-bidi:plaintext;text-align:right}
+.hid{display:none!important}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{display:flex;gap:9px;align-items:flex-start;width:100%;text-align:left;border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:12px;padding:10px 11px;font-size:12.5px;line-height:1.5}
+.opt .k{flex:0 0 21px;height:21px;border-radius:7px;display:grid;place-items:center;background:rgba(255,255,255,.09);font-weight:800;font-size:10.5px;color:var(--muted)}
+.opt .ot{flex:1;min-width:0;direction:ltr;text-align:left}
+.opt .oa{display:block;direction:rtl;text-align:right;font-size:11.5px;color:var(--muted);margin-top:3px;unicode-bidi:plaintext}
+.opt.right{border-color:rgba(140,227,183,.6);background:rgba(140,227,183,.14)}
+.opt.right .k{background:var(--mint);color:#06231a}
+.opt.wrong{border-color:rgba(255,150,150,.6);background:rgba(255,120,120,.13)}
+.opt:disabled{opacity:1}
+.opts.tf{grid-template-columns:1fr 1fr}
+.opt.tfo{justify-content:center;font-weight:800;font-size:14px;padding:14px 10px}
+.opt.tfo .k{flex:0 0 22px}
+.fb{display:none;margin-top:12px;border-radius:12px;padding:10px 12px;font-size:12.5px}
+.fb.show{display:block}
+.fb.ok{background:rgba(140,227,183,.14);border:1px solid rgba(140,227,183,.35)}
+.fb.no{background:rgba(255,120,120,.13);border:1px solid rgba(255,150,150,.35)}
+.fb b{font-size:13px}
+.fb .bsma{display:block;margin-top:8px;padding:8px 11px;border-radius:10px;background:rgba(216,189,120,.15);border:1px solid rgba(216,189,120,.45);color:#f0dca6;font-size:12px;line-height:1.8;font-weight:700;direction:rtl;text-align:right}
+.bsma .bk{color:#d8bd78}
+.bsma .bsx{display:block;unicode-bidi:plaintext;text-align:start;color:#eaf6ef;font-weight:700;margin-top:2px}
+.ref{display:block;font-size:11px;color:var(--gold);margin-top:4px}
+.fb .why1,.fb .why2{display:block;margin-top:8px;font-size:12px;line-height:1.85;padding:8px 10px;border-radius:9px}
+.fb .why1{background:rgba(140,227,183,.1);border-right:3px solid rgba(140,227,183,.6);color:#dff5ea}
+.fb .why2{background:rgba(255,150,150,.1);border-right:3px solid rgba(255,150,150,.6);color:#ffe4e4}
+.fb .why1 b,.fb .why2 b{display:block;font-size:10px;letter-spacing:.5px;margin-bottom:3px;opacity:.85}
+.trnote{font-size:10.5px;color:var(--muted);margin-top:6px}
+.navrow{display:flex;gap:8px;margin-top:18px}
+.btn{flex:1;border:1px solid var(--line);background:transparent;border-radius:13px;padding:11px;font-size:12.5px;font-weight:700;text-align:center}
+.btn.primary{background:linear-gradient(120deg,#9cebc0,#69c99c);color:#09271e;border:0}
+.btn:disabled{opacity:.4}
+.qrow{display:flex;gap:8px;margin-top:10px}
+.qrow .btn{font-size:11.5px;padding:9px}
+.qtype{display:inline-block;margin-top:7px;font-size:10px;letter-spacing:.5px;color:#0a2b20;background:rgba(140,227,183,.85);border-radius:7px;padding:2px 8px;font-weight:800}
+.qtext.mt{font-size:13px}
+.rbig{font-size:40px;font-weight:800;color:var(--mint);text-align:center;line-height:1.2}
+.rsub{text-align:center;font-size:12px;color:var(--muted);margin-bottom:8px}
+.rsec{font-size:10.5px;letter-spacing:1px;color:var(--gold);font-weight:800;margin:10px 0 6px}
+.nrow{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:11px;padding:9px 11px;margin-bottom:7px}
+.nrow .en{direction:ltr;text-align:left;font-size:11.5px;color:var(--muted);line-height:1.5}
+.nrow .ty{font-size:9.5px;letter-spacing:.5px;color:#0a2b20;background:rgba(140,227,183,.8);border-radius:6px;padding:1px 7px;display:inline-block;margin-bottom:5px;font-weight:800}
+.arlbl{font-size:9.5px;letter-spacing:1px;color:var(--gold);margin-top:5px}
+.ansl{direction:ltr;text-align:left;font-size:12.5px;line-height:1.5}
+.verse{margin-top:14px;border:1px solid rgba(216,189,120,.4);background:linear-gradient(160deg,rgba(216,189,120,.14),rgba(255,255,255,.03));border-radius:16px;padding:18px 16px;text-align:center}
+.verse .vt{font-size:18px;font-weight:700;color:#f3e7c4;line-height:1.95}
+.verse .vr{font-size:11px;color:var(--gold);margin-top:8px}
+.verse .vs{font-size:11px;color:var(--muted);margin-top:6px}
+.verse .vplay{display:inline-block;margin-top:12px;padding:9px 16px;border-radius:11px;border:1px solid rgba(216,189,120,.55);background:rgba(216,189,120,.12);color:#f0dca6;font-size:12px;font-weight:800;font-family:inherit;cursor:pointer}
+.verse .vplay:disabled{opacity:.65}
+.conf{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
+.conf i{position:absolute;top:-14px;width:7px;height:12px;border-radius:2px;opacity:.95;animation-name:cfall;animation-timing-function:linear;animation-fill-mode:forwards}
+@keyframes cfall{0%{transform:translateY(-20px) rotate(0)}100%{transform:translateY(105vh) rotate(520deg);opacity:.15}}
+.foot{text-align:center;font-size:10px;color:var(--muted);margin:26px 0 10px;line-height:1.9}
+
+/* شريط الترتيب: بالترتيب / عشوائي */
+.modebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:10px 11px;margin:0 0 12px}
+.modebar .mlbl{flex:0 0 auto;font-size:11.5px;color:var(--muted);font-weight:700}
+.mseg{display:flex;gap:7px;flex:1 1 190px;min-width:0}
+.modebtn{flex:1 1 0;min-width:0;min-height:44px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:11px;padding:8px 10px;font-size:12.5px;font-weight:800;color:var(--muted);line-height:1.25}
+.modebtn.on{background:rgba(140,227,183,.18);border-color:rgba(140,227,183,.55);color:var(--mint)}
+.mnew{flex:1 1 100%;min-height:44px;border:1px dashed rgba(216,189,120,.55);background:rgba(216,189,120,.1);color:var(--gold);border-radius:11px;padding:8px 12px;font-size:12px;font-weight:800}
+.mnew.hid{display:none!important}
+.bsma .mk,.bslink .mk{background:rgba(140,227,183,.22);color:#c8f7e2;border-radius:4px;padding:0 2px;font-weight:800;box-shadow:inset 0 -2px 0 rgba(140,227,183,.85)}
+.bslink{display:block;margin-top:6px;font-size:10.5px;color:#d8bd78;font-weight:700;line-height:1.75}
+.opt .mk{background:rgba(140,227,183,.3);color:#fff;border-radius:4px;padding:0 2px;font-weight:800;box-shadow:inset 0 -2px 0 rgba(140,227,183,.95)}
+/* شريط اختيار المحاضرة */
+.lecbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:10px 11px;margin:0 0 10px}
+.lecbar .mlbl{flex:0 0 auto;font-size:11.5px;color:var(--muted);font-weight:700}
+.lseg{display:flex;gap:7px;flex:1 1 100%;min-width:0}
+.lecbtn{flex:1 1 0;min-width:0;min-height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:11px;padding:6px 4px;font-size:12px;font-weight:800;color:var(--muted);line-height:1.2}
+.lecbtn.on{background:rgba(140,227,183,.18);border-color:rgba(140,227,183,.55);color:var(--mint)}
+.lecbtn small{font-size:9.5px;font-weight:700;opacity:.75;margin-top:1px}
+@media (max-width:390px){.lecbar{padding:9px 8px;gap:6px}.lecbar .mlbl{font-size:11px}.lecbtn{font-size:11.5px;padding:6px 2px}}
+/* تعليم نفس المقطع في نص السؤال */
+.qtext .mk{background:rgba(140,227,183,.3);color:#fff;border-radius:4px;padding:0 2px;font-weight:800;box-shadow:inset 0 -2px 0 rgba(140,227,183,.95)}
+.qmk{display:block;margin-top:7px;font-size:10.5px;font-weight:700;color:#c8f7e2;background:rgba(140,227,183,.12);border:1px solid rgba(140,227,183,.35);border-radius:8px;padding:4px 8px;text-align:right;direction:rtl}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="iconbtn" href="index.html" aria-label="الرئيسية">⌂</a>
+  <button class="iconbtn" id="bk" aria-label="رجوع">‹</button>
+  <div class="brand"><span class="bmark">MW</span><span><b>محمد وائل فؤاد حلمي</b><small>01033567285</small></span></div>
+</header>
+
+<main class="wrap">
+  <h1 id="ttl">أسئلة سنين سابقة</h1>
+  <p class="lead" id="sub">٦٩ سؤال · ٥٧ اختيار من متعدد · ١٢ صح/غلط · الصفرا وكارديو وهيموفيليا · كل إجابة معاها السلايد وصفحة الكتاب</p>
+  <div class="lecbar" id="lecbar">
+    <span class="mlbl">اختار المحاضرة</span>
+    <div class="lseg" id="lseg"></div>
+  </div>
+  <div class="modebar" id="modebar">
+    <span class="mlbl">ترتيب الأسئلة</span>
+    <div class="mseg">
+      <button class="modebtn on" id="mOrd" type="button" aria-pressed="true">بالترتيب</button>
+      <button class="modebtn" id="mRnd" type="button" aria-pressed="false">عشوائي</button>
+    </div>
+    <button class="mnew hid" id="mNew" type="button">ترتيب عشوائي جديد</button>
+  </div>
+  <div id="box"></div>
+</main>
+
+<div class="foot">محمد وائل فؤاد حلمي · 01033567285<br>أسئلة سنين سابقة · الصفرا وكارديو وهيموفيليا · كل إجابة معاها السلايد وصفحة الكتاب وسطرها</div>
+
+<script>
+var ITEMS = [{"k":"m","lec":"jaundice","sec":"Definition & Classification","secar":"التعريف والتصنيف","q":"Jaundice appearing within the first 24 hours of life is:","qa":"الصفرا اللي بتظهر في أول ٢٤ ساعة من العمر تكون:","o":["Pathological","Physiological","Breast milk jaundice","Not significant"],"oa":["مرضية","فسيولوجية","صفرا لبن الأم","مش مهمة"],"a":0,"w":"السلايد بيقول الصفرا المرضية بتظهر في أول ٢٤ ساعة، والفسيولوجية ممنوعة تبدأ قبل ٢٤ ساعة. فأي صفرا في أول يوم = مرضية ولازم تتحرك فورًا.","on":["","الفسيولوجية بتبدأ بعد ٢٤ ساعة، مش في أول يوم","صفرا لبن الأم بتيجي متأخرة (قمة يوم ١٠–١٥)","أي صفرا في أول ٢٤ ساعة بتتعامل كحالة طارئة"],"bs":["Pathological jaundice","أول ٢٤ ساعة = مرضي"],"sl":"الملخص: ص ٦ · الموضوع ٢ (فسيولوجي مقابل مرضي)","bk":"الكتاب: ص ٢٢ · سطر ٣ (جدول Onset: مرضي At anytime)"},{"k":"m","lec":"jaundice","sec":"Definition & Classification","secar":"التعريف والتصنيف","q":"A rise of total serum bilirubin of more than 5 mg/dl per day indicates:","qa":"زيادة البيليروبين الكلي أكتر من ٥ مجم/دل في اليوم معناها:","o":["Normal variation","Pathological jaundice","Physiological jaundice","Breast feeding jaundice"],"oa":["تنوع طبيعي","صفرا مرضية","صفرا فسيولوجية","صفرا الرضاعة"],"a":1,"w":"السلايد بيحدد الصفرا المرضية بزيادة أكتر من ٥ مجم/دل في اليوم، والفسيولوجية أقل من ٥. الكتاب بيقول نفس المعنى: الزيادة البطيئة أقل من ٨٥ ميكرومول/لتر/٢٤ ساعة في الفسيولوجي، والمريض أسرع.","on":["٥ مجم/دل في اليوم مش تنوع طبيعي، ده حد فاصل","","","الـ ٥ رقم زيادة في اليوم مش رقم الصفرا نفسها"],"bs":["5 mg/dl per day","أكتر من ٥ في اليوم = مرضي"],"sl":"الملخص: ص ٦ · الموضوع ٢ (فسيولوجي مقابل مرضي)","bk":"الكتاب: ص ٢٢ · سطر ٦–٧ (Rate of increase: slow <85 vs >85 µmol/l/24h)"},{"k":"m","lec":"jaundice","sec":"Definition & Classification","secar":"التعريف والتصنيف","q":"Jaundice persisting after 14 days of life is described as:","qa":"الصفرا اللي بتفضل بعد ١٤ يوم من العمر بنسميها:","o":["Physiological jaundice","Breast feeding jaundice","Prolonged (pathological) jaundice","Kernicterus"],"oa":["صفرا فسيولوجية","صفرا الرضاعة","صفرا ممتدة (مرضية)","كيرنيكترس"],"a":2,"w":"الـ ١٤ يوم حد فاصل: الفسيولوجي مش بيبان سريريًا بعد ١٤ يوم، ولو لسه موجودة بعد كده بتبقى prolonged jaundice ولازم فحوصات.","on":["الفسيولوجي بيختفي قبل ١٤ يوم","","","كيرنيكترس مضاعفة على المخ مش اسم لنوع الصفرا"],"bs":["Prolonged jaundice","بعد ١٤ يوم = prolonged"],"sl":"الملخص: ص ٦–٧ · الموضوع ٢","bk":"الكتاب: ص ٢٢ · سطر ٨–١٠ (Duration: 7–10 أيام في التام و١٤ في المبتسر)"},{"k":"m","lec":"jaundice","sec":"Definition & Classification","secar":"التعريف والتصنيف","q":"The type of bilirubin in physiological neonatal jaundice is:","qa":"نوع البيليروبين في الصفرا الفسيولوجية بيكون:","o":["Conjugated","Direct","Mixed","Unconjugated"],"oa":["مقترن","مباشر","مختلط","غير مقترن"],"a":3,"w":"الفسيولوجي كله من النوع غير المقترن، لأن المشكلة إن إنزيم الكبد لسه نشاطه قليل، فالبيليروبين مش بيتعمل عليه conjugation.","on":["المقترن معناه الكبد عمل conjugation، وده مش الفسيولوجي","المباشر = المقترن","المختلط مش تصنيف في السلايد",""],"bs":["Unconjugated","الفسيولوجي غير مقترن"],"sl":"الملخص: ص ٣–٤ · الموضوع ١ (التعريف والتصنيف)","bk":"الكتاب: ص ٢٢ · سطر ٥ (Type of Bilirubin: فسيولوجي Unconjugated)"},{"k":"m","lec":"jaundice","sec":"Definition & Classification","secar":"التعريف والتصنيف","q":"Direct bilirubin above which level indicates conjugated hyperbilirubinaemia?","qa":"البيليروبين المباشر لو زاد عن كام يكون صفرا مقترنة؟","o":["2 mg/dl","1 mg/dl","5 mg/dl","15 mg/dl"],"oa":["٢ مجم/دل","١ مجم/دل","٥ مجم/دل","١٥ مجم/دل"],"a":0,"w":"السلايد بيقول البيليروبين المباشر أكتر من ٢ مجم/دل = صفرا مقترنة ومرضية، والرقم ده مختلف عن ٥ (زيادة اليوم) و١٥ (المستوى الكلي).","on":["","الرقم الفاصل في السلايد ٢ مش ١","٥ ده حد الزيادة في اليوم","١٥ ده حد البيليروبين الكلي"],"bs":["Direct > 2 mg/dl","المباشر حدّه ٢"],"sl":"الملخص: ص ٦ · الموضوع ٢","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"jaundice","sec":"Bilirubin Metabolism","secar":"تمثيل البيليروبين","q":"Which type of bilirubin is fat soluble and can cross the blood-brain barrier?","qa":"أنهي نوع بيليروبين ذائب في الدهون وبيعدي حاجز المخ والدموية؟","o":["Conjugated bilirubin","Unconjugated bilirubin","Urobilinogen","Stercobilin"],"oa":["البيليروبين المقترن","البيليروبين غير المقترن","اليوروبيلينوجين","الستيركوبيلين"],"a":1,"w":"غير المقترن مربوط بالألبومين، ذائب في الدهون، وبيعدي حاجز المخ والدموية، وده اللي بيعمل السمية على المخ. المقترن ذائب في الماء ومش بيعدي المخ.","on":["المقترن ذائب في الماء ومش بيعدي المخ","","اليوروبيلينوجين ناتج في الأمعاء مش بيليروبين","الستيركوبيلين ده لون البراز"],"bs":["Fat soluble","غير المقترن في الدهون ويعدي المخ"],"sl":"الملخص: ص ٥ · الموضوع ١ (جدول المقارنة)","bk":"الكتاب: ص ٢٠ · سطر ٨–١٢ (Unconjugated: fat soluble, can cross BBB, toxic)"},{"k":"m","lec":"jaundice","sec":"Bilirubin Metabolism","secar":"تمثيل البيليروبين","q":"Conjugated bilirubin is:","qa":"البيليروبين المقترن:","o":["Fat soluble and toxic to the brain","Not excreted at all","Water soluble and excreted in urine and stool","Bound only to fat cells"],"oa":["ذائب في الدهون وسام للمخ","مش بيتطرد خالص","ذائب في الماء وبيتطرد في البول والبراز","مربوط بخلايا الدهون بس"],"a":2,"w":"الكتاب والسلايد بيقولوا إن المقترن بيتعمل عليه conjugation بحمض الجلوكورونيك، فبقى ذائب في الماء، وبيتطرد في البول والبراز، ومش سام.","on":["ده وصف غير المقترن مش المقترن","المقترن بيتطرد في العصارة الصفراوية وبعدها الأمعاء","","الربط بالألبومين لغير المقترن"],"bs":["Water soluble","المقترن في الماء وبيتطرد"],"sl":"الملخص: ص ٥ · الموضوع ١ (جدول المقارنة)","bk":"الكتاب: ص ٢٠ · سطر ١٣–١٧ (Conjugated: water soluble, excreted, not toxic)"},{"k":"m","lec":"jaundice","sec":"Bilirubin Metabolism","secar":"تمثيل البيليروبين","q":"The enzyme responsible for conjugation of bilirubin in the liver is:","qa":"الإنزيم المسؤول عن conjugation البيليروبين في الكبد هو:","o":["Heme oxygenase","Glucose-6-phosphate dehydrogenase","β-glucuronidase","Uridine glucuronyl transferase (UGT)"],"oa":["هيم أوكسجينيز","جلوكوز-٦-فوسفات ديهيدروجينيز","بيتا جلوكورونيديز","يوريدين جلوكورونيل ترانسفيريز"],"a":3,"w":"الـ UGT هو اللي بيلزق حمض الجلوكورونيك على البيليروبين، ونشاطه قليل عند المولود، وده سبب الصفرا الفسيولوجية. نقصه الكامل من النوع الأول = Crigler-Najjar.","on":["هيم أوكسجينيز بيعمل الخطوة اللي قبل البيليروبين","G6PD نقصه بيعمل تكسر دم","β-GD بيفك الـ conjugation في أمعاء الطفل (صفرا لبن الأم)",""],"bs":["UGT","إنزيم الـ conjugation = UGT"],"sl":"الملخص: ص ٨ · الموضوع ٣ (تمثيل البيليروبين)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"jaundice","sec":"Mechanisms & Causes","secar":"الآليات والأسباب","q":"Crigler-Najjar syndrome type 1 is caused by:","qa":"متلازمة كريجلر-نجار النوع الأول سببها:","o":["Glucuronyl transferase deficiency","Increased bilirubin load","Defective excretion of bilirubin","Excess albumin"],"oa":["نقص إنزيم الجلوكورونيل ترانسفيريز","زيادة شحنة البيليروبين","خلل في طرد البيليروبين","زيادة الألبومين"],"a":0,"w":"النوع الأول معناه نقص كامل في إنزيم الجلوكورونيل ترانسفيريز، فالبيليروبين غير المقترن بيعلى جدًا وبيوصل للمخ، وده أخطر من مجرد نقص نشاط الإنزيم في الفسيولوجي.","on":["","زيادة الشحنة سبب تاني خالص (هيموليز، سفال هيماتوما)","خلل الطرد بيعمل صفرا مقترنة","زيادة الألبومين مش سبب صفرا"],"bs":["Crigler-Najjar","نقص إنزيم = كريجلر-نجار"],"sl":"الملخص: ص ١٠ · الموضوع ٤–٥ (الآليات والأسباب)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"jaundice","sec":"Mechanisms & Causes","secar":"الآليات والأسباب","q":"Jaundice in a newborn with cephalhaematoma is caused by:","qa":"الصفرا في المولود اللي عنده سفال هيماتوما سببها:","o":["Decreased conjugation","Increased bilirubin load from breakdown of extravasated blood","Defective excretion","Biliary atresia"],"oa":["نقص الـ conjugation","زيادة شحنة البيليروبين من تكسر الدم المتجمع","خلل في الطرد","رتق القناة المرارية"],"a":1,"w":"الدم المتجمع تحت السمحاق بيتكسر بالراحة ويطلع بيليروبين على أيام، فالآلية هي زيادة الشحنة (load) مش نقص إنزيم ولا انسداد.","on":["الإنزيم سليم، المشكلة في كمية البيليروبين","","خلل الطرد بيعمل صفرا مقترنة، والسفال هيماتوما غير مقترنة","رتق القناة المرارية عيب خلقي في القناة نفسها"],"bs":["Cephalhaematoma","سفال هيماتوما = load زيادة"],"sl":"الملخص: ص ١٠–١١ · الموضوع ٥ (الأسباب)","bk":"الكتاب: ص ٢١ · سطر ٢١ (Cephalhaematoma من أسباب غير المقترن)"},{"k":"m","lec":"jaundice","sec":"Mechanisms & Causes","secar":"الآليات والأسباب","q":"Which of the following is a NON-hemolytic cause of unconjugated jaundice?","qa":"أنهي واحد من دول سبب غير تكسري للصفرا غير المقترنة؟","o":["Hereditary spherocytosis","Sickle cell disease","Hypothyroidism","Thalassemia"],"oa":["سبيروسايتوزيس الوراثي","الأنيميا المنجلية","قصور الغدة الدرقية","الثلاسيميا"],"a":2,"w":"السلايد بيحط breast milk jaundice وsepsis وhypothyroidism تحت non-hemolytic، لأن مفيش تكسر كرات دم. التلاتة التانيين كلهم أسباب تكسرية.","on":["سبيروسايتوزيس تكسر","المنجلية تكسر","","الثلاسيميا تكسر"],"bs":["Non-hemolytic","قصور الدرقية = مش تكسري"],"sl":"الملخص: ص ٣ و٥ · الموضوع ١ و٥","bk":"مش في الكتاب (السلايد)"},{"k":"t","lec":"jaundice","sec":"Definition & Classification","secar":"التعريف والتصنيف","q":"Physiological jaundice appears in the first 24 hours of life.","qa":"الصفرا الفسيولوجية بتظهر في أول ٢٤ ساعة من العمر.","a":1,"w":"غلط. الفسيولوجية بتبدأ بعد ٢٤ ساعة، واللي بتبدأ في أول ٢٤ ساعة دي مرضية على طول. الكتاب بيقول الفسيولوجي بيبدأ يوم ٢–٣، والمريض في أي وقت.","bs":["First 24 hours","أول ٢٤ ساعة = مرضي مش فسيولوجي"],"sl":"الملخص: ص ٦ · الموضوع ٢","bk":"الكتاب: ص ٢٢ · سطر ٣ (Onset: فسيولوجي 2–3 day)"},{"k":"m","lec":"jaundice","sec":"Kernicterus","secar":"الخطورة (كيرنيكترس)","q":"Kernicterus is caused by deposition of:","qa":"كيرنيكترس بيحصل بسبب ترسب:","o":["Conjugated bilirubin in the liver","Urobilinogen in the skin","Bilirubin in the kidneys","Unconjugated bilirubin in the basal ganglia and brainstem nuclei"],"oa":["بيليروبين مقترن في الكبد","يوروبيلينوجين في الجلد","بيليروبين في الكلى","بيليروبين غير مقترن في العقد القاعدية وأنوية جذع المخ"],"a":3,"w":"غير المقترن هو اللي بيعدي حاجز المخ والدموية ويترسب في العقد القاعدية وأنوية جذع المخ، والمقترن ذائب في الماء ومش بيعمل كده.","on":["المقترن مش بيعدي المخ أصلًا","اليوروبيلينوجين بيدي لون البول مش بيليروبين في المخ","الكلى مش مكان الترسب في السلايد",""],"bs":["Kernicterus","غير مقترن في basal ganglia"],"sl":"الملخص: ص ٢٦ · الموضوع ١٤ (الخطورة)","bk":"الكتاب: ص ٢٣ · سطر ٦–٩ (Major complication kernicterus)"},{"k":"m","lec":"jaundice","sec":"Kernicterus","secar":"الخطورة (كيرنيكترس)","q":"Which of the following is a chronic complication of kernicterus?","qa":"أنهي واحد من دول مضاعفة مزمنة لكيرنيكترس؟","o":["Sensorineural hearing loss","Pneumonia","Nephrotic syndrome","Iron deficiency anaemia"],"oa":["فقد سمع عصبي","التهاب رئوي","النيفروتك","أنيميا نقص الحديد"],"a":0,"w":"المضاعفات المزمنة في السلايد أربعة: شلل مخي من نوع athetosis، وفقد سمع عصبي (SNHL)، وشلل النظر لأعلى، وتشوه الأسنان.","on":["","الالتهاب الرئوي ملوش علاقة بالبيليروبين","النيفروتك مرض كلى مناعي","الأنيميا مش من مضاعفات كيرنيكترس"],"bs":["SNHL","فقد سمع عصبي"],"sl":"الملخص: ص ٢٦ · الموضوع ١٤","bk":"الكتاب: ص ٢٣ · سطر ١١ (chronic: CP, athetosis, upward gaze, SNHL, MR)"},{"k":"m","lec":"jaundice","sec":"Breast Milk Jaundice","secar":"صفرا لبن الأم","q":"The commonest cause of prolonged jaundice in term infants is:","qa":"أشهر سبب لصفرا ممتدة في الطفل التام هو:","o":["Biliary atresia","Breast milk jaundice","Crigler-Najjar syndrome","G6PD deficiency"],"oa":["رتق القناة المرارية","صفرا لبن الأم","متلازمة كريجلر-نجار","نقص إنزيم G6PD"],"a":1,"w":"السلايد بيقول صفرا لبن الأم هي أشهر سبب لصفرا ممتدة في التام. يعني طفل تام عنده ٣ أسابيع ولسه مصفر: أول حاجة تفكر فيها دي.","on":["الرتق سبب مقترن ومهم بس مش الأشهر","","كريجلر-نجار نادر جدًا","نقص G6PD بيعمل نوبات تكسر مش صفرا ممتدة أشهر سبب"],"bs":["Breast milk jaundice","أشهر سبب prolonged في التام"],"sl":"الملخص: ص ١٦ · الموضوع ٨ (صفرا لبن الأم)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"jaundice","sec":"Breast Milk Jaundice","secar":"صفرا لبن الأم","q":"Breast milk jaundice is caused by:","qa":"صفرا لبن الأم سببها:","o":["Decreased bilirubin production","Biliary obstruction","Increased enterohepatic circulation due to high β-glucuronidase","Increased conjugation"],"oa":["نقص إنتاج البيليروبين","انسداد مراري","زيادة الدورة الكبدية-المعوية بسبب ارتفاع إنزيم بيتا جلوكورونيديز","زيادة الـ conjugation"],"a":2,"w":"إنزيم β-GD العالي في لبن الأم بيفك الـ conjugation في أمعاء الطفل، فالبيليروبين يرجع للدم بدل ما يطلع في البراز، فالدورة الكبدية-المعوية تزيد.","on":["الإنتاج مش ناقص، المشكلة في إعادة الامتصاص","الانسداد بيعمل صفرا مقترنة مش دي","","زيادة الـ conjugation بتقلل الصفرا مش تزيدها"],"bs":["β-GD","إنزيم بيفك الربط في الأمعاء"],"sl":"الملخص: ص ١٦ · الموضوع ٨","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"jaundice","sec":"Conjugated Hyperbilirubinaemia","secar":"الصفرا المقترنة","q":"Biliary atresia is an example of:","qa":"رتق القناة المرارية مثال على:","o":["Hepatic conjugated jaundice","Physiological jaundice","Non-hemolytic unconjugated jaundice","Post-hepatic conjugated jaundice"],"oa":["صفرا مقترنة كبدية","صفرا فسيولوجية","صفرا غير مقترنة غير تكسرية","صفرا مقترنة بعد الكبدية"],"a":3,"w":"الرتق مشكلة في الطريق اللي بيطلع منه العصارة، فالكبد نفسه بيعمل conjugation تمام. عشان كده هو post-hepatic (بعد الكبد).","on":["الكبدي معناه المشكلة في خلايا الكبد نفسها زي TORCH والتهاب الكبد","الفسيولوجي غير مقترن وبيختفي لوحده","الرتق صفرا مقترنة مش غير مقترنة",""],"bs":["Biliary atresia","ماسورة مسدودة = post-hepatic"],"sl":"الملخص: ص ١٧ · الموضوع ٩ (الصفرا المقترنة)","bk":"الكتاب: ص ٢٢ · سطر ١٦ (Biliary atresia من أسباب الصفرا المقترنة)"},{"k":"m","lec":"jaundice","sec":"Conjugated Hyperbilirubinaemia","secar":"الصفرا المقترنة","q":"A neonate with persistently pale stool and conjugated hyperbilirubinaemia most likely has:","qa":"مولود عنده براز فاتح باستمرار وبيليروبين مباشر عالي، الأرجح عنده:","o":["Biliary atresia","Breast milk jaundice","Physiological jaundice","ABO incompatibility"],"oa":["رتق القناة المرارية","صفرا لبن الأم","صفرا فسيولوجية","عدم توافق ABO"],"a":0,"w":"البراز الفاتح الدايم معناه مفيش عصارة مرارية واصلة للأمعاء، فمفيش ستيركوبيلين. مع بيليروبين مباشر عالي، التشخيص الأرجح رتق القناة المرارية، والوقت هنا هو العلاج.","on":["","صفرا لبن الأم غير مقترنة والبراز لونه طبيعي","الفسيولوجي غير مقترن ومش بيعمل براز فاتح","ABO بيعمل صفرا غير مقترنة في أول يوم"],"bs":["Pale stool","براز فاتح دائم = atresia"],"sl":"الملخص: ص ١٧–١٨ · الموضوع ٩ و١٠","bk":"الكتاب: ص ٢٢ · سطر ١٦ (أسباب الصفرا المقترنة: biliary atresia)"},{"k":"m","lec":"jaundice","sec":"Treatment","secar":"العلاج","q":"A side effect of phototherapy is:","qa":"من الآثار الجانبية للفوتوثيرابي:","o":["Hyperkalaemia","Increased insensible water loss","Hypertension","Increased conjugation"],"oa":["ارتفاع البوتاسيوم","زيادة فقد الماء غير المحسوس","ارتفاع ضغط الدم","زيادة الـ conjugation"],"a":1,"w":"السلايد بيعدد ٥ آثار: فقد ماء غير محسوس، براز لين، طفح جلدي، متلازمة الطفل البرونزي، وحرارة ونقص سكر. الفقد غير المحسوس أهمها في التمريض وبيتابع بالوزن.","on":["البوتاسيوم مش من الآثار المذكورة","","الضغط مش من الآثار المذكورة","الفوتوثيرابي بيلف حول الكبد، مش بيزود الإنزيم"],"bs":["Insensible water loss","أهم أثر: فقد ماء"],"sl":"الملخص: ص ٢٤ · الموضوع ١٣ (آثار الفوتوثيرابي)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"jaundice","sec":"Treatment","secar":"العلاج","q":"The main goal of treatment in neonatal jaundice is:","qa":"الهدف الأساسي من علاج الصفرا عند المولود هو:","o":["Normalizing the bilirubin number on paper","Preventing weight loss","Prevention of neurotoxicity","Treating the anaemia only"],"oa":["تعديل رقم البيليروبين على الورق","منع نقص الوزن","منع السمية العصبية","علاج الأنيميا بس"],"a":2,"w":"جملة السلايد: prevention of neurotoxicity is the goal. يعني كل حاجة بنعملها موجهة لحماية المخ، مش بس تنزيل الرقم، وعشان كده الفوتوثيرابي المنزلي بيتاخد بحذر.","on":["الرقم وسيلة مش هدف","الوزن بيتتابع كأثر جانبي مش هدف العلاج","","الأنيميا لو موجودة بتتعالج بس مش هدف العلاج من الصفرا"],"bs":["Prevention of neurotoxicity","حماية المخ = الهدف"],"sl":"الملخص: ص ٢٣ · الموضوع ١٣ (العلاج)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"jaundice","sec":"Haemolytic Disease of the Newborn","secar":"مرض التكسر المناعي (Rh و ABO)","q":"The antibody responsible for haemolytic disease of the newborn is:","qa":"الجسم المضاد المسؤول عن مرض التكسر عند المولود هو:","o":["IgM that cannot cross the placenta","IgA in breast milk","IgE attached to mast cells","IgG alloantibody that crosses the placenta"],"oa":["IgM اللي مش بيعدي المشيمة","IgA اللي في لبن الأم","IgE المربوط بالخلايا البدينة","IgG اللي بيعدي المشيمة"],"a":3,"w":"الـ IgG هو الوحيد اللي بيعدي حاجز المشيمة، فكرات دم الجنين بتتغطى بيه وتتكسر قبل الولادة وبعدها. الـ IgM كبير ومش بيعدي، فمش بيعمل HDN.","on":["IgM مش بيعدي المشيمة، فمش بيعمل HDN","IgA في اللبن مش بيعدي المشيمة كده","IgE للحساسية مش لتكسر الدم",""],"bs":["IgG","اللي بيعدي المشيمة = IgG"],"sl":"الملخص: ص ١٣ · الموضوع ٧ (HDN)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"jaundice","sec":"Haemolytic Disease of the Newborn","secar":"مرض التكسر المناعي (Rh و ABO)","q":"Rh haemolytic disease usually affects:","qa":"مرض Rh التكسري بيضرب عادة:","o":["The second and subsequent Rh-positive pregnancies","The first Rh-positive pregnancy","All pregnancies equally","Only ABO-incompatible babies"],"oa":["الحمل التاني واللي بعده الموجب","أول حمل موجب","كل الحملات بنفس النسبة","أطفال عدم توافق ABO بس"],"a":0,"w":"الأم السالبة الأولى بتتولد طفل موجب سليم، والأجسام المضادة بتتكون وقت الولادة (sensitization)، فالحمل التاني الموجب هو اللي بيتأثر.","on":["","أول حمل غالبًا سليم لأن التحسس لسه بيحصل وقت الولادة","الخطر بيزيد مع كل حمل بعد التحسس","ABO نوع تاني خالص"],"bs":["Rh","الحمل التاني الموجب"],"sl":"الملخص: ص ١٤ · الموضوع ٧ (خطوات مرض Rh)","bk":"مش في الكتاب (السلايد)"},{"k":"t","lec":"jaundice","sec":"Conjugated Hyperbilirubinaemia","secar":"الصفرا المقترنة","q":"Biliary atresia is classified as a hepatic cause of conjugated hyperbilirubinaemia.","qa":"رتق القناة المرارية بيتصنف كسبب كبدي للصفرا المقترنة.","a":1,"w":"غلط. الرتق بعد كبدي (post-hepatic) لأن المشكلة في القناة اللي بتوصّل العصارة، مش في خلايا الكبد. الأسباب الكبدية: التهاب الكبد المجهول، TORCH، galactosemia.","bs":["Post-hepatic","atresia ماسورة مش خلية"],"sl":"الملخص: ص ١٧ · الموضوع ٩","bk":"الكتاب: ص ٢٢ · سطر ١٦–١٧ (biliary atresia وcholedochal cyst تحت الصفرا المقترنة)"},{"k":"t","lec":"jaundice","sec":"Definition & Classification","secar":"التعريف والتصنيف","q":"No consultation is required in infants with physiological neonatal jaundice.","qa":"مفيش داعي لاستشارة في المولود اللي عنده صفرا فسيولوجية.","a":0,"w":"صح. الكتاب بيقول كده بالنص، والسبب إن الصفرا الفسيولوجية متوقعة وبتعدي لوحدها. لكن أي علامة من علامات المرضية بتغيّر الحكم على طول.","bs":["Physiological","الفسيولوجي مش محتاج استشارة"],"sl":"الملخص: ص ٦ · الموضوع ٢","bk":"الكتاب: ص ٢٢ · سطر ١٩–٢١ (Management: No consultation in physiologic jaundice)"},{"k":"m","lec":"cardio","sec":"VSD","secar":"العيب الحاجزي البطيني (VSD)","q":"Ventricular septal defect accounts for about which percentage of congenital heart disease?","qa":"العيب الحاجزي البطيني بيمثل حوالي كام في المية من عيوب القلب الخلقية؟","o":["5%","25%","10%","50%"],"oa":["٥٪","٢٥٪","١٠٪","٥٠٪"],"a":1,"w":"الكتاب بيقول VSD أشهر عيب خلقي في القلب وبيمثل ٢٥٪ من عيوب القلب الخلقية. السلايد بيقول أشهر عيب خلقي قلبي (حوالي ٣٠٪ إضافة).","on":["٥٪ رقم صغير جدًا","","١٠٪ مش الرقم المذكور","٥٠٪ أكتر من الحقيقة"],"bs":["25%","VSD ربع العيوب الخلقية"],"sl":"الملخص: ص ٤ · الموضوع ١ (VSD)","bk":"الكتاب: ص ٣٦ · سطر ٧–٨ (VSD is the most common cardiac malformation, 25% of CHD)"},{"k":"m","lec":"cardio","sec":"VSD","secar":"العيب الحاجزي البطيني (VSD)","q":"Cyanosis is defined as:","qa":"الزرقة بتتعرف إنها:","o":["Yellowish discoloration of skin and sclera","Pale skin due to anaemia","Bluish discoloration of skin and mucous membranes due to increased reduced haemoglobin","Redness of the skin due to fever"],"oa":["اصفرار الجلد وبياض العين","شحوب الجلد بسبب الأنيميا","ازرقاق الجلد والأغشية المخاطية بسبب زيادة الهيموجلوبين المختزل","احمرار الجلد بسبب الحرارة"],"a":2,"w":"الكتاب بيحدد الزرقة: ازرقاق في الجلد والأغشية المخاطية بسبب زيادة كمية الهيموجلوبين المختزل في الدم الشعري. مش شحوب ومش اصفرار.","on":["ده تعريف اليرقان","الشحوب نقص دم مش زرقة","","الاحمرار مش زرقة"],"bs":["Cyanosis","أزرق = هيموجلوبين مختزل"],"sl":"الملخص: ص ٣ · خريطة المحاضرة","bk":"الكتاب: ص ٣٦ · سطر ٤–٥ (Cyanosis definition)"},{"k":"m","lec":"cardio","sec":"VSD","secar":"العيب الحاجزي البطيني (VSD)","q":"A small ventricular septal defect is typically characterized by:","qa":"الفتحة الصغيرة في الحاجز البطيني بتتميز عادة بـ:","o":["Continuous machinery murmur","Severe cyanosis at birth","Absent heart sounds","No symptoms with a loud harsh holosystolic murmur"],"oa":["لغط مستمر صوت ماكينة","زرقة شديدة عند الولادة","اختفاء أصوات القلب","مفيش أعراض مع لغط قاسي طول الانقباض"],"a":3,"w":"الكتاب بيقول الفتحة الصغيرة: الطفل بدون أعراض، لكن فيه لغط قاسي عالي (holosystolic) عند الحد السفلي الأيسر من القص.","on":["اللغط المستمر من صفات PDA","VSD مش زراقي، والزرقة معناها انعكاس الشنت","أصوات القلب موجودة واللغط هو العلامة",""],"bs":["Small VSD","صغيرة = أعراض مفيش + لغط قاسي"],"sl":"الملخص: ص ٤ · الموضوع ١ (VSD)","bk":"الكتاب: ص ٣٧ · سطر ٢–٤ (Small VSD: asymptomatic + loud harsh holosystolic murmur)"},{"k":"m","lec":"cardio","sec":"VSD","secar":"العيب الحاجزي البطيني (VSD)","q":"Which of the following is a feature of a large VSD?","qa":"أنهي واحد من دول من علامات الفتحة الكبيرة في الحاجز؟","o":["Dyspnea, feeding difficulties and poor growth","Asymptomatic with normal growth","Isolated cyanosis with no murmur","High diastolic blood pressure"],"oa":["ضيق نفس وصعوبة رضاعة وضعف نمو","بدون أعراض ونمو طبيعي","زرقة لوحدها بدون لغط","ارتفاع الضغط الانبساطي"],"a":0,"w":"الكتاب بيعدد علامات الفتحة الكبيرة: ضيق نفس، صعوبة رضاعة، ضعف نمو، عدوى رئوية متكررة، وفشل قلب في الرضاعة المبكرة.","on":["","دي صورة الفتحة الصغيرة","الفتحة الكبيرة بتيجي بعلامات حمل زيادة مش زرقة","الضغط الانبساطي الواطي من صفات PDA"],"bs":["Large VSD","كبيرة = تعب رضاعة ووزن واقف"],"sl":"الملخص: ص ٥ · الموضوع ١ (VSD)","bk":"الكتاب: ص ٣٧ · سطر ٥–٨ (Large VSD clinical features)"},{"k":"m","lec":"cardio","sec":"VSD","secar":"العيب الحاجزي البطيني (VSD)","q":"The best investigation to confirm a ventricular septal defect is:","qa":"أحسن فحص لتأكيد العيب الحاجزي البطيني هو:","o":["Chest X-ray","Echocardiography","Electrocardiography","Throat culture"],"oa":["أشعة صدر","إيكو على القلب","رسم قلب","مزرعة حلق"],"a":1,"w":"الكتاب بيقول التشخيص: echocardiography. الأشعة والرسم بيساعدوا لكن الإيكو هو اللي بيشوف العيب نفسه.","on":["الأشعة بتوريك حجم القلب مش الفتحة","","الرسم بيفيد في اضطراب النظم","مزرعة الحلق للحمى الروماتيزمية"],"bs":["Echocardiography","الإيكو = التشخيص"],"sl":"الملخص: ص ٥ · الموضوع ١ (VSD)","bk":"الكتاب: ص ٣٧ · سطر ١٧–١٨ (Diagnosis: Echo cardiography)"},{"k":"m","lec":"cardio","sec":"VSD","secar":"العيب الحاجزي البطيني (VSD)","q":"Infective endocarditis complicating VSD occurs on:","qa":"التهاب الشغاف المصاحب للـ VSD بيحصل على:","o":["The left ventricular side","The aortic valve only","The right ventricular side","The tricuspid valve only"],"oa":["الناحية اليسرى من البطين","الصمام الأورطي بس","الناحية اليمنى من البطين","الصمام التريكسبد بس"],"a":2,"w":"السلايد بيقول الناحية اليمنى من البطين (rt. ventricular side) لأن الدم بيعدي بسرعة على حافة الفتحة فيعمل جرح صغير والجراثيم تستقر فيه. امشي على كلام السلايد.","on":["السلايد بيحدد اليمين مش الشمال","الأورطي في قصور الأورطي مش الالتهاب","","التريكسبد مش مكانه في السلايد"],"bs":["Endocarditis","على الناحية اليمين"],"sl":"الملخص: ص ٤ · الموضوع ١ (مضاعفات VSD)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"cardio","sec":"VSD","secar":"العيب الحاجزي البطيني (VSD)","q":"Why is VSD not a cyanotic defect?","qa":"ليه الـ VSD مش عيب زراقي؟","o":["Because the shunt is right to left","Because the aorta is overriding","Because the pulmonary artery is stenosed","Because blood shunts left to right and systemic blood is still oxygenated"],"oa":["لأن الشنت من اليمين للشمال","لأن الأورطى راكبة","لأن الشريان الرئوي ضيق","لأن الدم بيتحول من الشمال لليمين والدم اللي رايح للجسم لسه مؤكسج"],"a":3,"w":"ضغط البطين الأيسر أعلى، فالدم بيمشي من الشمال لليمين ويروح للرئة، والدم اللي رايح للجسم لسه مؤكسج. لو ظهرت زرقة يبقى الشنت انعكس أو فيه عيب تاني.","on":["الشنت من اليمين للشمال هو اللي بيعمل الزرقة","الأورطى الراكبة في TOF","ضيق الشريان الرئوي في TOF",""],"bs":["Left to right","شمال ← يمين = مش زراقي"],"sl":"الملخص: ص ٤–٥ · الموضوع ١ (ليه VSD مش زراقي)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"cardio","sec":"VSD","secar":"العيب الحاجزي البطيني (VSD)","q":"The treatment of a small asymptomatic VSD in infancy is:","qa":"علاج الفتحة الصغيرة بدون أعراض في الرضاعة هو:","o":["No intervention, only follow up","Immediate surgical closure","Exchange transfusion","Indomethacin"],"oa":["مفيش تدخل، متابعة بس","إغلاق جراحي فوري","نقل دم تبادلي","إندوميثاسين"],"a":0,"w":"السلايد بيقول nothing if VSD is small، لأن كتير من الفتحات الصغيرة بتقفل لوحدها في أول سنتين. دي متابعة مش إهمال، مع تعليم الأم علامات فشل القلب.","on":["","الجراحة للفتحة الكبيرة أو الأعراض غير المحتملة","نقل الدم التبادلي للصفرا الشديدة","الإندوميثاسين بيقفل القناة الشريانية مش الفتحة"],"bs":["Nothing if small","صغيرة = متابعة"],"sl":"الملخص: ص ٦ · الموضوع ١ (علاج VSD)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"cardio","sec":"PDA","secar":"القناة الشريانية المفتوحة (PDA)","q":"Functional closure of the ductus arteriosus normally occurs:","qa":"الإغلاق الوظيفي للقناة الشريانية بيحصل طبيعي:","o":["During fetal life","Soon after birth","At 6 months of age","Only after the first year"],"oa":["أثناء الحياة الجنينية","بعد الولادة بشوية","عند عمر ٦ شهور","بعد أول سنة بس"],"a":1,"w":"الكتاب بيقول القناة بتوصل دم الرئة للأورطى في الحياة الجنينية، والإغلاق الوظيفي بيحصل طبيعي بعد الولادة بشوية.","on":["في الحياة الجنينية القناة مفتوحة طبيعي","","٦ شهور متأخر جدًا","سنة كمان متأخر"],"bs":["Functional closure","بتقفل بعد الولادة"],"sl":"الملخص: ص ٧ · الموضوع ١ (PDA)","bk":"الكتاب: ص ٣٨ · سطر ٨–٩ (Functional closure soon after birth)"},{"k":"m","lec":"cardio","sec":"PDA","secar":"القناة الشريانية المفتوحة (PDA)","q":"A PDA persisting beyond the first few weeks in a term infant:","qa":"القناة اللي بتفضل مفتوحة بعد أول أسابيع في طفل تام:","o":["Has a normal structure and closes spontaneously","Always closes with indomethacin","Has a structurally abnormal wall and rarely closes spontaneously","Needs no treatment"],"oa":["تركيبها طبيعي وبتقفل لوحدها","دايمًا بتقفل بالإندوميثاسين","حيطانها غير طبيعية ونادرًا بتقفل لوحدها","مش محتاجة علاج"],"a":2,"w":"الكتاب بيقول في الطفل التام اللي عنده PDA حيطة القناة تكون غير طبيعية، وعشان كده نادرًا بتقفل لوحدها أو بالدوا. ده عكس المبتسر.","on":["دي صورة المبتسر","الإندوميثاسين للمبتسرين غالبًا","","الكتاب بيقول محتاجة إغلاق"],"bs":["Term PDA","التام: حيطة غير طبيعية"],"sl":"الملخص: ص ٩ · الموضوع ١ (علاج PDA)","bk":"الكتاب: ص ٣٨ · سطر ١١–١٦ (term PDA structurally abnormal, rarely closes)"},{"k":"m","lec":"cardio","sec":"PDA","secar":"القناة الشريانية المفتوحة (PDA)","q":"In premature infants, a PDA usually:","qa":"في الأطفال المبتسرين، القناة الشريانية عادة:","o":["Has abnormal structure and never closes","Causes immediate cyanosis","Requires surgery in all cases","Has a normal structure and closes spontaneously in most instances"],"oa":["تركيبها غير طبيعي وعمرها ما بتقفل","بتعمل زرقة فورية","محتاجة جراحة في كل الحالات","تركيبها طبيعي وبتقفل لوحدها في أغلب الحالات"],"a":3,"w":"الكتاب بيقول PDA مشكلة شائعة في المبتسرين، وتركيبها عادة طبيعي، والإغلاق التلقائي بيحصل في أغلب الحالات. وعشان كده الإندوميثاسين بيفيد هنا.","on":["ده عكس المكتوب","PDA مش زراقي، الشنت شمال ← يمين","الجراحة/القسطرة لما ما تقفلش",""],"bs":["Preterm PDA","المبتسر: بتقفل لوحدها"],"sl":"الملخص: ص ٧–٩ · الموضوع ١ (PDA)","bk":"الكتاب: ص ٣٨ · سطر ١٨–٢٠ (PDA common in premature, normal structure, closes)"},{"k":"m","lec":"cardio","sec":"PDA","secar":"القناة الشريانية المفتوحة (PDA)","q":"The classic murmur of PDA is:","qa":"اللغط الكلاسيكي للـ PDA هو:","o":["A continuous machinery murmur at the 2nd left intercostal space","A pansystolic murmur at the apex","A diastolic murmur at the apex","No murmur at all"],"oa":["لغط مستمر صوت ماكينة في المسافة الوربية التانية يسار","لغط انقباضي في القمة","لغط انبساطي في القمة","مفيش لغط خالص"],"a":0,"w":"السلايد والكتاب بيقولوا اللغط مستمر (continuous) بصوت ماكينة، في المسافة الوربية التانية يسار، وبيوصل لأسفل القص أو الترقوة اليسار. مستمر لأنه شغال في الانقباض والانبساط.","on":["","اللغط الانقباضي القاسي تحت القص من صفات VSD","اللغط الانبساطي في القمة مش وصف PDA","PDA ليه لغط واضح"],"bs":["Continuous machinery","ماكينة مش بتقف = PDA"],"sl":"الملخص: ص ٨ · الموضوع ١ (أعراض PDA)","bk":"الكتاب: ص ٣٨ · سطر ٣ (PDA) مع السلايد للوصف التفصيلي"},{"k":"m","lec":"cardio","sec":"PDA","secar":"القناة الشريانية المفتوحة (PDA)","q":"The low diastolic blood pressure in PDA is due to:","qa":"الضغط الانبساطي الواطي في الـ PDA سببه:","o":["Left ventricular failure only","Continued flow from the aorta to the pulmonary artery during diastole","Pulmonary stenosis","Increased systemic vascular resistance"],"oa":["فشل البطين الأيسر بس","استمرار مرور الدم من الأورطى للشريان الرئوي وقت الانبساط","ضيق الشريان الرئوي","زيادة المقاومة الطرفية"],"a":1,"w":"الدم بيفضل يسرب من الأورطى للرئة حتى وقت الانبساط، فالضغط الانبساطي بيوطى والفرق بين الانقباضي والانبساطي بيكبر، فالنبض يبقى قوي (bounding).","on":["فشل القلب ممكن يحصل لكنه مش سبب الضغط الواطي","","ضيق الشريان الرئوي في TOF","زيادة المقاومة بترفع الضغط مش توطيه"],"bs":["Low diastolic BP","سرب وقت الانبساط"],"sl":"الملخص: ص ٨ · الموضوع ١ (أعراض PDA)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"cardio","sec":"PDA","secar":"القناة الشريانية المفتوحة (PDA)","q":"The drug used to close a PDA in preterm infants is:","qa":"الدواء اللي بيقفل القناة الشريانية في المبتسرين هو:","o":["Prostaglandin E1","Digoxin","Indomethacin","Phenobarbital"],"oa":["بروستاجلاندين E1","ديكوكسين","إندوميثاسين","فينوباربيتال"],"a":2,"w":"الإندوميثاسين مثبط للبروستاجلاندين وبيقفل القناة، وهو للمبتسرين. البروستاجلاندين بيعمل العكس: بيفتح القناة ويحافظ عليها.","on":["البروستاجلاندين بيفتح القناة مش بيقفلها","الديجوكسين لفشل القلب","","الفينوباربيتال لتحسين تمثيل البيليروبين في الصفرا"],"bs":["Indomethacin","إندو = يقفل"],"sl":"الملخص: ص ٩ · الموضوع ١ (علاج PDA)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"cardio","sec":"TOF","secar":"رباعية فالو (TOF)","q":"The commonest cyanotic congenital heart disease is:","qa":"أشهر عيب خلقي قلبي زراقي هو:","o":["Ventricular septal defect","Patent ductus arteriosus","Atrial septal defect","Tetralogy of Fallot"],"oa":["العيب الحاجزي البطيني","القناة الشريانية المفتوحة","عيب الحاجز الأذيني","رباعية فالو"],"a":3,"w":"الكتاب بيقول رباعية فالو هي أشهر عيب خلقي قلبي زراقي. أما VSD فهو أشهر عيب خلقي قلبي بشكل عام لكنه غير زراقي.","on":["VSD أشهر بشكل عام لكنه غير زراقي","PDA غير زراقي","عيب الحاجز الأذيني غير زراقي",""],"bs":["TOF","أشهر زراقي = TOF"],"sl":"الملخص: ص ١٠ · الموضوع ٢ (TOF)","bk":"الكتاب: ص ٣٨ · سطر ٢٢–٢٣ (The commonest cyanotic congenital heart disease)"},{"k":"m","lec":"cardio","sec":"TOF","secar":"رباعية فالو (TOF)","q":"Which of the following is NOT one of the four defects of Tetralogy of Fallot?","qa":"أنهي واحد من دول مش من العيوب الأربعة في رباعية فالو؟","o":["Left ventricular hypertrophy","Pulmonary stenosis","Overriding of the aorta","Ventricular septal defect"],"oa":["تضخم البطين الأيسر","ضيق الشريان الرئوي","أورطى راكبة","فتحة في الحاجز البطيني"],"a":0,"w":"العيوب الأربعة: VSD، ضيق مخرج البطين الأيمن (الرئوي)، أورطى راكبة، وتضخم البطين الأيمن (RVH). التضخم في السلايد للبطين الأيمن مش الأيسر.","on":["","ده تاني عيب","ده تالت عيب","ده أول عيب من الأربعة"],"bs":["RVH","التضخم للأيمن مش للأيسر"],"sl":"الملخص: ص ١٠ · الموضوع ٢ (عيوب TOF الأربعة)","bk":"الكتاب: ص ٣٩ · سطر ١–٦ (الأربعة: VSD, RVOT obstruction, overriding aorta, RVH)"},{"k":"m","lec":"cardio","sec":"TOF","secar":"رباعية فالو (TOF)","q":"In Tetralogy of Fallot, the severity of cyanosis is determined by:","qa":"في رباعية فالو، شدة الزرقة بتتحدد بـ:","o":["The size of the VSD","The degree of pulmonary stenosis","The size of the aorta","The heart rate"],"oa":["حجم الفتحة في الحاجز","درجة ضيق الشريان الرئوي","حجم الأورطى","سرعة ضربات القلب"],"a":1,"w":"الضيق الرئوي هو اللي بيحدد شدة الزرقة، مش حجم الفتحة. كل ما الباب يضيق أكتر، الدم ياخد طريق الفتحة للجسم والزرقة تزيد.","on":["حجم الفتحة مش اللي بيحدد الشدة","","حجم الأورطى مش المحدد في السلايد","سرعة القلب مش المحدد"],"bs":["Pulmonary stenosis","الضيق الرئوي بيحدد الشدة"],"sl":"الملخص: ص ١٠ · الموضوع ٢ (TOF)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"cardio","sec":"TOF","secar":"رباعية فالو (TOF)","q":"A cyanotic (hypercyanotic) spell in Tetralogy of Fallot consists of:","qa":"أزمة الزرقة في رباعية فالو بتتكون من:","o":["Fever and joint pain","Slow breathing and a louder murmur","Hyperpnea, worsening cyanosis and disappearance of the heart murmur","Bradycardia and hypertension"],"oa":["حرارة وألم مفاصل","تنفس بطيء ولغط أعلى","تنفس سريع وعميق، زرقة بتزيد، واختفاء لغط القلب","بطء ضربات وارتفاع ضغط"],"a":2,"w":"الكتاب والسلايد: الأزمة بتحصل مع العياط أو النشاط، وبتتكون من hyperpnea وزرقة بتزيد واختفاء اللغط. اختفاء اللغط علامة خطر لأنه معناه إن الدم مش بيعدي على الشريان الرئوي.","on":["دي صورة حمى روماتيزمية","اللغط بيختفي مش بيزيد","","مش وصف الأزمة"],"bs":["Blue spell","يعيط ← يزرق ← اللغط يختفي"],"sl":"الملخص: ص ١١ · الموضوع ٢ (blue spells)","bk":"الكتاب: ص ٣٩ · سطر ١٢–١٦ (Blue spells: hyperpnea, worsening cyanosis, disappearance of murmur)"},{"k":"m","lec":"cardio","sec":"TOF","secar":"رباعية فالو (TOF)","q":"Squatting relieves cyanosis in Tetralogy of Fallot because it:","qa":"القرفصاء بتقلل الزرقة في رباعية فالو لأنها:","o":["Decreases systemic vascular resistance","Slows the heart rate","Increases pulmonary blood flow directly","Increases systemic resistance and decreases the right-to-left shunt"],"oa":["بتقلل المقاومة الطرفية","بتقلل سرعة القلب","بتزود الدم للرئة مباشرة","بتزود المقاومة الطرفية فالشنت من اليمين للشمال بيقل"],"a":3,"w":"القرفصاء بتزود مقاومة تدفق الدم للجسم، فالشنت عبر الفتحة بيقل، والدم الواصل للجسم بيبقى أقل نقصانًا في الأكسجين. عشان كده في الأزمة بنحط الطفل في وضع الركبة على الصدر.","on":["بالعكس، لو قلت المقاومة الشنت هيزيد","سرعة القلب مش تفسير السلايد","التأثير مش مباشر على الرئة",""],"bs":["Squatting","مقاومة أعلى ← شنت أقل"],"sl":"الملخص: ص ١١ · الموضوع ٢ (squatting)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"cardio","sec":"TOF","secar":"رباعية فالو (TOF)","q":"Cerebral thrombosis in Tetralogy of Fallot is common in the presence of:","qa":"جلطات المخ في رباعية فالو شائعة مع:","o":["Extreme polycythaemia and dehydration","Anaemia and overhydration","Low haematocrit","Hypertension"],"oa":["كثرة حمراء شديدة وجفاف","أنيميا وزيادة سوائل","هيماتوكريت واطي","ارتفاع ضغط"],"a":0,"w":"الجسم بيصنع كرات حمراء زيادة ليعوض قلة الأكسجين فالدم يبقى تقيل، ولو الطفل نشف أو عيّط كتير الدم يلزق وتعمل جلطة في المخ. الشرطين مع بعض: polycythemia + dehydration.","on":["","دي عوامل تقلل اللزوجة","هيماتوكريت واطي مش بيزود اللزوجة","الضغط مش من الشرطين"],"bs":["Cerebral thrombosis","دم تقيل + جفاف"],"sl":"الملخص: ص ١٢ · الموضوع ٢ (مضاعفات TOF)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"cardio","sec":"Rheumatic Fever","secar":"الحمى الروماتيزمية","q":"Which of the following is a major Jones criterion for rheumatic fever?","qa":"أنهي واحد من دول معيار كبير (major) في معايير جونز؟","o":["Fever","Subcutaneous nodules","Arthralgia","Prolonged PR interval"],"oa":["حرارة","عقد تحت الجلد","ألم مفاصل","طول فترة PR في رسم القلب"],"a":1,"w":"المعايير الكبيرة الخمسة: arthritis، carditis، rheumatic chorea، erythema marginatum، subcutaneous nodules. الحرارة وألم المفاصل وطول PR كلهم معايير صغيرة.","on":["حرارة = minor","","ألم مفاصل بدون تورم = minor","طول PR = minor"],"bs":["Subcutaneous nodules","العقد = major"],"sl":"الملخص: ص ١٧ · الموضوع ٤ (معايير جونز)","bk":"الكتاب: ص ٤٠ · سطر ١–٦ (Major criteria: arthritis, carditis, chorea, erythema marginatum, nodules)"},{"k":"m","lec":"cardio","sec":"Rheumatic Fever","secar":"الحمى الروماتيزمية","q":"Diagnosis of acute rheumatic fever requires:","qa":"تشخيص الحمى الروماتيزمية الحادة بيتطلب:","o":["Two major criteria only","One minor criterion plus fever","Two major, or one major and two minor criteria, plus evidence of recent streptococcal infection","A positive throat culture alone"],"oa":["معيارين كبار بس","معيار صغير واحد مع حرارة","معيارين كبار، أو معيار كبير واثنين صغار، مع دليل على عدوى سبحية حديثة","مزرعة حلق موجبة لوحدها"],"a":2,"w":"الكتاب والسلايد: التشخيص بمعيارين كبار، أو معيار كبير واثنين صغار، مع دليل على عدوى سبحية حديثة (ASO أو مزرعة حلق).","on":["ناقص دليل العدوى السبحية","مش كفاية","","مزرعة الحلق لوحدها مش تشخيص"],"bs":["2 major or 1 major + 2 minor","+ دليل سبحي"],"sl":"الملخص: ص ١٧ · الموضوع ٤ (معايير جونز)","bk":"الكتاب: ص ٤٠ · سطر ١٦–١٩ (Diagnosis: two major or one major + two minor + evidence of strep)"},{"k":"m","lec":"cardio","sec":"Rheumatic Fever","secar":"الحمى الروماتيزمية","q":"Secondary prophylaxis of rheumatic fever is given as:","qa":"الوقاية الثانوية من الحمى الروماتيزمية بتتعمل بـ:","o":["Oral penicillin V daily","Erythromycin every week for one year","A single dose of penicillin for life","Benzathine penicillin 1.2 million IU intramuscularly every 2-4 weeks"],"oa":["بنسلين في بؤخذ كل يوم","إريثرومايسين كل أسبوع لمدة سنة","جرعة واحدة بنسلين تكفي العمر كله","بنزاثين بنسلين ١٫٢ مليون وحدة عضل كل ٢–٤ أسابيع"],"a":3,"w":"السلايد والكتاب: بنزاثين بنسلين ١٫٢ مليون وحدة بالعضل كل ٢–٤ أسابيع. الحقنة بتفضل في الجسم أسابيع عشان كده بتتكرر. الإريثرومايسين بديل لو فيه حساسية بنسلين.","on":["السلايد بيقول عضل مش شرب يومي","الإريثرومايسين بديل للحساسية مش نظام وقاية أسبوعي","مفيش جرعة واحدة للعمر",""],"bs":["1.2 million IU","١٫٢ مليون عضل كل ٢–٤ أسابيع"],"sl":"الملخص: ص ٢٤ · الموضوع ٤ (الوقاية)","bk":"الكتاب: ص ٤١ · سطر ١٩–٢٢ (Benzoyl penicillin 1,200,000 IU IM every 2-4 weeks)"},{"k":"m","lec":"cardio","sec":"Rheumatic Fever","secar":"الحمى الروماتيزمية","q":"Arthritis in acute rheumatic fever is characterized by:","qa":"التهاب المفاصل في الحمى الروماتيزمية بيتصف بـ:","o":["Fleeting migratory polyarthritis of large joints without chronic deformity","Persistent arthritis of small joints with permanent deformity","Suppurative arthritis of one joint","Morning stiffness only"],"oa":["التهاب متعدد مهاجر في المفاصل الكبيرة بدون تشوه مزمن","التهاب ثابت في المفاصل الصغيرة بتشوه دائم","التهاب قيحي في مفصل واحد","تيبس صباحي بس"],"a":0,"w":"السلايد: التهاب متعدد مهاجر في المفاصل الكبيرة (ركبة، كاحل، كوع، رسغ)، مؤلم جدًا، وبيحصل في ٨٠٪، ومش بيتطور لمرض مزمن ولا بيسيب تشوه.","on":["","المفاصل الكبيرة بس، ومفيش تشوه","مش قيحي ومش مفصل واحد","التيبس الصباحي مش وصفه"],"bs":["Migratory","بيتنقل ومش بيشوه"],"sl":"الملخص: ص ١٨ · الموضوع ٤ (Arthritis)","bk":"الكتاب: ص ٤٠ · سطر ٢ (Arthritis كمعيار كبير)"},{"k":"t","lec":"cardio","sec":"PDA","secar":"القناة الشريانية المفتوحة (PDA)","q":"The murmur of patent ductus arteriosus is systolic only.","qa":"لغط القناة الشريانية المفتوحة انقباضي بس.","a":1,"w":"غلط. لغط الـ PDA مستمر (continuous) بصوت ماكينة، لأنه شغال في الانقباض والانبساط. لو السؤال قال systolic only يبقى مش PDA.","bs":["Continuous","مستمر مش انقباضي بس"],"sl":"الملخص: ص ٨ · الموضوع ١ (أعراض PDA)","bk":"مش في الكتاب (السلايد)"},{"k":"t","lec":"cardio","sec":"Rheumatic Fever","secar":"الحمى الروماتيزمية","q":"Subcutaneous nodules in rheumatic fever are painful.","qa":"العقد تحت الجلد في الحمى الروماتيزمية مؤلمة.","a":1,"w":"غلط. العقد غير مؤلمة، بحجم الحبة، ومحسوسة بالصوابع، وعلى الأسطح الباسطة للمفاصل والعمود الفقري واللوح وفروة الرأس، ومرتبطة دايمًا بالتهاب قلب شديد.","bs":["Painless","غير مؤلمة"],"sl":"الملخص: ص ٢٢ · الموضوع ٤ (Subcutaneous nodules)","bk":"مش في الكتاب (السلايد)"},{"k":"t","lec":"cardio","sec":"VSD","secar":"العيب الحاجزي البطيني (VSD)","q":"Ventricular septal defect is an acyanotic congenital heart disease.","qa":"العيب الحاجزي البطيني عيب خلقي غير زراقي.","a":0,"w":"صح. الشنت من الشمال لليمين والدم اللي رايح للجسم لسه مؤكسج. لو ظهرت زرقة في طفل عنده VSD يبقى الشنت انعكس (Eisenmenger) أو فيه عيب تاني.","bs":["Acyanotic","VSD غير زراقي"],"sl":"الملخص: ص ٤–٥ · الموضوع ١ (VSD)","bk":"الكتاب: ص ٣٦ · سطر ١–٣ (تصنيف العيوب الخلقية: acyanotic وcyanotic)"},{"k":"t","lec":"cardio","sec":"Rheumatic Fever","secar":"الحمى الروماتيزمية","q":"Rheumatic fever is a congenital heart disease.","qa":"الحمى الروماتيزمية عيب خلقي في القلب.","a":1,"w":"غلط. الحمى الروماتيزمية مرض مناعي مكتسب بييجي بعد التهاب حلق بالمكورات السبحية المجموعة A بحوالي ٢–٣ أسابيع، ومش عيب خلقي ولا عدوى مباشرة في القلب.","bs":["Acquired","مكتسبة مش خلقية"],"sl":"الملخص: ص ١٦ · الموضوع ٤ (الحمى الروماتيزمية)","bk":"مش في الكتاب (السلايد)"},{"k":"t","lec":"cardio","sec":"Rheumatic Fever","secar":"الحمى الروماتيزمية","q":"Prophylaxis of rheumatic fever is continued for 5 years from the last attack, up to 18 years of age.","qa":"الوقاية من الحمى الروماتيزمية بتكمل ٥ سنين من آخر هجمة، لحد سن ١٨ سنة.","a":0,"w":"صح. السلايد: ٥ سنين من آخر هجمة، ولحد ١٨ سنة، وطول العمر لو فيه مرض صمامي روماتيزمي. والعد بيبدأ من آخر هجمة مش من أول يوم علاج.","bs":["5 years / 18 years","٥ سنين من آخر هجمة لحد ١٨"],"sl":"الملخص: ص ٢٤ · الموضوع ٤ (الوقاية)","bk":"مش في الكتاب (السلايد)"},{"k":"t","lec":"cardio","sec":"Rheumatic Fever","secar":"الحمى الروماتيزمية","q":"Rheumatic chorea may appear up to 6 months after the attack of rheumatic fever.","qa":"الرقص الروماتيزمي ممكن يظهر لحد ٦ شهور بعد هجمة الحمى الروماتيزمية.","a":0,"w":"صح. الرقص أطول الأعراض تأخيرًا (لحد ٦ شهور بعد الهجمة)، وغالبًا في البنات من ١ لـ ١٥ سنة، وبيظهر كترنح وتدهور في الكتابة وتقلب مزاج وتكشير في الوجه.","bs":["6 months","الرقص بييجي متأخر"],"sl":"الملخص: ص ٢٠ · الموضوع ٤ (Rheumatic chorea)","bk":"مش في الكتاب (السلايد)"},{"k":"m","lec":"hemophilia","sec":"Definition & Inheritance","secar":"التعريف والوراثة","q":"The commonest hereditary coagulation disorder is:","qa":"أشهر اضطراب وراثي في تجلط الدم هو:","o":["Hemophilia A","Hemophilia C","ITP","Hemophilia B"],"oa":["الهيموفيليا A","الهيموفيليا C","ITP (نقص الصفائح المناعي)","الهيموفيليا B"],"a":0,"w":"الكتاب بيقول إن Hemophilia A هو أشهر hereditary coagulation disorder. وITP مكتسب مش وراثي، وB وC أقل شيوعًا.","on":["","C أقل شيوعًا من A","ITP مكتسب (immune) مش وراثي","B أقل شيوعًا من A"],"bs":["Hemophilia A","أشهر اضطراب وراثي = A"],"sl":"البنك: ص ٥ · سؤال ١٦","bk":"الكتاب: ص ١٥ · سطر ٣ (Commonest hereditary coagulation disorder)"},{"k":"m","lec":"hemophilia","sec":"Definition & Inheritance","secar":"التعريف والوراثة","q":"Hemophilia A is due to deficiency of:","qa":"الهيموفيليا A بتحصل بسبب نقص:","o":["factor IX","factor VIII","factor XII","factor XI"],"oa":["العامل التاسع","العامل الثامن","العامل الثاني عشر","العامل الحادي عشر"],"a":1,"w":"A = نقص factor VIII (Anti-hemophilic globulin). العامل IX بتاع B، والعامل XI بتاع C.","on":["factor IX = Hemophilia B","","factor XII مش من أنواع الهيموفيليا","factor XI = Hemophilia C"],"bs":["Factor VIII","A ← العامل الثامن"],"sl":"البنك: ص ٥ · سؤال ١٧","bk":"الكتاب: ص ١٥ · سطر ٤ (deficiency of factor VIII)"},{"k":"m","lec":"hemophilia","sec":"Definition & Inheritance","secar":"التعريف والوراثة","q":"Hemophilia A is inherited as:","qa":"الهيموفيليا A بتتورث بطريقة:","o":["autosomal dominant","autosomal recessive","X-linked dominant","X-linked recessive"],"oa":["سائدة جسمية","متنحية جسمية","سائدة مرتبطة بـ X","متنحية مرتبطة بـ X"],"a":3,"w":"الوراثة X-linked recessive، فبتأثر في الذكور بس والإناث بتكون حاملة.","on":["autosomal dominant مش وراثة الهيموفيليا","autosomal recessive دي وراثة Hemophilia C","X-linked dominant غلط، A متنحية",""],"bs":["X-linked recessive","وراثة A = X-linked recessive"],"sl":"البنك: ص ٥ · سؤال ١٨","bk":"الكتاب: ص ١٥ · سطر ٧ (inherited as X-linked recessive)"},{"k":"m","lec":"hemophilia","sec":"Definition & Inheritance","secar":"التعريف والوراثة","q":"In hemophilia A:","qa":"في الهيموفيليا A:","o":["males are carriers only","males are affected and females are carriers","both sexes are equally affected","females only are affected"],"oa":["الذكور حاملين بس","الذكور مصابين والإناث حاملات","الجنسين بيتأثروا بالتساوي","الإناث بس اللي بيتأثروا"],"a":1,"w":"لأنها X-linked recessive: الذكر عنده X واحد فبيتأثر، والأنثى عندها X سليم فبتكون carrier.","on":["الذكور بيتأثروا مش حاملين","","مش بالتساوي، الذكور أكتر","الإناث حاملات مش مصابات"],"bs":["males affected · females carriers","ذكور مصابين · إناث حاملات"],"sl":"البنك: ص ٥ · سؤال ١٩","bk":"الكتاب: ص ١٥ · سطر ٨ (affects males only, females are carriers)"},{"k":"m","lec":"hemophilia","sec":"Joint Bleeding","secar":"نزيف المفاصل","q":"Bleeding inside the joint cavity is called:","qa":"النزيف جوه تجويف المفصل اسمه:","o":["hematuria","hemarthrosis","ecchymosis","epistaxis"],"oa":["دم في البول","نزيف داخل المفصل","كدمات جلدية","رعاف"],"a":1,"w":"hemarthrosis = نزيف داخل تجويف المفصل، وهي العلامة المميزة للهيموفيليا في المفاصل الكبيرة.","on":["hematuria = دم في البول","","ecchymosis = كدمات في الجلد","epistaxis = نزيف من الأنف"],"bs":["Hemarthrosis","نزيف جوه المفصل = hemarthrosis"],"sl":"البنك: ص ٥ · سؤال ٢٠","bk":"الكتاب: ص ١٦ · سطر ١ (Hemoarthrosis = bleeding in joint cavity)"},{"k":"m","lec":"hemophilia","sec":"Joint Bleeding","secar":"نزيف المفاصل","q":"The joints commonly affected by hemarthrosis are:","qa":"المفاصل اللي بتتأثر بنزيف المفاصل عادةً هي:","o":["knee, ankle and elbow","fingers and toes","wrist and ribs","jaw and spine"],"oa":["الركبة والكاحل والكوع","الصوابع","الرسغ والضلوع","الفك والعمود الفقري"],"a":0,"w":"الكتاب بيحدد المفاصل الكبيرة: knee وankle وelbow، ومعاها عرَج ومحدودية حركة بسبب ankylosis.","on":["","الصوابع مش من المفاصل الكبيرة اللي بيذكرها الكتاب","الرسغ والضلوع مش في قائمة الكتاب","الفك والعمود الفقري مش في القائمة"],"bs":["knee, ankle, elbow","المفاصل الكبيرة: ركبة · كاحل · كوع"],"sl":"البنك: ص ٥ · سؤال ٢١","bk":"الكتاب: ص ١٦ · سطر ١ (big joints: knee, ankle and elbow)"},{"k":"m","lec":"hemophilia","sec":"Clinical Picture","secar":"الصورة السريرية","q":"A boy has prolonged bleeding after circumcision and a swollen, hot, painful knee. The most likely diagnosis is:","qa":"ولد عنده نزيف مطوّل بعد الختان وركبة متورمة وسخنة ومؤلمة. أشهر تشخيص:","o":["Iron deficiency anemia","Hemophilia","Thalassemia","ITP"],"oa":["أنيميا نقص الحديد","الهيموفيليا","الثلاسيميا","ITP"],"a":1,"w":"نزيف مطوّل بعد الختان + hemarthrosis في مفصل كبير = هيموفيليا. الكتاب بيذكر الختان كسبب نزيف، والمفصل المتورم السخن المؤلم كصورة الـ hemarthrosis.","on":["الأنيميا مش بتعمل نزيف مطوّل","","الثلاسيميا مش بتعمل نزيف في المفصل","ITP بيعمل petechiae وكدمات جلدية مش hemarthrosis"],"bs":["Circumcision + hemarthrosis","نزيف بعد الختان + مفصل = hemophilia"],"sl":"البنك: ص ٥ · سؤال ٢٩","bk":"الكتاب: ص ١٥ · سطر ١٢ (bleeding after circumcision)"},{"k":"m","lec":"hemophilia","sec":"Investigations","secar":"الفحوصات","q":"Which investigation is prolonged in hemophilia?","qa":"أنهي فحص بيكون مطوّل في الهيموفيليا؟","o":["Platelet count","Activated partial thromboplastin time (APTT)","Urine protein ratio","Osmotic fragility"],"oa":["عدد الصفائح","زمن الثرومبوبلاستين الجزئي المنشّط (APTT)","نسبة البروتين في البول","هشاشة كرات الدم (Osmotic fragility)"],"a":1,"w":"الهيموفيليا مشكلة في عوامل التجلط الداخلية، فـ APTT بيطول (وCT كمان)، وعدد الصفائح يفضل طبيعي.","on":["عدد الصفائح طبيعي في الهيموفيليا","","نسبة البروتين في البول مالهاش علاقة","Osmotic fragility بتاعة التكسر الكروي (spherocytosis)"],"bs":["Prolonged APTT","APTT هو اللي بيطول"],"sl":"البنك: ص ٥ · سؤال ٢٢","bk":"الكتاب: ص ١٦ · سطر ٤ (Prolonged APTT)"},{"k":"m","lec":"hemophilia","sec":"Treatment","secar":"العلاج","q":"Which of the following should be AVOIDED in a child with hemophilia?","qa":"أنهي حاجة لازم نتجنبها في الطفل اللي عنده هيموفيليا؟","o":["Cold compresses","Rest of the joint","Intramuscular injections","Pressure bandage"],"oa":["كمادات باردة","راحة المفصل","الحقن العضلي","رباط ضاغط"],"a":2,"w":"الكتاب في general measures بيقول نتجنب: trauma وIM injections والعمليات، لأن الحقن العضلي بيعمل نزيف جوه العضلة.","on":["الكمادات الباردة جزء من العلاج","راحة المفصل مطلوبة","","الرباط الضاغط من الإجراءات الموضعية المطلوبة"],"bs":["Avoid IM injections","نتجنب الحقن العضلي"],"sl":"البنك: ص ٥ · سؤال ٢٣","bk":"الكتاب: ص ١٧ · سطر ٤ (Avoid: trauma, I.M injections)"},{"k":"m","lec":"hemophilia","sec":"Treatment","secar":"العلاج","q":"Physiotherapy after hemarthrosis is done to avoid:","qa":"العلاج الطبيعي بعد نزيف المفصل بيتعمل عشان نتجنب:","o":["jaundice","hypertension","infection","ankylosis"],"oa":["الصفرا","ارتفاع ضغط الدم","العدوى","تيبّس المفصل (ankylosis)"],"a":3,"w":"العلاج الطبيعي (passive) هدفه يمنع ankylosis، التيبّس اللي بييجي من محدودية حركة المفصل.","on":["الصفرا مالهاش علاقة","الضغط مالهوش علاقة","العدوى مش السبب هنا",""],"bs":["ankylosis","العلاج الطبيعي ← يمنع ankylosis"],"sl":"البنك: ص ٥ · سؤال ٢٤","bk":"الكتاب: ص ١٨ · سطر ١ (Physiotherapy to avoid ankylosis)"},{"k":"m","lec":"hemophilia","sec":"Hemophilia B & C","secar":"هيموفيليا B و C","q":"Hemophilia B is due to deficiency of:","qa":"الهيموفيليا B بتحصل بسبب نقص:","o":["factor II","factor XI","factor IX (Christmas factor)","factor VIII"],"oa":["العامل الثاني","العامل الحادي عشر","العامل التاسع (Christmas factor)","العامل الثامن"],"a":2,"w":"B = نقص factor IX (Christmas factor)، وراثتها X-linked recessive زي A، لكن hemarthrosis أقل شيوعًا فيها.","on":["factor II مش من أنواع الهيموفيليا","factor XI = Hemophilia C","","factor VIII = Hemophilia A"],"bs":["Factor IX · Christmas","B ← التاسع = Christmas factor"],"sl":"البنك: ص ٥ · سؤال ٢٧","bk":"الكتاب: ص ١٨–١٩ · سطر ٣ (deficiency of factor IX, Christmas factor)"},{"k":"m","lec":"hemophilia","sec":"Hemophilia B & C","secar":"هيموفيليا B و C","q":"Hemophilia C is inherited as:","qa":"الهيموفيليا C بتتورث بطريقة:","o":["autosomal dominant","X-linked recessive","autosomal recessive","X-linked dominant"],"oa":["سائدة جسمية","متنحية مرتبطة بـ X","متنحية جسمية","سائدة مرتبطة بـ X"],"a":2,"w":"C وراثتها autosomal recessive (مش X-linked زي A وB)، والعامل الناقص XI، وhemarthrosis مش شائع فيها.","on":["مش سائدة","X-linked recessive دي بتاعة A وB","","X-linked dominant غلط"],"bs":["autosomal recessive","C ← autosomal recessive"],"sl":"البنك: ص ٥ · سؤال ٢٨","bk":"الكتاب: ص ١٨–١٩ · سطر ٦ (Autosomal recessive disease)"},{"k":"t","lec":"hemophilia","sec":"Definition & Inheritance","secar":"التعريف والوراثة","q":"Hemophilia A affects females more than males.","qa":"الهيموفيليا A بتصيب الإناث أكتر من الذكور.","a":1,"w":"غلط. الوراثة X-linked recessive، فالذكور هم اللي بيتأثروا والإناث بتكون حاملة.","bs":["males affected","A: ذكور مصابين، إناث حاملات"],"sl":"البنك: ص ٥ · صح/غلط ٢","bk":"الكتاب: ص ١٥ · سطر ٨ (affects males only)"},{"k":"t","lec":"hemophilia","sec":"Investigations","secar":"الفحوصات","q":"Factor VIII deficiency can be confirmed by specific factor assay.","qa":"نقص العامل الثامن بيتأكد بعمل assay نوعي للعامل.","a":0,"w":"صح. الكتاب في Investigations بيقول: Deficient factor VIII by specific factor assay.","bs":["specific factor assay","تأكيد النقص = specific factor assay"],"sl":"البنك: ص ٥ · صح/غلط ٣","bk":"الكتاب: ص ١٦ · سطر ٥ (Deficient factor VIII by specific factor assay)"},{"k":"t","lec":"hemophilia","sec":"Hemophilia B & C","secar":"هيموفيليا B و C","q":"Hemarthrosis is more common in hemophilia B than in hemophilia A.","qa":"نزيف المفصل أكتر شيوعًا في الهيموفيليا B منها في A.","a":1,"w":"غلط. الكتاب بيقول صريح إن hemarthrosis أقل شيوعًا في B مقارنة بـ A.","bs":["Less common in B","hemarthrosis أقل في B"],"sl":"البنك: ص ٥ · صح/غلط ٤","bk":"الكتاب: ص ١٨–١٩ · سطر ٤ (Hemoarthrosis is less common than in A)"}];
+var VERSES=[
+ {t:'وَقُل رَّبِّ زِدْنِي عِلْمًا',r:'سورة طه: 114',a:['020114']},
+ {t:'يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ',r:'سورة المجادلة: 11',a:['058011']},
+ {t:'هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ',r:'سورة الزمر: 9',a:['039009']},
+ {t:'إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ',r:'سورة فاطر: 28',a:['035028']},
+ {t:'يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ',r:'سورة البقرة: 153',a:['002153']},
+ {t:'وَبَشِّرِ الصَّابِرِينَ الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ',r:'سورة البقرة: 155-156',a:['002155','002156']},
+ {t:'فَإِنَّ مَعَ الْعُسْرِ يُسْرًا إِنَّ مَعَ الْعُسْرِ يُسْرًا',r:'سورة الشرح: 5-6',a:['094005','094006']},
+ {t:'وَمَن يَصْبِرْ وَيَغْفِرْ إِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ',r:'سورة الشورى: 43',a:['042043']},
+ {t:'إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ',r:'سورة الزمر: 10',a:['039010']},
+ {t:'وَاصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ',r:'سورة هود: 115',a:['011115']},
+ {t:'رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي',r:'سورة طه: 25-26',a:['020025','020026']},
+ {t:'إِنَّ اللَّهَ مَعَ الَّذِينَ اتَّقَوا وَّالَّذِينَ هُم مُّحْسِنُونَ',r:'سورة النحل: 128',a:['016128']}
+];
+function esc(s){return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+var AC=null, VKEY='peds-past-verse';
+function nextVerse(){var i=0;try{i=parseInt(localStorage.getItem(VKEY)||'-1',10)}catch(e){} i=(i+1)%VERSES.length; try{localStorage.setItem(VKEY,String(i))}catch(e){} return VERSES[i]}
+var AYAH_BASE='https://everyayah.com/data/Minshawy_Murattal_128kbps/';
+var VAUD=null;
+function stopVerse(){try{if(VAUD){VAUD.pause();VAUD=null}}catch(e){}}
+function playVerse(v){
+ var btn=document.getElementById('vplay'); if(!btn) return;
+ var list=v.a||[]; if(!list.length){btn.textContent='مفيش تسجيل للآية دي';return}
+ stopVerse(); var i=0; btn.disabled=true; btn.textContent='بيتشغّل…';
+ function fail(){btn.disabled=false;btn.textContent='مش قادر يشغّل الصوت'}
+ function step(){
+  if(i>=list.length){btn.disabled=false;btn.textContent='\u25b8 اسمع الآية تاني';return}
+  var a=new Audio(AYAH_BASE+list[i]+'.mp3'); VAUD=a; i++;
+  a.onended=step; a.onerror=fail;
+  var p=a.play(); if(p&&p.catch) p.catch(fail);
+ }
+ step();
+}
+function buzz(kind){try{if(navigator.vibrate) navigator.vibrate(kind==='ok'?[35]:[70,60,90])}catch(e){}}
+function tone(kind){
+ try{
+  AC = AC || new (window.AudioContext||window.webkitAudioContext)();
+  if(AC.state==='suspended') AC.resume();
+  var seq = kind==='ok' ? [[523.25,0,0.16],[659.25,0.10,0.16],[783.99,0.21,0.24]]
+                        : [[196,0,0.26],[164.81,0.14,0.30]];
+  seq.forEach(function(p){
+   var o=AC.createOscillator(), g=AC.createGain(), t=AC.currentTime+p[1];
+   o.type='sine'; o.frequency.setValueAtTime(p[0],t);
+   g.gain.setValueAtTime(0.0001,t);
+   g.gain.exponentialRampToValueAtTime(p[2],t+0.03);
+   g.gain.exponentialRampToValueAtTime(0.0001,t+0.34);
+   o.connect(g); g.connect(AC.destination);
+   o.start(t); o.stop(t+0.36);
+  });
+ }catch(e){}
+}
+function confetti(){
+ var c=document.createElement('div'); c.className='conf';
+ var cols=['#8ce3b7','#d8bd78','#a0edc5','#f3e7c4','#69c99c'], h='';
+ for(var k=0;k<22;k++){h+='<i style="left:'+Math.round(Math.random()*96)+'%;background:'+cols[k%cols.length]+';animation-delay:'+(Math.random()*0.35).toFixed(2)+'s;animation-duration:'+(0.9+Math.random()*0.7).toFixed(2)+'s"></i>';}
+ c.innerHTML=h; document.body.appendChild(c);
+ setTimeout(function(){ if(c.parentNode) c.parentNode.removeChild(c); }, 2200);
+}
+var TYPE={m:'اختيار من متعدد',t:'صح / غلط'};
+var box=document.getElementById('box');
+var KEY='peds-past-v1', S, resumed=false;
+function refOf(it){ return it.bk || 'من الملخص'; }
+function whyOf(it){ return it.w || 'راجع النقطة دي في الكتاب'; }
+function ansText(it){ if(it.k==='m') return it.o[it.a]; if(it.k==='t') return it.a===0?'صح':'غلط'; return ''; }
+var STOPW={'the':1,'and':1,'of':1,'in':1,'for':1,'to':1,'a':1,'an':1,'is':1,'are':1,'with':1,'or':1,'on':1,'at':1,'by':1,'less':1,'than':1,'from':1,'as':1,'be':1,'it':1,'this':1,'that':1,'not':1};
+function foldCh(c){ c=c.toLowerCase();
+ if(c==='\u0623'||c==='\u0625'||c==='\u0622'||c==='\u0671') return '\u0627';
+ if(c==='\u0649') return '\u064a';
+ if(c==='\u0629') return '\u0647';
+ return c;
+}
+function isWordCh(c){ return /[\p{L}\p{N}]/u.test(c); }
+function isLetterCh(c){ return /[\p{L}]/u.test(c); }
+function toks(s){ var out=[],i=0; while(i<s.length){ if(!isWordCh(s[i])){ i++; continue; } var st=i; while(i<s.length&&isWordCh(s[i])) i++; var raw=s.slice(st,i); out.push({st:st,en:i,raw:raw,key:raw.split('').map(foldCh).join('')}); } return out; }
+function goodTok(t){ if(STOPW[t.key]) return false; if(/^[0-9]+$/.test(t.key)) return true; return t.key.length>=3; }
+function markHtml(s,flags){
+ var out='',buf='',i=0;
+ while(i<s.length){
+  if(flags[i]){ if(buf){ out+=esc(buf); buf=''; } var st=i; while(i<s.length&&flags[i]) i++; out+='<span class="mk">'+esc(s.slice(st,i))+'</span>'; }
+  else { buf+=s[i]; i++; }
+ }
+ if(buf) out+=esc(buf);
+ return out;
+}
+function lcs(k,a){
+ var best=0,bst=0,prev=new Array(a.length+1),i,j;
+ for(i=0;i<=a.length;i++) prev[i]=0;
+ for(i=1;i<=k.length;i++){
+  var cur=new Array(a.length+1); cur[0]=0;
+  for(j=1;j<=a.length;j++){
+   if(isWordCh(k[i-1])&&isWordCh(a[j-1])&&foldCh(k[i-1])===foldCh(a[j-1])){
+    cur[j]=prev[j-1]+1;
+    if(cur[j]>best){ best=cur[j]; bst=i-cur[j]; }
+   } else cur[j]=0;
+  }
+  prev=cur;
+ }
+ return {len:best,s:k.slice(bst,bst+best)};
+}
+function markOcc(s,sub,flags){
+ var key=sub.split('').map(foldCh).join(''), sk=s.split('').map(foldCh).join('');
+ var idx=sk.indexOf(key);
+ while(idx>=0){ for(var i=idx;i<idx+key.length;i++) flags[i]=1; idx=sk.indexOf(key,idx+1); }
+}
+function anyMark(flags){ for(var i=0;i<flags.length;i++){ if(flags[i]) return true; } return false; }
+function bsLink(it){
+ var k=(it.bs&&it.bs[0])||'', a=ansText(it)||'';
+ if(!k||!a) return null;
+ var mk=[], ma=[], words=[], label='', picks=[], i, kind='', sub='';
+ var kt=toks(k), at=toks(a), acount={};
+ at.forEach(function(t){ if(goodTok(t)) acount[t.key]=(acount[t.key]||0)+1; });
+ kt.forEach(function(t){ if(goodTok(t)&&acount[t.key]){ for(var i=t.st;i<t.en;i++) mk[i]=1; if(words.indexOf(t.key)<0) words.push(t.key); } });
+ if(words.length){
+  at.forEach(function(t){ if(words.indexOf(t.key)>=0){ for(var i=t.st;i<t.en;i++) ma[i]=1; } });
+  picks=words.slice(0,3);
+  label=picks.every(function(w){return /^[0-9]+$/.test(w)})?'الأرقام المشتركة مع الإجابة: ':'الكلمة المشتركة مع الإجابة: '; kind='words';
+ } else {
+  var L=lcs(k,a);
+  if(L.len>=3&&!STOPW[L.s.toLowerCase()]){
+   markOcc(k,L.s,mk); markOcc(a,L.s,ma);
+   label='المقطع المشترك مع الإجابة: '; picks=[L.s]; kind='sub'; sub=L.s;
+  } else {
+   var ca={},cand=[];
+   for(i=0;i<a.length;i++){ if(isLetterCh(a[i])){ var f=foldCh(a[i]); ca[f]=(ca[f]||0)+1; } }
+   for(i=0;i<k.length;i++){ if(isLetterCh(k[i])){ var f2=foldCh(k[i]); if(ca[f2]&&cand.indexOf(f2)<0) cand.push(f2); } }
+   if(cand.length){
+    cand.sort(function(x,y){ return (ca[x]-ca[y]) || (k.split('').map(foldCh).indexOf(x)-k.split('').map(foldCh).indexOf(y)); });
+    var pk=cand[0];
+    for(i=0;i<k.length;i++){ if(isLetterCh(k[i])&&foldCh(k[i])===pk) mk[i]=1; }
+    for(i=0;i<a.length;i++){ if(isLetterCh(a[i])&&foldCh(a[i])===pk) ma[i]=1; }
+    label='الحرف المشترك مع الإجابة: '; picks=[pk]; kind='letter';
+   }
+  }
+ }
+ var hasK=anyMark(mk), hasA=anyMark(ma);
+ var allK=true;
+ for(i=0;i<k.length;i++){ if(isWordCh(k[i])&&!mk[i]){ allK=false; break; } }
+ var cap=(picks.length&&hasK&&!allK)?label+picks.map(function(w){return '<span class="mk">'+esc(w)+'</span>'}).join(' · '):'';
+ return {mk:mk,ma:ma,hasK:hasK,hasA:hasA,picks:picks,cap:cap,kind:kind,sub:sub,kHtml:hasK?markHtml(k,mk):esc(k)};
+}
+function bsOf(it){ return it.bs ? [it.bs[0], it.bs[1]||ansText(it)] : null; }
+function wordMarks(src,target){
+ var keys=toks(src||'').filter(goodTok).map(function(t){return t.key});
+ var flags=new Array((target||'').length), n=0;
+ if(keys.length&&target){ toks(target).forEach(function(t){ if(keys.indexOf(t.key)>=0){ for(var i=t.st;i<t.en;i++) flags[i]=1; n++; } }); }
+ return {flags:flags,n:n,keys:keys};
+}
+function qMark(it,L){
+ var q=it.q||'';
+ if(!q||!L||!L.kind) return null;
+ var flags=new Array(q.length), n=0, i;
+ if(L.kind==='words'){
+  toks(q).forEach(function(t){ if(L.picks.indexOf(t.key)>=0){ for(var k=t.st;k<t.en;k++) flags[k]=1; n++; } });
+ } else if(L.kind==='sub'){
+  markOcc(q,L.sub,flags); n=anyMark(flags)?1:0;
+ } else if(L.kind==='letter'){
+  var lc=L.picks[0];
+  for(i=0;i<q.length;i++){ if(isLetterCh(q[i])&&foldCh(q[i])===lc){ flags[i]=1; n=1; break; } }
+ }
+ if(!n) return null;
+ return markHtml(q,flags);
+}
+function tfView(it){
+ var k=(it.bs&&it.bs[0])||'', q=it.q||'';
+ if(!k||!q) return null;
+ var wm=wordMarks(k,q), qf=wm.flags, kf=new Array(k.length);
+ if(wm.n){
+  toks(k).forEach(function(t){ if(wm.keys.indexOf(t.key)>=0){ for(var i=t.st;i<t.en;i++) kf[i]=1; } });
+ } else {
+  var L2=lcs(k,q);
+  if(L2.len>=4&&!STOPW[L2.s.toLowerCase()]){ markOcc(k,L2.s,kf); markOcc(q,L2.s,qf); }
+  else return null;
+ }
+ return {qHtml:markHtml(q,qf), kHtml:anyMark(kf)?markHtml(k,kf):esc(k)};
+}
+function paintQ(it){
+ var el=document.querySelector('.qtext'); if(!el) return;
+ var html=null, note='';
+ if(it.k==='m'){ html=qMark(it,bsLink(it)); }
+ else { var v=tfView(it); if(v) html=v.qHtml; }
+ if(html) note='نفس المقطع معلّم في السؤال والإجابة';
+ if(!html) return;
+ el.innerHTML=html;
+ var old=document.getElementById('qmk'); if(old&&old.parentNode) old.parentNode.removeChild(old);
+ var n=document.createElement('div'); n.id='qmk'; n.className='qmk'; n.textContent=note;
+ if(el.nextSibling) el.parentNode.insertBefore(n,el.nextSibling); else el.parentNode.appendChild(n);
+}
+function shuffleArr(a){ var b=a.slice(); for(var i=b.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=b[i]; b[i]=b[j]; b[j]=t; } return b; }
+function ar(n){ return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]}); }
+/* ===== قائمة المحاضرات: زوّد سطر هنا وبس. الأسئلة بتاعتها لازم يكون فيها "lec" بنفس الـ id ===== */
+var LECS=[
+ {id:'all',name:'الكل'},
+ {id:'jaundice',name:'الصفرا'},
+ {id:'cardio',name:'كارديو'},
+ {id:'hemophilia',name:'هيموفيليا'}
+];
+function lecName(id){ for(var i=0;i<LECS.length;i++){ if(LECS[i].id===id) return LECS[i].name; } return ''; }
+function lecOf(l){ for(var i=0;i<LECS.length;i++){ if(LECS[i].id===l) return l; } return 'all'; }
+function lecItems(l){ var out=[]; for(var i=0;i<ITEMS.length;i++){ if(l==='all'||ITEMS[i].lec===l) out.push(i); } return out; }
+function lecCount(l){ return l==='all'?ITEMS.length:lecItems(l).length; }
+function orderFor(on,lec){ var a=lecItems(lecOf(lec)); return on? shuffleArr(a) : a; }
+function okOrder(q,lec){ lec=lecOf(lec); if(!q||!q.length||q.length>ITEMS.length) return false; var seen={}; for(var i=0;i<q.length;i++){ var v=q[i]; if(typeof v!=='number'||v<0||v>=ITEMS.length||seen[v]) return false; if(lec!=='all'&&ITEMS[v].lec!==lec) return false; seen[v]=1; } return true; }
+function fresh(){ var on=!!(S&&S.rnd), lc=lecOf(S&&S.lec); return {i:0,right:0,wrong:[],pick:{},all:{},q:orderFor(on,lc),vs:false,rnd:on,lec:lc,n:ITEMS.length}; }
+function remapState(st,base){
+ st.all=st.all||{};
+ Object.keys(st.pick||{}).forEach(function(p){ var ix=st.q[+p]; if(ix!==undefined) st.all[ix]=st.pick[p]; });
+ var np={}, right=0, wrong=[], first=-1;
+ for(var p=0;p<base.length;p++){ var ix=base[p];
+  if(st.all[ix]!==undefined){ np[p]=st.all[ix]; if(st.all[ix]===ITEMS[ix].a) right++; else wrong.push(p); }
+  else if(first<0) first=p;
+ }
+ st.q=base; st.pick=np; st.right=right; st.wrong=wrong; st.i=(first<0?base.length:first); st.vs=false; st.n=ITEMS.length;
+ return st;
+}
+function load(){
+ try{ var raw=localStorage.getItem(KEY);
+  if(raw){ var o=JSON.parse(raw); if(o&&typeof o.i==='number'){ S=o; S.pick=S.pick||{}; S.wrong=S.wrong||[]; S.all=S.all||{}; S.rnd=!!o.rnd; S.lec=lecOf(o.lec); if(!lecCount(S.lec)) S.lec='all';
+   if(!okOrder(S.q,S.lec)){ S.q=orderFor(S.rnd,S.lec); S.pick={}; S.wrong=[]; S.right=0; S.i=0; }
+   if(o.n!==ITEMS.length) S=remapState(S,orderFor(S.rnd,S.lec));
+   resumed=(o.i>0||Object.keys(S.pick).length>0); return; } }
+ }catch(e){}
+ S=fresh();
+}
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+function clearState(){ try{ localStorage.removeItem(KEY); }catch(e){} S=fresh(); resumed=false; save(); }
+function paintMode(){
+ var o=document.getElementById('mOrd'), r=document.getElementById('mRnd'), nw=document.getElementById('mNew');
+ if(!o||!r) return;
+ o.classList.toggle('on',!S.rnd); r.classList.toggle('on',!!S.rnd);
+ o.setAttribute('aria-pressed',S.rnd?'false':'true'); r.setAttribute('aria-pressed',S.rnd?'true':'false');
+ if(nw) nw.classList.toggle('hid',!S.rnd);
+}
+function setMode(on,force){
+ if(!force && on===!!S.rnd){ paintMode(); return; }
+ if(S.i>=total()){
+  S={i:0,right:0,wrong:[],pick:{},all:{},q:orderFor(on,S.lec),vs:false,rnd:on,lec:lecOf(S.lec),n:ITEMS.length}; resumed=false; save(); paintMode(); render(); window.scrollTo(0,0); return;
+ }
+ var answered={}; Object.keys(S.pick).forEach(function(p){ var ix=S.q[+p]; if(ix!==undefined) answered[ix]=S.pick[p]; });
+ var base=S.q.slice(); base = on? shuffleArr(base) : base.sort(function(a,b){return a-b});
+ var np={}, right=0, wrong=[], first=-1;
+ for(var p=0;p<base.length;p++){ var ix=base[p];
+  if(answered[ix]!==undefined){ np[p]=answered[ix]; if(answered[ix]===ITEMS[ix].a) right++; else wrong.push(p); }
+  else if(first<0) first=p;
+ }
+ S.q=base; S.pick=np; S.right=right; S.wrong=wrong; S.rnd=on; S.vs=false;
+ S.i = first<0? base.length : first;
+ resumed=false; save(); paintMode(); render(); window.scrollTo(0,0);
+}
+function bindMode(){
+ var o=document.getElementById('mOrd'), r=document.getElementById('mRnd'), nw=document.getElementById('mNew');
+ if(o) o.addEventListener('click',function(){ setMode(false,false); });
+ if(r) r.addEventListener('click',function(){ setMode(true,false); });
+ if(nw) nw.addEventListener('click',function(){ setMode(true,true); });
+ paintMode();
+}
+function paintLec(){
+ var seg=document.getElementById('lseg'); if(!seg) return;
+ seg.querySelectorAll('.lecbtn').forEach(function(b){
+  var id=b.dataset.lec, on=(id===S.lec);
+  b.classList.toggle('on',on); b.setAttribute('aria-pressed',on?'true':'false');
+  var sm=b.querySelector('small'); if(sm) sm.textContent=ar(lecCount(id))+' سؤال';
+ });
+ var sub=document.getElementById('sub');
+ if(sub){
+  var all=lecItems('all'), mq=0, tf=0, names=[];
+  all.forEach(function(i){ if(ITEMS[i].k==='m') mq++; else tf++; });
+  LECS.forEach(function(L){ if(L.id!=='all'&&lecCount(L.id)) names.push(L.name); });
+  var namesTxt=names.join(' · ');
+  if(S.lec==='all'){
+   sub.textContent=ar(ITEMS.length)+' سؤال · '+ar(mq)+' اختيار من متعدد · '+ar(tf)+' صح/غلط · '+namesTxt+' · كل إجابة معاها السلايد وصفحة الكتاب';
+  } else {
+   var lq=0, ltf=0; lecItems(S.lec).forEach(function(i){ if(ITEMS[i].k==='m') lq++; else ltf++; });
+   sub.textContent=lecName(S.lec)+' · '+ar(lecItems(S.lec).length)+' سؤال · '+ar(lq)+' اختيار من متعدد · '+ar(ltf)+' صح/غلط';
+  }
+ }
+}
+function setLec(lec){
+ lec=lecOf(lec);
+ if(lec===S.lec){ paintLec(); return; }
+ S.lec=lec; remapState(S,orderFor(S.rnd,lec));
+ resumed=false; save(); paintLec(); paintMode(); render(); window.scrollTo(0,0);
+}
+function bindLec(){
+ var seg=document.getElementById('lseg'); if(!seg) return;
+ var h='';
+ LECS.forEach(function(L){
+  var n=lecCount(L.id);
+  if(!n) return;
+  h+='<button class="lecbtn" type="button" data-lec="'+L.id+'" aria-pressed="false">'+esc(L.name)+'<small>'+ar(n)+' سؤال</small></button>';
+ });
+ seg.innerHTML=h;
+ seg.querySelectorAll('.lecbtn').forEach(function(b){ b.addEventListener('click',function(){ setLec(b.dataset.lec); }); });
+ paintLec();
+}
+function total(){ return S.q.length; }
+function nav(){
+ if(S.i>=total()) return '';
+ var it=ITEMS[S.q[Math.min(S.i,total()-1)]], pos=Math.min(S.i,total()-1)+1;
+ var pct=Math.round(pos/total()*100);
+ return '<div class="qnav"><div class="qnrow"><span class="qn">سؤال <b>'+pos+'</b> من '+total()+'</span><span class="qn2">صح '+S.right+' · غلط '+S.wrong.length+'</span></div>'+
+  '<div class="qtype">'+TYPE[it.k]+' · '+esc(it.secar)+'</div>'+
+  '<div class="qbar"><i style="width:'+pct+'%"></i></div>'+
+  '<div class="qjump"><button class="jbtn" id="jprev"'+(S.i===0?' disabled':'')+'>→</button>'+
+  '<input id="jnum" type="number" min="1" max="'+total()+'" inputmode="numeric" placeholder="رقم السؤال" value="'+pos+'">'+
+  '<button class="jbtn go" id="jgo">روح</button>'+
+  '<button class="jbtn" id="jnext"'+(S.i>=total()-1?' disabled':'')+'>←</button></div></div>';
+}
+function bindNav(){
+ var pv=document.getElementById('jprev'), nx=document.getElementById('jnext'), go=document.getElementById('jgo'), num=document.getElementById('jnum');
+ if(pv) pv.addEventListener('click',function(){ if(S.i>0){ S.i--; S.vs=false; save(); render(); window.scrollTo(0,0); } });
+ if(nx) nx.addEventListener('click',function(){ if(S.i<total()-1){ S.i++; save(); render(); window.scrollTo(0,0); } });
+ if(go) go.addEventListener('click',function(){ jump(parseInt(num.value,10)); });
+ if(num) num.addEventListener('keydown',function(e){ if(e.key==='Enter') jump(parseInt(num.value,10)); });
+}
+function jump(v){ if(!v||isNaN(v)) return; S.i=Math.max(1,Math.min(total(),v))-1; S.vs=false; save(); render(); window.scrollTo(0,0); }
+function trHead(){
+ return '<button class="trbtn" id="tr">اشرح وترجم</button>'+
+  '<div class="trnote hid" id="trnote">الترجمة تحت كل سطر. الإجابة والشرح بيظهروا بعد ما تجاوب.</div>';
+}
+function bindTr(){
+ var tr=document.getElementById('tr'); if(!tr) return;
+ tr.addEventListener('click',function(){
+  var on=!tr.classList.contains('on'); tr.classList.toggle('on',on);
+  tr.textContent = on?'اقفل الترجمة':'اشرح وترجم';
+  document.querySelectorAll('.oa').forEach(function(x){x.classList.toggle('hid',!on)});
+  var qa=document.getElementById('qar'); if(qa) qa.classList.toggle('hid',!on);
+  var tn=document.getElementById('trnote'); if(tn) tn.classList.toggle('hid',!on);
+ });
+}
+function nextBtn(){ return '<div class="navrow"><button class="btn primary" id="nx">'+(S.i>=total()-1?'خلصت · الآية والنتيجة':'السؤال اللي بعده')+'</button></div>'; }
+function bindNext(){ var nx=document.getElementById('nx'); if(nx) nx.addEventListener('click',function(){ S.i++; save(); render(); window.scrollTo(0,0); }); }
+function fbHtml(it,ok,extraWrong){
+ var h='<b>'+(ok?'صح':'غلط')+'</b><span class="ref">'+esc(it.sl||'')+'</span><span class="ref">'+esc(refOf(it))+'</span>';
+ if(!ok && extraWrong) h+='<span class="why2"><b>ليه اختيارك غلط</b>'+esc(extraWrong)+'</span>';
+ h+='<span class="why1"><b>وليه هي الصح</b>'+esc(whyOf(it))+'</span>';
+ var bs=bsOf(it); if(bs){ var L=bsLink(it), tv=(it.k==='t')?tfView(it):null;
+  var cap=''; if(tv) cap='<span class="bslink">الكلمة المشتركة مع السؤال معلّمة في الاتنين</span>';
+  else if(L&&L.cap) cap='<span class="bslink">'+L.cap+'</span>';
+  h+='<span class="bsma"><span class="bk">البصمجة: <bdi>'+(tv?tv.kHtml:(L?L.kHtml:esc(bs[0])))+'</bdi> ←</span><span class="bsx">'+esc(bs[1])+'</span>'+cap+'</span>'; }
+ return h;
+}
+function render(){
+ if(S.i>=total()){ if(!S.vs){ verseStep(); return; } result(); return; }
+ var it=ITEMS[S.q[S.i]];
+ var banner=resumed?'<div class="resume">كملت من حيث وقفت · سؤال '+(S.i+1)+' من '+total()+' <button id="rst">ابدأ من الأول</button></div>':'';
+ var inner = it.k==='m'? cardMcq(it) : cardTf(it);
+ box.innerHTML = banner + nav() + inner;
+ bindNav(); bindTr(); bindNext(); paintMode();
+ var rs=document.getElementById('rst'); if(rs) rs.addEventListener('click',function(){ clearState(); render(); window.scrollTo(0,0); });
+ if(it.k==='m') bindMcq(it); else bindTf(it);
+}
+function cardMcq(it){
+ return '<div class="qcard">'+trHead()+'<div class="qtext">'+esc(it.q)+'</div>'+
+  '<div class="qar hid" id="qar">'+esc(it.qa||'')+'</div>'+
+  '<div class="opts" id="opts">'+it.o.map(function(o,k){return '<button class="opt" data-k="'+k+'"><span class="k">'+'ABCD'[k]+'</span><span class="ot">'+esc(o)+'<span class="oa hid">'+esc((it.oa&&it.oa[k])||'')+'</span></span></button>'}).join('')+'</div>'+
+  '<div class="fb" id="fb"></div>'+nextBtn()+'</div>';
+}
+function bindMcq(it){
+ var picked=S.pick[S.i];
+ document.querySelectorAll('.opt').forEach(function(b){ b.addEventListener('click',function(){ pickMcq(it,+b.dataset.k); }); });
+ if(picked!==undefined) paintMcq(it,picked,false);
+}
+function markOptText(b,text,flags){
+ var ot=b.querySelector('.ot'); if(!ot||!flags) return;
+ var tn=ot.firstChild; if(!tn||tn.nodeType!==3) return;
+ var tmp=document.createElement('div'); tmp.innerHTML=markHtml(text,flags);
+ var frag=document.createDocumentFragment();
+ while(tmp.firstChild) frag.appendChild(tmp.firstChild);
+ ot.insertBefore(frag,tn); ot.removeChild(tn);
+}
+function paintMcq(it,picked,animate){
+ var ok=(picked===it.a);
+ var L=bsLink(it);
+ document.querySelectorAll('.opt').forEach(function(b,idx){
+  b.disabled=true;
+  if(idx===it.a) b.classList.add('right');
+  if(idx===picked&&!ok) b.classList.add('wrong');
+  if(idx===it.a && L && L.hasA) markOptText(b,it.o[idx],L.ma);
+ });
+ var note=(it.on&&it.on[picked])?String(it.on[picked]).trim():'';
+ var fb=document.getElementById('fb');
+ fb.className='fb show '+(ok?'ok':'no');
+ fb.innerHTML=fbHtml(it,ok,ok?'':(note||('«'+it.o[picked]+'» مش هي اللي بتوصف اللي السؤال بيسأل عنه، والإجابة اللي توصفه صح هي «'+it.o[it.a]+'».')));
+ paintQ(it);
+ if(animate){ tone(ok?'ok':'no'); buzz(ok?'ok':'no'); if(ok) confetti(); }
+}
+function pickMcq(it,k){
+ if(S.pick[S.i]!==undefined) return;
+ S.pick[S.i]=k; S.all=S.all||{}; S.all[S.q[S.i]]=k;
+ if(k===it.a) S.right++; else S.wrong.push(S.i);
+ resumed=false; save(); paintMcq(it,k,true);
+}
+function cardTf(it){
+ return '<div class="qcard">'+trHead()+'<div class="qtext mt">'+esc(it.q)+'</div>'+
+  '<div class="qar hid" id="qar">'+esc(it.qa||'')+'</div>'+
+  '<div class="opts tf" id="opts"><button class="opt tfo" data-k="0"><span class="k">✓</span><span class="ot">صح</span></button>'+
+  '<button class="opt tfo" data-k="1"><span class="k">✕</span><span class="ot">غلط</span></button></div>'+
+  '<div class="fb" id="fb"></div>'+nextBtn()+'</div>';
+}
+function bindTf(it){
+ document.querySelectorAll('.tfo').forEach(function(b){ b.addEventListener('click',function(){ pickTf(it,+b.dataset.k); }); });
+ if(S.pick[S.i]!==undefined) paintTf(it,S.pick[S.i],false);
+}
+function paintTf(it,picked,animate){
+ var ok=(picked===it.a);
+ document.querySelectorAll('.tfo').forEach(function(b,idx){
+  b.disabled=true;
+  if(idx===it.a) b.classList.add('right');
+  if(idx===picked&&!ok) b.classList.add('wrong');
+ });
+ var fb=document.getElementById('fb');
+ fb.className='fb show '+(ok?'ok':'no');
+ fb.innerHTML=fbHtml(it,ok,ok?'':('الجملة دي '+(it.a===0?'صح':'غلط')+'، واللي إنت اخترته '+(picked===0?'صح':'غلط')+'.'));
+ paintQ(it);
+ if(animate){ tone(ok?'ok':'no'); buzz(ok?'ok':'no'); if(ok) confetti(); }
+}
+function pickTf(it,k){
+ if(S.pick[S.i]!==undefined) return;
+ S.pick[S.i]=k; S.all=S.all||{}; S.all[S.q[S.i]]=k;
+ if(k===it.a) S.right++; else S.wrong.push(S.i);
+ resumed=false; save(); paintTf(it,k,true);
+}
+function verseStep(){
+ var v=nextVerse(); S.v=JSON.stringify(v); save();
+ box.innerHTML='<div class="qcard" style="text-align:center;padding:22px 16px">'+
+  '<div class="rsec" style="text-align:center">قبل النتيجة · آية من القرآن</div>'+
+  '<div class="verse"><div class="vt">'+v.t+'</div><div class="vr">'+v.r+'</div><div class="vs">صدقة على روح بابا حبيبي</div>'+
+  '<button class="vplay" id="vplay" type="button">\u25b8 اسمع الآية على روح بابا محمد وائل</button></div>'+
+  '<div class="navrow"><button class="btn primary" id="tos">شوف النتيجة · '+S.right+' صح من '+total()+'</button></div></div>';
+ var vp=document.getElementById('vplay'); if(vp) vp.onclick=function(){ playVerse(v) };
+ document.getElementById('tos').onclick=function(){ stopVerse(); S.vs=true; save(); render(); window.scrollTo(0,0); };
+ window.scrollTo(0,0);
+}
+function result(){
+ var T=total(), pct=Math.round(S.right/T*100);
+ var wq=S.wrong.map(function(ix){ return {ix:ix, it:ITEMS[S.q[ix]]}; });
+ box.innerHTML='<div class="qcard"><div class="rbig">'+pct+'%</div><div class="rsub">'+S.right+' صح من '+T+'</div>'+
+  (wq.length?'<div class="rsec">نقاط ضعفك · '+wq.length+'</div>'+wq.map(function(o){
+   var it=o.it;
+   if(it.k==='m') return '<div class="nrow"><div class="ty">اختيار من متعدد · '+esc(it.secar)+'</div><div class="en">'+esc(it.q)+'</div><div class="arlbl">الإجابة</div><div class="ansl">'+'ABCD'[it.a]+' · '+esc(it.o[it.a])+'</div><div class="arlbl">المرجع</div><div class="ansl" style="direction:rtl;text-align:right;font-size:11px">'+esc(it.sl||'')+'<br>'+esc(it.bk||'')+'</div></div>';
+   return '<div class="nrow"><div class="ty">صح / غلط · '+esc(it.secar)+'</div><div class="en">'+esc(it.q)+'</div><div class="arlbl">الإجابة</div><div class="ansl">'+(it.a===0?'صح':'غلط')+'</div><div class="arlbl">المرجع</div><div class="ansl" style="direction:rtl;text-align:right;font-size:11px">'+esc(it.sl||'')+'<br>'+esc(it.bk||'')+'</div></div>';
+  }).join(''):'<div class="rsec">مفيش غلط · تمام</div>')+
+  '<div class="qrow" style="margin-top:14px">'+(wq.length?'<button class="btn primary" id="onlywrong">افتح الغلط بس ('+wq.length+')</button>':'')+'<button class="btn" id="again">أعد الأسئلة</button></div>'+
+  '<div class="qrow"><a class="btn" href="index.html">رجوع للرئيسية</a></div></div>';
+ var ow=document.getElementById('onlywrong');
+ if(ow) ow.addEventListener('click',function(){ stopVerse(); var wq=S.wrong.map(function(p){return S.q[p]}); S={i:0,right:0,wrong:[],pick:{},all:S.all||{},q:wq,vs:false,rnd:S.rnd,lec:S.lec,n:ITEMS.length}; save(); render(); window.scrollTo(0,0); });
+ document.getElementById('again').addEventListener('click',function(){ stopVerse(); clearState(); render(); window.scrollTo(0,0); });
+ window.scrollTo(0,0);
+}
+document.getElementById('bk').addEventListener('click',function(){ if(S&&S.i>0){ S.i--; S.vs=false; save(); render(); window.scrollTo(0,0); } else { location.href='index.html'; } });
+load();
+render();
+bindMode(); bindLec();
+</script>
+</body>
+</html>
