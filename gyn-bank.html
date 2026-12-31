@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071c19">
+<title>كويز بنك النسا | Mohamed Wael</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:#071c19;color:#e9f5f1;font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;font-size:17px;line-height:1.75}
+a{color:#65d6c4}
+.top{position:sticky;top:0;z-index:30;background:#08211d;color:#e9f5f1;display:flex;align-items:center;gap:8px;padding:10px 12px;box-shadow:0 2px 12px rgba(0,0,0,.45);border-bottom:1px solid rgba(101,214,196,.18)}
+.top .brand{font-weight:700;font-size:15px;letter-spacing:.3px}
+.top .brand small{display:block;font-weight:400;font-size:11px;opacity:.75;letter-spacing:0;color:#65d6c4}
+.top .spacer{flex:1}
+.top button{background:rgba(101,214,196,.12);color:#bfeee5;border:1px solid rgba(101,214,196,.28);border-radius:10px;padding:7px 11px;font-size:13px;font-family:inherit}
+.top .cnt{font-size:13px;background:rgba(101,214,196,.12);border-radius:10px;padding:6px 10px;white-space:nowrap;color:#bfeee5}
+main{max-width:720px;margin:0 auto;padding:14px 12px 90px}
+.card{background:#0d2622;border:1px solid rgba(101,214,196,.14);border-radius:16px;padding:16px;box-shadow:0 2px 12px rgba(0,0,0,.3);margin-bottom:14px}
+h1{font-size:21px;margin:2px 0 6px}
+h2{font-size:18px;margin:0 0 10px;color:#65d6c4}
+.sub{color:#8fb3ab;font-size:14px;margin:0 0 10px}
+.btn{display:block;width:100%;border:0;border-radius:13px;padding:14px;font-size:16px;font-family:inherit;font-weight:700;background:#65d6c4;color:#05231e;margin:9px 0}
+.btn.ghost{background:rgba(101,214,196,.10);color:#bfeee5;border:1px solid rgba(101,214,196,.28)}
+.btn.gold{background:#e5c178;color:#2a1e07}
+.btn.small{padding:10px;font-size:14px;font-weight:600}
+.btn:active{transform:scale(.99)}
+.btn[disabled]{opacity:.45}
+.row{display:flex;gap:9px;flex-wrap:wrap}
+.row>.btn{flex:1;min-width:120px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.stat{background:#0b221e;border:1px solid rgba(101,214,196,.14);border-radius:12px;padding:9px 6px;text-align:center}
+.stat b{display:block;font-size:19px;color:#65d6c4}
+.stat span{font-size:12px;color:#8fb3ab}
+.bar{height:9px;background:#0b221e;border-radius:9px;overflow:hidden;margin:6px 0 2px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#3fa892,#65d6c4);width:0}
+.sec{display:flex;align-items:center;gap:10px;background:#0b221e;border:1px solid rgba(101,214,196,.12);border-radius:14px;padding:12px;margin-bottom:9px}
+.sec .num{width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#65d6c4;color:#05231e;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.sec .txt{flex:1;min-width:0}
+.sec .txt b{display:block;font-size:15px;color:#e9f5f1}
+.sec .txt .en{display:block;direction:ltr;text-align:right;color:#8fb3ab;font-size:12px}
+.sec .txt small{display:block;color:#8fb3ab;font-size:12px}
+.sec .go{background:rgba(101,214,196,.14);color:#bfeee5;border:1px solid rgba(101,214,196,.28);border-radius:10px;padding:9px 12px;font-size:13px;font-weight:700;font-family:inherit}
+.qmeta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:#8fb3ab;margin-bottom:10px}
+.pill{background:rgba(101,214,196,.12);color:#bfeee5;border-radius:20px;padding:3px 10px;font-size:11px;font-weight:700}
+.pill.t{background:rgba(229,193,120,.14);color:#e5c178}
+.pill.m{background:rgba(101,214,196,.18);color:#65d6c4}
+.qtext{font-size:18px;font-weight:600;line-height:1.55;margin:0 0 4px;direction:ltr;text-align:left;color:#f2fbf8}
+.qar{font-size:15px;color:#cfe6e0;margin:8px 0 0;background:#0b221e;border-radius:10px;padding:10px;border-right:3px solid #65d6c4}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;direction:ltr;background:#0f2b26;border:1.5px solid rgba(101,214,196,.16);border-radius:12px;padding:12px;margin:9px 0;font-size:16px;font-family:inherit;color:#e9f5f1;line-height:1.45}
+.opt .k{flex:0 0 26px;height:26px;border-radius:50%;background:rgba(101,214,196,.14);color:#65d6c4;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+.opt.right{background:rgba(101,214,196,.16);border-color:#65d6c4}
+.opt.right .k{background:#65d6c4;color:#05231e}
+.opt.wrong{background:rgba(224,122,111,.14);border-color:#e07a6f}
+.opt.wrong .k{background:#e07a6f;color:#2a0d09}
+.opt.dim{opacity:.55}
+.opt:disabled{opacity:1}
+.fb{border-radius:14px;padding:13px;margin-top:12px;font-size:15px}
+.fb.ok{background:rgba(101,214,196,.10);border:1px solid rgba(101,214,196,.35)}
+.fb.no{background:rgba(224,122,111,.10);border:1px solid rgba(224,122,111,.35)}
+.fb h3{margin:0 0 6px;font-size:16px}
+.fb h3.gh{color:#65d6c4}
+.fb h3.rh{color:#e07a6f}
+.fb p{margin:5px 0}
+.fb .lbl{font-size:14px;color:#a9c9c2;margin:9px 0 2px}
+.fb .en{direction:ltr;text-align:left;background:rgba(255,255,255,.06);border-radius:9px;padding:8px 10px;margin:4px 0;font-size:15px;line-height:1.5;color:#eef8f5}
+.fb .en.bad{border-left:3px solid #e07a6f}
+.fb .why{background:rgba(255,255,255,.05);border-radius:10px;padding:9px;margin-top:7px;font-size:14px;color:#cfe6e0}
+.pref{display:inline-block;background:#65d6c4;color:#05231e;border-radius:20px;padding:4px 12px;font-size:12px;font-weight:700;margin-top:10px}
+.pref.hi{background:#e5c178;color:#2a1e07}
+.acts{display:flex;gap:8px;margin-top:12px}
+.acts .btn{margin:0}
+.matchbox{display:grid;grid-template-columns:1fr 1fr;gap:8px;direction:ltr}
+.mcol{display:flex;flex-direction:column;gap:7px}
+.mitem{background:#0f2b26;border:1.5px solid rgba(101,214,196,.16);border-radius:11px;padding:9px 8px;font-size:14px;text-align:left;font-family:inherit;color:#e9f5f1;line-height:1.35;min-height:46px}
+.mitem.sel{background:rgba(229,193,120,.16);border-color:#e5c178}
+.mitem.done{background:rgba(101,214,196,.14);border-color:#65d6c4;opacity:.8}
+.mitem.bad{background:rgba(224,122,111,.14);border-color:#e07a6f}
+.hint{font-size:13px;color:#8fb3ab;margin:6px 0}
+.jump{display:flex;gap:8px;align-items:center;margin-top:10px}
+.jump input{flex:1;border:1.5px solid rgba(101,214,196,.2);border-radius:11px;padding:11px;font-size:16px;font-family:inherit;text-align:center;background:#0b221e;color:#e9f5f1}
+.jump button{background:#65d6c4;color:#05231e;border:0;border-radius:11px;padding:11px 16px;font-size:14px;font-weight:700;font-family:inherit}
+.verse{background:linear-gradient(160deg,#0b2b26,#12463c);border:1px solid rgba(229,193,120,.25);border-radius:18px;padding:20px 16px;text-align:center}
+.verse .sadaqa{font-size:13px;opacity:.9;margin-bottom:10px;color:#e5c178}
+.verse .aya{font-size:22px;line-height:2.1;font-family:"Amiri","Traditional Arabic",serif;margin:8px 0 10px;color:#fdf6e3}
+.verse .ref{font-size:13px;opacity:.85;color:#cfe6e0}
+.verse .btn{margin-top:16px}
+.verse .btn.listen{background:#e5c178;color:#2a1e07}
+.verse .btn.locked{background:rgba(255,255,255,.12);color:#9dbbb4}
+.verse .btn.showres{background:#65d6c4;color:#05231e}
+.verse .note{font-size:12px;opacity:.85;margin-top:8px;line-height:1.6;color:#cfe6e0}
+.res{text-align:center}
+.res .score{font-size:44px;font-weight:800;color:#65d6c4;line-height:1.1}
+.res .of{color:#8fb3ab;font-size:14px}
+.secbar{margin:10px 0}
+.secbar .t{display:flex;justify-content:space-between;font-size:13px;margin-bottom:3px}
+.secbar .b{height:8px;background:#0b221e;border-radius:8px;overflow:hidden}
+.secbar .b i{display:block;height:100%;background:#65d6c4}
+.secbar .b i.low{background:#e5c178}
+.wronglist{max-height:300px;overflow:auto;margin-top:8px}
+.wronglist button{display:block;width:100%;text-align:right;background:#0b221e;border:1px solid rgba(101,214,196,.14);border-radius:10px;padding:9px;margin-bottom:6px;font-size:13px;font-family:inherit;color:#e9f5f1}
+.wronglist button .en{direction:ltr;text-align:left;display:block;margin-top:3px;color:#a9c9c2;font-size:12px}
+.wronglist button .wl{font-size:11px;color:#65d6c4;font-weight:700}
+footer{text-align:center;padding:14px 10px 26px;color:#8fb3ab;font-size:13px}
+footer b{color:#65d6c4}
+.vline{margin-top:12px;background:rgba(229,193,120,.08);border:1px dashed rgba(229,193,120,.35);border-radius:12px;padding:10px 12px;text-align:center}
+.vline .vt{font-family:"Amiri","Traditional Arabic",serif;font-size:19px;line-height:2;color:#fdf6e3}
+.vline .vr{font-size:11px;color:#e5c178;margin-top:2px}
+.vline .vs{font-size:10px;color:#8fb3ab;margin-bottom:4px}
+.keyrow{background:#0b221e;border:1px solid rgba(101,214,196,.14);border-radius:12px;padding:11px;margin-bottom:9px}
+.keyrow b{color:#e5c178}
+.keyrow .en{display:block;direction:ltr;text-align:left;font-size:14px;color:#e9f5f1;margin:4px 0}
+.keyrow .nt{font-size:13px;color:#cfe6e0;margin-top:6px;line-height:1.7}
+.keyrow .tag{display:inline-block;font-size:11px;font-weight:700;border-radius:20px;padding:2px 9px;background:rgba(224,122,111,.16);color:#e07a6f;margin-bottom:6px}
+.keyrow .tag.warn{background:rgba(229,193,120,.16);color:#e5c178}
+.eitem{background:#0b221e;border:1px solid rgba(101,214,196,.14);border-radius:14px;padding:13px;margin-bottom:11px}
+.eitem .eq{direction:ltr;text-align:left;font-weight:600;font-size:16px;color:#f2fbf8;margin:0 0 4px}
+.eitem .ea{font-size:14px;color:#a9c9c2;margin:0 0 8px}
+.eitem .ans{display:none;margin-top:8px;border-top:1px dashed rgba(101,214,196,.2);padding-top:8px}
+.eitem .ans.on{display:block}
+.eitem .ans p{direction:ltr;text-align:left;font-size:15px;margin:5px 0;color:#eef8f5}
+.eitem .ans p.ar{direction:rtl;text-align:right;font-size:13px;color:#a9c9c2;margin:0 0 7px}
+.confetti{position:fixed;top:-12px;width:8px;height:12px;z-index:60;pointer-events:none;border-radius:2px;animation:fall 1.15s linear forwards}
+@keyframes fall{to{transform:translateY(102vh) rotate(540deg);opacity:.2}}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<header class="top">
+  <button id="btnBack" class="hidden">← رجوع</button>
+  <div class="brand">Mohamed Wael<small>كويز بنك النسا</small></div>
+  <div class="spacer"></div>
+  <div class="cnt hidden" id="cnt"></div>
+</header>
+<main>
+  <section id="scrHome"></section>
+  <section id="scrQuiz" class="hidden"></section>
+  <section id="scrEssay" class="hidden"></section>
+  <section id="scrKeys" class="hidden"></section>
+  <section id="scrVerse" class="hidden"></section>
+  <section id="scrResult" class="hidden"></section>
+</main>
+<footer>Mohamed Wael · <b>01033567285</b></footer>
+<script>
+
+var SECTIONS=[{"n":1,"ar":"الإجهاض","en":"Abortion","p":"٣٧–٣٩"},{"n":2,"ar":"الحمل العنقودي","en":"Vesicular Mole","p":"٤٢"},{"n":3,"ar":"الحمل خارج الرحم","en":"Ectopic Pregnancy","p":"٤٠–٤١"},{"n":4,"ar":"تمزق الأغشية المبكر","en":"PROM","p":"٣٦"},{"n":5,"ar":"النزيف بعد الولادة","en":"PPH","p":"٤٧"},{"n":6,"ar":"أنماط الدورة الشهرية","en":"Abnormal Menstrual Pattern","p":"٥"},{"n":7,"ar":"أسباب النزيف الرحمي غير الطبيعي","en":"Causes of AUB","p":"٦"},{"n":8,"ar":"آلام الدورة الشهرية","en":"Pains Related to Menstruation","p":"٧"},{"n":9,"ar":"الورم الليفي الرحمي","en":"Uterine Fibroid","p":"١١–١٣"},{"n":10,"ar":"منع الحمل","en":"Contraception","p":"١٨–٢١"}];
+var BANK=[{"id":"1-1","sec":1,"bn":"توصيل ١","t":"match","p":37,"q":"Match each description with the correct type of abortion.","qa":"وصّل كل وصف بنوع الإجهاض الصح.","pairs":[["Uterine bleeding at 12 weeks gestation and cervical dilation without passage of tissue.","نزيف رحمي في الأسبوع ١٢ مع اتساع عنق الرحم بدون خروج أنسجة","E. Inevitable abortion","الحتمي (Inevitable)"],["Passage of some but not all placental tissue through the cervix at 9 weeks gestation.","خروج جزء من أنسجة المشيمة وليس كلها من عنق الرحم في الأسبوع ٩","B. Incomplete abortion","الناقص (Incomplete)"],["Fetal death at 15 weeks gestation without expulsion of any fetal tissue for at least 4 weeks.","موت الجنين في الأسبوع ١٥ بدون خروج أي أنسجة لمدة ٤ أسابيع على الأقل","D. Missed abortion","المفتقد (Missed)"],["Uterine bleeding at 7 weeks gestation, living fetus without any cervical dilatation.","نزيف رحمي في الأسبوع ٧ وجنين حي بدون أي اتساع في عنق الرحم","C. Threatened abortion","المنذر (Threatened)"],["Expulsion of all fetal and placental tissue from the uterine cavity at 10 weeks gestation","خروج كل أنسجة الجنين والمشيمة من تجويف الرحم في الأسبوع ١٠","A. Complete abortion","الكامل (Complete)"]],"a":-1,"w":"II. Inevitable Abortion: - Considerable pain & severe vaginal bleeding - Cervix: Internal os is open and PV palpates products of conception easily.","wa":"ثانيًا: الإجهاض الحتمي — ألم كبير ونزيف مهبلي شديد، والفتحة الداخلية لعنق الرحم مفتوحة والفحص المهبلي يحس بمحتويات الحمل بسهولة.","n":[],"v":0},{"id":"1-2","sec":1,"bn":"توصيل ٢","t":"match","p":38,"q":"Match each description with the correct type of abortion.","qa":"وصّل كل وصف بنوع الإجهاض الصح.","pairs":[["Three successive early pregnancy losses.","٣ فقد حمل مبكر متتالية","E. Habitual abortion","المعتاد (Habitual)"],["Fetal death at the 15th week of gestation without expulsion of any fetal tissue for at least 4 weeks.","موت الجنين في الأسبوع ١٥ بدون خروج أي أنسجة لمدة ٤ أسابيع على الأقل","D. Missed abortion","المفتقد (Missed)"],["May go to term.","ممكن يكمل الحمل لآخره","A. Threatened abortion","المنذر (Threatened)"]],"a":-1,"w":"VII. Habitual Abortion: - The occurrence of spontaneous three or more successive abortions","wa":"سابعًا: الإجهاض المعتاد — حدوث ٣ إجهاضات تلقائية متتالية أو أكتر.","n":[],"v":1},{"id":"1-3","sec":1,"bn":10,"t":"mcq","p":38,"q":"Pregnancy may go to term in cases of:","qa":"الحمل ممكن يكمل لآخره في حالات:","o":[["Threatened abortion.","الإجهاض المنذر"],["Inevitable abortion.","الإجهاض الحتمي"],["Blighted ovum.","البويضة الفاسدة"],["Missed abortion.","الإجهاض المفتقد"],["Incomplete abortion.","الإجهاض الناقص"]],"a":0,"w":"- Give sedation, ± progesterone to cause uterine relaxation. - 50% of cases will go to term.","wa":"إعطاء مهدئات، وبروجستيرون حسب الحالة لارتخاء الرحم — و٥٠٪ من الحالات الحمل فيها يكمل لآخره.","n":[],"v":2},{"id":"1-4","sec":1,"bn":11,"t":"mcq","p":37,"q":"The cervix is opened in which of the following conditions:","qa":"عنق الرحم بيبقى مفتوح في أنهي حالة:","o":[["Missed abortion","الإجهاض المفتقد"],["Complete abortion","الإجهاض الكامل"],["Threatened abortion","الإجهاض المنذر"],["Inevitable abortion","الإجهاض الحتمي"]],"a":3,"w":"II. Inevitable Abortion: - Considerable pain & severe vaginal bleeding - Cervix: Internal os is open and PV palpates products of conception easily.","wa":"ثانيًا: الإجهاض الحتمي — ألم كبير ونزيف مهبلي شديد، والفتحة الداخلية لعنق الرحم مفتوحة والفحص المهبلي يحس بمحتويات الحمل بسهولة.","n":["","","المنذر في الكتاب: عنق الرحم مقفول.","في المفتقد والكامل الكتاب بيقول إن العنق مقفول."],"v":3},{"id":"1-5","sec":1,"bn":4,"t":"tf","p":37,"q":"Threatened abortion: internal os is open and PV palpates products of conception easily.","qa":"الإجهاض المنذر: الفتحة الداخلية مفتوحة والفحص المهبلي يحس بمحتويات الحمل بسهولة.","o":[["True","صح"],["False","خطأ"]],"a":1,"w":"I. Threatened Abortion: - Mild pain & vaginal bleeding - Cervix: is closed. - U.S: detects gestational sac, cardiac pulsation.","wa":"أولًا: الإجهاض المنذر — ألم خفيف ونزيف مهبلي، وعنق الرحم مقفول، والسونار يظهر كيس الحمل ونبض القلب.","n":["الوصف ده في الكتاب هو الإجهاض الحتمي، مش المنذر.",""],"v":4},{"id":"2-1","sec":2,"bn":8,"t":"mcq","p":42,"q":"In molar pregnancy, the chorionic villi are transformed into:","qa":"في الحمل العنقودي الزغابات المشيمية بتتحول إلى:","o":[["Fetal tissues","أنسجة جنينية"],["Placental scars","ندبات مشيمية"],["Cystic follicles","حويصلات كيسية"],["Vesicles","حويصلات"]],"a":3,"w":"In this situation the chorionic villi are turned into vesicles (vesicular mole)","wa":"في الحالة دي الزغابات المشيمية بتتحول إلى حويصلات (الحمل العنقودي).","n":[],"v":5},{"id":"3-1","sec":3,"bn":1,"t":"tf","p":40,"q":"The most common clinical presentation of ectopic pregnancy is fever and chills.","qa":"أشيع صورة إكلينيكية للحمل خارج الرحم هي الحمى والرعشة.","o":[["True","صح"],["False","خطأ"]],"a":1,"w":"A) Symptoms: The classic clinical triad: 1. Amenorrhea 2. Pain 3. Vaginal bleeding.","wa":"الأعراض: الثلاثي الإكلينيكي الكلاسيكي: ١. انقطاع الحيض ٢. ألم ٣. نزيف مهبلي.","n":["","الكتاب بيقول الثلاثي: انقطاع الحيض + ألم + نزيف مهبلي."],"v":6},{"id":"3-2","sec":3,"bn":2,"t":"tf","p":40,"q":"The most common clinical presentation of ectopic pregnancy is unilateral pain.","qa":"أشيع صورة إكلينيكية للحمل خارج الرحم هي ألم في ناحية واحدة.","o":[["True","صح"],["False","خطأ"]],"a":0,"w":"A) Symptoms: The classic clinical triad: 1. Amenorrhea 2. Pain 3. Vaginal bleeding.","wa":"الأعراض: الثلاثي الإكلينيكي الكلاسيكي: ١. انقطاع الحيض ٢. ألم ٣. نزيف مهبلي.","n":[],"v":7},{"id":"4-1","sec":4,"bn":3,"t":"tf","p":36,"q":"Premature rupture of fetal membranes is rupture of membranes before the onset of labor.","qa":"التمزق المبكر للأغشية الجنينية هو تمزق الأغشية قبل بداية الولادة.","o":[["True","صح"],["False","خطأ"]],"a":0,"w":"It is rupture of membranes before the onset of labor.","wa":"هو تمزق الأغشية قبل بداية الولادة.","n":[],"v":8},{"id":"5-1","sec":5,"bn":9,"t":"mcq","p":47,"q":"After vaginal delivery, post-partum hemorrhage is defined as bleeding exceeding:","qa":"بعد الولادة المهبلية، النزيف بعد الولادة بيتعرّف بأنه نزيف أكتر من:","o":[["500 ml.","٥٠٠ مل"],["400 ml.","٤٠٠ مل"],["300 ml.","٣٠٠ مل"],["200 ml.","٢٠٠ مل"],["100 ml.","١٠٠ مل"]],"a":0,"w":"Blood loss more than 500 ml at vaginal delivery OR more than 1000 ml at Cesarean section.","wa":"فقد دم أكتر من ٥٠٠ مل في الولادة المهبلية أو أكتر من ١٠٠٠ مل في القيصرية.","n":[],"v":9},{"id":"5-2","sec":5,"bn":5,"t":"tf","p":47,"q":"Uterine atony is treated by massage and ecbolics.","qa":"ارتخاء الرحم (الأتوني) بيتعالج بالمساج ومقبضات الرحم.","o":[["True","صح"],["False","خطأ"]],"a":0,"w":"In atony: massage and ecbolics.","wa":"في حالات الأتوني (ارتخاء الرحم): مساج وأدوية مقبضة للرحم.","n":[],"v":10},{"id":"6-1","sec":6,"bn":19,"t":"mcq","p":5,"q":"The menorrhagia is defined as:","qa":"غزارة الطمث (menorrhagia) بتتعرّف بأنها:","o":[["Scanty regular menstruation","حيض منتظم لكن قليل الكمية"],["Irregular uterine bleeding not related to menstruation.","نزيف رحمي غير منتظم وليس له علاقة بالحيض"],["Regular heavy and/or prolonged (> 7 days and/or > 80 cc).","حيض منتظم لكن غزير و/أو طويل (أكتر من ٧ أيام و/أو أكتر من ٨٠ مل)"],["Frequent & regular menstruation recurring every <21 days.","حيض متكرر ومنتظم كل أقل من ٢١ يوم"],["Infrequen cycles every 6 wks. - 6 months.","دورات قليلة التكرار كل ٦ أسابيع – ٦ شهور"]],"a":2,"w":"1. Menorrhagia = hypermenorrhea: Regular heavy and/or prolonged (> 7 days and/or 80 cc).","wa":"١. غزارة الطمث (Menorrhagia): حيض منتظم لكن غزير و/أو طويل المدة (أكتر من ٧ أيام و/أو أكتر من ٨٠ مل).","n":["ده تعريف Hypomenorrhea في الكتاب.","ده تعريف Metrorrhagia في الكتاب.","","ده تعريف Polymenorrhoea في الكتاب.","ده تعريف Oligomenorrhea في الكتاب."],"v":11},{"id":"6-2","sec":6,"bn":24,"t":"mcq","p":5,"q":"Menorrhagia (hypermenorrhea) is defined as:","qa":"غزارة الطمث (hypermenorrhea) بتتعرّف بأنها:","o":[["Irregular uterine bleeding unrelated to menstruation","نزيف رحمي غير منتظم غير مرتبط بالحيض"],["Regular heavy and/or prolonged menstrual bleeding","نزيف حيضي منتظم غزير و/أو طويل المدة"],["Frequent menstruation every less than 21 days","حيض متكرر كل أقل من ٢١ يوم"],["Complete absence of menstruation","انقطاع كامل للحيض"]],"a":1,"w":"1. Menorrhagia = hypermenorrhea: Regular heavy and/or prolonged (> 7 days and/or 80 cc).","wa":"١. غزارة الطمث (Menorrhagia): حيض منتظم لكن غزير و/أو طويل المدة (أكتر من ٧ أيام و/أو أكتر من ٨٠ مل).","n":["الاختيار ده هو تعريف Metrorrhagia في الكتاب، مش Menorrhagia.","","ده Polymenorrhoea.","ده Amenorrhea."],"v":12},{"id":"6-3","sec":6,"bn":25,"t":"mcq","p":5,"q":"Hypomenorrhea means:","qa":"قلة الطمث (Hypomenorrhea) معناها:","o":[["Scanty but regular menstruation","حيض منتظم لكن قليل الكمية"],["Heavy irregular bleeding","نزيف غزير غير منتظم"],["Frequent menstruation","حيض متكرر"],["Postmenopausal bleeding","نزيف بعد سن اليأس"]],"a":0,"w":"2. Hypomenorrhea: Scanty regular menstruation (<20 ml).","wa":"٢. قلة الطمث (Hypomenorrhea): حيض منتظم لكن قليل الكمية (أقل من ٢٠ مل).","n":[],"v":13},{"id":"6-4","sec":6,"bn":26,"t":"mcq","p":5,"q":"Metrorrhagia is:","qa":"النزيف الرحمي البيني (Metrorrhagia) هو:","o":[["Heavy bleeding during regular menstruation","نزيف غزير أثناء حيض منتظم"],["Irregular uterine bleeding unrelated to menstruation","نزيف رحمي غير منتظم غير مرتبط بالحيض"],["Menstruation occurring every 6 months","حيض كل ٦ شهور"],["Bleeding occurring only after menopause","نزيف بعد سن اليأس فقط"]],"a":1,"w":"3. Metrorrhagia: Irregular uterine bleeding not related to menstruation.","wa":"٣. النزيف الرحمي البيني (Metrorrhagia): نزيف رحمي غير منتظم وليس له علاقة بالحيض.","n":["ده تعريف Menorrhagia في الكتاب.","","ده Oligomenorrhea.","ده Postmenopausal bleeding."],"v":14},{"id":"6-5","sec":6,"bn":27,"t":"mcq","p":5,"q":"Polymenorrhoea means menstruation occurring:","qa":"تكرر الطمث (Polymenorrhoea) معناه إن الحيض بيجي:","o":[["Every more than 35 days","كل أكتر من ٣٥ يوم"],["Every 28 days","كل ٢٨ يوم"],["Every less than 21 days regularly","كل أقل من ٢١ يوم بانتظام"],["Only once or twice per year","مرة أو مرتين في السنة بس"]],"a":2,"w":"5. Polymenorrhoea: Frequent & regular menstruation recurring every <21 days.","wa":"٥. تكرر الطمث (Polymenorrhoea): حيض متكرر ومنتظم بيفصل بينه أقل من ٢١ يوم.","n":["الأرقام دي مش من الكتاب.","","","ده قريب من Oligomenorrhea في الكتاب."],"v":15},{"id":"6-6","sec":6,"bn":28,"t":"mcq","p":5,"q":"Oligomenorrhea means:","qa":"قلة تكرر الطمث (Oligomenorrhea) معناها:","o":[["Frequent menstrual cycles","دورات متكررة"],["Infrequent menstrual cycles","دورات قليلة التكرار"],["Heavy regular menstrual cycles","دورات منتظمة غزيرة"],["Irregular bleeding between periods","نزيف غير منتظم بين الدورات"]],"a":1,"w":"6. Oligomenorrhea: Infrequent cycles every 6 wks. - 6 months. i.e. 1 or 2 cycles in 90 days.","wa":"٦. قلة تكرر الطمث (Oligomenorrhea): دورات قليلة التكرار، كل ٦ أسابيع لحد ٦ شهور، أي دورة أو دورتين في ٩٠ يوم.","n":["ده Polymenorrhoea في الكتاب.","","ده Menorrhagia.","ده Metrorrhagia."],"v":16},{"id":"6-7","sec":6,"bn":31,"t":"mcq","p":5,"q":"Menometrorrhagia is characterized by:","qa":"غزارة الطمث البيني (Menometrorrhagia) بتتميز بـ:","o":[["Scanty regular menstruation","حيض منتظم قليل الكمية"],["Heavy and/or prolonged bleeding occurring at irregular intervals","نزيف غزير و/أو طويل بيحصل على فترات غير منتظمة"],["Bleeding only after menopause","نزيف بعد سن اليأس فقط"],["Frequent cycles without increased blood loss","دورات متكررة بدون زيادة في الدم"]],"a":1,"w":"4. Menometrorrhagia: Prolonged &/or heavy bleeding occurring at irregular intervals.","wa":"٤. غزارة الطمث البيني (Menometrorrhagia): نزيف طويل المدة و/أو غزير بيحصل على فترات غير منتظمة.","n":["ده Hypomenorrhea.","","ده Postmenopausal bleeding.",""],"v":17},{"id":"6-8","sec":6,"bn":6,"t":"tf","p":5,"q":"Polymenorrhagia: frequent heavy &/or prolonged menstruation.","qa":"Polymenorrhagia: حيض متكرر وغزير و/أو طويل المدة.","o":[["True","صح"],["False","خطأ"]],"a":0,"w":"7. Polymenorrhagia: Frequent heavy &/or prolonged menstruation.","wa":"٧. تكرر وغزارة الطمث (Polymenorrhagia): حيض متكرر وغزير و/أو طويل المدة.","n":[],"v":18},{"id":"7-1","sec":7,"bn":17,"t":"mcq","p":6,"q":"Which of the following is a common cause of postmenopausal bleeding:","qa":"أنهي واحد من دول سبب شائع للنزيف بعد سن اليأس:","o":[["Cervical polyp.","لحمية عنق الرحم"],["Endometrial hyperplasia and carcinoma.","فرط تنسج بطانة الرحم والسرطان"],["Atrophic changes (endometrial - vaginal).","تغيّرات ضمورية (بطانة الرحم والمهبل)"],["Uterine fibroid.","الورم الليفي الرحمي"]],"a":2,"w":"Possible causes for postmenopausal bleeding: 1. Atrophic changes (atrophic vaginitis and endometritis). 2. Polyp. 3. Endometrial hyperplasia. 4. Malignancy (uterine — cervical). 5. Iatrogenic: HRT = hormone replacement therapy","wa":"الأسباب المحتملة للنزيف بعد سن اليأس: ١. تغيّرات ضمورية ٢. لحمية ٣. فرط تنسج بطانة الرحم ٤. ورم خبيث (رحم أو عنق رحم) ٥. أسباب علاجية: العلاج التعويضي بالهرمونات","n":["الكتاب بيذكر polyp في قايمة ما بعد سن اليأس.","الكتاب بيذكر hyperplasia و malignancy كمان.","","الورم الليفي مش في قايمة ما بعد سن اليأس."],"v":19},{"id":"7-2","sec":7,"bn":22,"t":"mcq","p":6,"q":"Which of the following can cause postmenopausal bleeding?","qa":"أنهي واحد من دول ممكن يسبب نزيف بعد سن اليأس؟","o":[["Normal ovulation","التبويض الطبيعي"],["Polymenorrhoea","تكرر الطمث"],["Oligomenorrhea","قلة تكرر الطمث"],["Atrophic changes","التغيّرات الضمورية"]],"a":3,"w":"Possible causes for postmenopausal bleeding: 1. Atrophic changes (atrophic vaginitis and endometritis). 2. Polyp. 3. Endometrial hyperplasia. 4. Malignancy (uterine — cervical). 5. Iatrogenic: HRT = hormone replacement therapy","wa":"الأسباب المحتملة للنزيف بعد سن اليأس: ١. تغيّرات ضمورية ٢. لحمية ٣. فرط تنسج بطانة الرحم ٤. ورم خبيث (رحم أو عنق رحم) ٥. أسباب علاجية: العلاج التعويضي بالهرمونات","n":[],"v":20},{"id":"7-3","sec":7,"bn":29,"t":"mcq","p":6,"q":"Which of the following is a possible cause of perimenopausal menorrhagia?","qa":"أنهي واحد من دول سبب محتمل لغزارة الطمث حول سن اليأس؟","o":[["Uterine fibroid","الورم الليفي الرحمي"],["Atrophic vaginitis","التهاب المهبل الضموري"],["HRT only","العلاج الهرموني فقط"],["Cervical trauma","إصابة عنق الرحم"]],"a":0,"w":"Possible causes of perimenopausal menorrhagia: 1. Uterine fibroid 2. Adenomyosis 3. Endometrial hyperplasia 4. Coagulopathy","wa":"الأسباب المحتملة لغزارة الطمث حول سن اليأس: ١. الورم الليفي الرحمي ٢. الغدان العضلي ٣. فرط تنسج بطانة الرحم ٤. اضطراب تخثر الدم","n":[],"v":21},{"id":"7-4","sec":7,"bn":30,"t":"mcq","p":6,"q":"Which of the following can cause postmenopausal bleeding?","qa":"أنهي واحد من دول ممكن يسبب نزيف بعد سن اليأس؟","o":[["Atrophic changes","التغيّرات الضمورية"],["Polymenorrhoea","تكرر الطمث"],["Oligomenorrhea","قلة تكرر الطمث"],["Normal ovulation","التبويض الطبيعي"]],"a":0,"w":"Possible causes for postmenopausal bleeding: 1. Atrophic changes (atrophic vaginitis and endometritis). 2. Polyp. 3. Endometrial hyperplasia. 4. Malignancy (uterine — cervical). 5. Iatrogenic: HRT = hormone replacement therapy","wa":"الأسباب المحتملة للنزيف بعد سن اليأس: ١. تغيّرات ضمورية ٢. لحمية ٣. فرط تنسج بطانة الرحم ٤. ورم خبيث (رحم أو عنق رحم) ٥. أسباب علاجية: العلاج التعويضي بالهرمونات","n":[],"v":22},{"id":"7-5","sec":7,"bn":32,"t":"mcq","p":6,"q":"Which of the following may cause perimenopausal metrorrhagia?","qa":"أنهي واحد من دول ممكن يسبب نزيف بيني حول سن اليأس؟","o":[["Anovulation","عدم التبويض"],["Hypomenorrhea","قلة الطمث"],["Oligomenorrhea","قلة تكرر الطمث"],["Atrophic vaginitis only","التهاب المهبل الضموري فقط"]],"a":0,"w":"Possible causes for perimenopausal metrorrhagia: 1- Fibroid polyp. 2- Anovulation. 3- Malignancy (uterine — cervical). 4- Endometrial hyperplasia. 5- Iatrogenic.","wa":"الأسباب المحتملة للنزيف البيني حول سن اليأس: ١. لحمية أو ورم ليفي ٢. عدم التبويض ٣. ورم خبيث (رحم أو عنق رحم) ٤. فرط تنسج بطانة الرحم ٥. أسباب علاجية","n":[],"v":23},{"id":"7-6","sec":7,"bn":33,"t":"mcq","p":6,"q":"HRT stands for:","qa":"HRT اختصار لـ:","o":[["Hormonal Renal Treatment","علاج كلوي هرموني"],["Hormone Replacement Therapy","العلاج التعويضي بالهرمونات"],["Heavy Reproductive Therapy","علاج تناسلي ثقيل"],["Hormone Regulation Test","اختبار تنظيم الهرمونات"]],"a":1,"w":"5- Iatrogenic: HRT = hormone replacement therapy","wa":"٥. أسباب علاجية: HRT = العلاج التعويضي بالهرمونات","n":[],"v":24},{"id":"8-1","sec":8,"bn":18,"t":"mcq","p":7,"q":"Crescendo dysmenorrhea is characterized by:","qa":"الألم المتصاعد (crescendo dysmenorrhea) بيتميز بـ:","o":[["pain decreases with onset of menstruation.","الألم بيقل مع بداية الحيض"],["pain disappears with the onset of menstruation.","الألم بيختفي مع بداية الحيض"],["Pain increases with the first day only","الألم بيزيد في اليوم الأول بس"],["Pain start 3-5 days before menses & to be maximum at the end of the flow.","الألم يبدأ ٣–٥ أيام قبل الحيض ويصل لأقصاه في آخر النزيف"]],"a":3,"w":"4. Crescendo Dysmenorrhea: Pain start 3-5 days before menses & to be maximum at the end of the flow then gradually [subsides]","wa":"٤. الألم المتصاعد: الألم يبدأ ٣–٥ أيام قبل الحيض ويصل لأقصاه في آخر النزيف ثم يخف تدريجيًا.","n":[],"v":25},{"id":"8-2","sec":8,"bn":7,"t":"tf","p":7,"q":"Primary dysmenorrhea is painful menstruation in presence of pelvic pathology.","qa":"عسر الطمث الأولي هو ألم الحيض مع وجود مرض في الحوض.","o":[["True","صح"],["False","خطأ"]],"a":1,"w":"1. Primary dysmenorrhea: Painful menstruation in absence of gross pelvic lesion","wa":"١. عسر الطمث الأولي: ألم الحيض مع عدم وجود مرض/إصابة ظاهرة في الحوض.","n":["الوصف ده في الكتاب هو عسر الطمث الثانوي.",""],"v":26},{"id":"9-1","sec":9,"bn":20,"t":"mcq","p":12,"q":"Menorrhagia is most commonly explained by:","qa":"الغزارة في الورم الليفي بتتفسر أكتر بـ:","o":[["Decreased vascularity of the endometrium","نقص الأوعية الدموية في بطانة الرحم"],["Decreased surface area of the endometrium","نقص مساحة سطح بطانة الرحم"],["Absence of fibroids","عدم وجود ورم ليفي"],["Increased vascularity and endometrial hyperplasia or ↑estrogen","زيادة الأوعية الدموية وفرط تنسج بطانة الرحم أو زيادة الإستروجين"]],"a":3,"w":"Menorrhagia (The commonest symptom), this is explained by: 1- Increased vascularity (pelvic congestion). 2- Endometrial hyperplasia or associated ↑estrogen. 3- Increased surface area of the endometrium. 4- Fibroid interferes mechanically with uterine contractions.","wa":"الغزارة (أشيع الأعراض)، وبتتفسر بـ: ١. زيادة الأوعية الدموية (احتقان الحوض) ٢. فرط تنسج بطانة الرحم أو زيادة الإستروجين ٣. زيادة مساحة سطح بطانة الرحم ٤. الورم يعوق انقباض الرحم ميكانيكيًا.","n":[],"v":27},{"id":"9-2","sec":9,"bn":21,"t":"mcq","p":13,"q":"Which of the following is NOT listed as a factor affecting fibroid treatment?","qa":"أنهي واحد من دول مش مذكور كعامل بيأثر على علاج الورم الليفي؟","o":[["Age","السن"],["Parity","عدد الولادات"],["Size and site of myoma","حجم وموضع الورم"],["Eye color","لون العين"]],"a":3,"w":"- Age, Parity & severity of symptoms - Size, site & number of the myomas. - Associated pregnancy or malignancy.","wa":"السن، وعدد الولادات، وشدة الأعراض — وحجم الورم وموضعه وعدده — ووجود حمل أو ورم خبيث مصاحب.","n":[],"v":28},{"id":"10-1","sec":10,"bn":12,"t":"mcq","p":20,"q":"The optimum time for IUD to be inserted is:","qa":"أحسن وقت لتركيب اللولب هو:","o":[["2 days before menstrual flow.","يومين قبل نزول الحيض"],["1 week before menstrual flow.","أسبوع قبل نزول الحيض"],["2 weeks after menstrual flow.","أسبوعين بعد نزول الحيض"],["1-2 days after menses","١–٢ يوم بعد الحيض"],["During menstruation.","أثناء الحيض"]],"a":3,"w":"- It is inserted 1-2 days after menses.","wa":"بيتم تركيبه بعد ١–٢ يوم من انتهاء الحيض.","n":[],"v":29},{"id":"10-2","sec":10,"bn":13,"t":"mcq","p":18,"q":"Which of the following falls under hormonal methods of contraception?","qa":"أنهي واحد من دول يعتبر من الوسائل الهرمونية لمنع الحمل؟","o":[["Intrauterine device (IUD)","اللولب الرحمي"],["Male condom","الواقي الذكري"],["Tubal ligation","ربط قناة فالوب"],["Progesterone-only pills","حبوب بروجستيرون فقط"]],"a":3,"w":"2. Hormonal (Combined oral pills, progesterone only pills, injectable progesterone, subdermal capsules)","wa":"٢. هرمونية (حبوب مركبة، حبوب بروجستيرون فقط، بروجستيرون بالحقن، كبسولات تحت الجلد)","n":["اللولب في الكتاب تحت الوسائل الميكانيكية.","الواقي كذلك ميكانيكي.","ربط القناة ده وسيلة جراحية.",""],"v":30},{"id":"10-3","sec":10,"bn":14,"t":"mcq","p":20,"q":"How long is the maximum period of IUD use:","qa":"أقصى مدة لاستخدام اللولب:","o":[["1 year.","سنة"],["2 years.","سنتين"],["10 years.","١٠ سنين"],["10 months.","١٠ شهور"]],"a":2,"w":"4. Long acting: up to 10 years in some types.","wa":"٤. مفعوله طويل: لحد ١٠ سنين في بعض الأنواع.","n":[],"v":31},{"id":"10-4","sec":10,"bn":15,"t":"mcq","p":20,"q":"The primary mechanism of action of the IUCD is:","qa":"التأثير الأساسي للولب الرحمي هو:","o":[["Suppression of ovulation","كف التبويض"],["Thickening of cervical mucus","تغليظ مخاط عنق الرحم"],["Mechanical blocking of the fallopian tubes","سد قناة فالوب ميكانيكيًا"],["Local sterile inflammatory reaction in the uterus","تفاعل التهابي موضعي عقيم في الرحم"]],"a":3,"w":"1. The main action: local sterile inflammatory reaction.","wa":"١. التأثير الأساسي: تفاعل التهابي موضعي عقيم في الرحم.","n":["كف التبويض ده تأثير الحبوب المركبة في الكتاب.","تغليظ المخاط ده تأثير البروجسترون في الكتاب.","",""],"v":32},{"id":"10-5","sec":10,"bn":16,"t":"mcq","p":18,"q":"For lactation amenorrhea to be effective, it is used for how long:","qa":"طريقة انقطاع الطمث بالرضاعة تكون فعالة لمدة قد إيه:","o":[["2 months.","شهرين"],["3 months.","٣ شهور"],["6 months","٦ شهور"],["4 months.","٤ شهور"]],"a":2,"w":"To use LAM ideally there should be: 1. Used in the first 6 months postpartum. 2. The infant should be exclusively and regularly breastfeeding to cause amenorrhea.","wa":"لاستخدام طريقة انقطاع الطمث بالرضاعة: ١. تُستخدم في أول ٦ شهور بعد الولادة ٢. الرضيع يرضع رضاعة طبيعية حصرية ومنتظمة تحدث انقطاع للطمث.","n":[],"v":33},{"id":"10-6","sec":10,"bn":23,"t":"mcq","p":20,"q":"IUCD can be safely used by:","qa":"اللولب ممكن يُستخدم بأمان لـ:","o":[["Women normal uterus","ستات الرحم عندها طبيعي"],["Women with STD","ستات عندها أمراض منقولة جنسيًا"],["Only postmenopausal women","الستات بعد سن اليأس فقط"],["women with UTI","ستات عندها التهاب مسالك بولية"]],"a":0,"w":"1. Safe, highly effective (more than 99%). ... 7. Can be used safely by breastfeeding women.","wa":"١. آمن وفعال جدًا (أكتر من ٩٩٪) ... ٧. ممكن تستخدمه المرضعات بأمان.","n":[],"v":34}];
+var ESSAY=[{"p":"٧","q":"Define: Secondary dysmenorrhea is …","qa":"عرّف: عسر الطمث الثانوي.","a":["3. Secondary dysmenorrhea: Painful menstruation in presence of pelvic pathology."],"aa":["٣. عسر الطمث الثانوي: ألم الحيض مع وجود مرض في الحوض."]},{"p":"٢٤","q":"Hyperemesis gravidarum is …","qa":"القيء المستعصي في الحمل هو …","a":["Severe vomiting before the 20th week of gestation that requires admission to hospital."],"aa":["قيء شديد قبل الأسبوع العشرين من الحمل ويحتاج دخول المستشفى."]},{"p":"١٩","q":"Enumerate 3 main side effects of combined oral contraceptive pills:","qa":"اذكر ٣ من أهم الأعراض الجانبية للحبوب المركبة:","a":["1. Nausea, vomiting, dizziness, headache, mood changes and weight gain.","2. Breast tenderness and increased risk of breast cancer.","3. Menstrual irregularities: spotting, breakthrough bleeding and amenorrhoea.","4. Increased risk for cardiovascular complications such as thrombosis and stroke.","5. Small increase in the risk of cervical cancer.","6. Impaired liver function and may predispose to begin or malignant liver diseases."],"aa":["١. غثيان وقيء ودوخة وصداع وتغيرات مزاجية وزيادة وزن.","٢. ألم بالثدي وزيادة خطر سرطان الثدي.","٣. اضطرابات الدورة: نقط، نزيف اختراقي، انقطاع طمث.","٤. زيادة خطر مضاعفات القلب والأوعية زي الجلطات والسكتة.","٥. زيادة بسيطة في خطر سرطان عنق الرحم.","٦. خلل في وظائف الكبد."]},{"p":"٤٧","q":"Mention your role in Management of SEVERE (atonic) postpartum hemorrhage.","qa":"اذكر دورك في إدارة النزيف الشديد بعد الولادة (الأتوني).","a":["Insert 2 wide pored cannulas.","Call for help (senior staff, anesthesia, surgery, ....)","Correction of general condition.","Give fluids and fresh blood, packed RBCS, fresh frozen plasma.","In atony: massage and ecbolics.","In some cases, we may do hysterectomy if the previous measures fail."],"aa":["تركيب ٢ كانيولا واسعة.","طلب مساعدة (طبيب أقدم، تخدير، جراحة).","تصحيح الحالة العامة.","إعطاء محاليل ودم طازج وكريات دم مركزة وبلازما طازجة مجمدة.","في الأتوني: مساج ومقبضات رحم.","في بعض الحالات استئصال الرحم لو الإجراءات دي فشلت."]},{"p":"١٨","q":"Enumerate 4 criteria of ideal contraceptives:","qa":"اذكر ٤ من معايير الوسيلة المثالية لمنع الحمل:","a":["1. Cheap, available and easy to use.","2. Not needing medical supervision.","3. Not affecting sexual intercourse and protecting from sexually transmitted disease.","4. Has high efficacy and NO failure rate.","5. Has NO side effects OR complications.","6. Rapid regain to fertility after its stoppage."],"aa":["١. رخيصة ومتاحة وسهلة الاستخدام.","٢. مش محتاجة إشراف طبي.","٣. مش مؤثرة على الجماع وبتحمي من الأمراض المنقولة جنسيًا.","٤. فعالية عالية ومفيش نسبة فشل.","٥. مفيش أعراض جانبية أو مضاعفات.","٦. رجوع سريع للخصوبة بعد وقفها."]},{"p":"١٨–١٩","q":"Mention 2 common types of contraception used in lactating woman:","qa":"اذكر نوعين شائعين من وسائل منع الحمل بتُستخدم في المرضعة:","a":["1. Lactation amenorrhea (LAM): used in the first 6 months postpartum, with exclusive and regular breastfeeding.","2. Progesterone only pills (POPs): contain only a progesterone, used postpartum by breastfeeding women."],"aa":["١. انقطاع الطمث بالرضاعة (LAM): تُستخدم في أول ٦ شهور بعد الولادة مع رضاعة طبيعية حصرية ومنتظمة.","٢. حبوب البروجستيرون فقط (POPs): تحتوي على بروجستيرون فقط وتُستخدم بعد الولادة في المرضعات."]}];
+var KEYFIX=[{"n":"سؤال ٢٤","q":"Menorrhagia (hypermenorrhea) is defined as:","bank":"A","book":"B","ar":"البنك كان معلم (A)، والصح من الكتاب (B). الاختيار (A) هو تعريف Metrorrhagia نفسه في الكتاب ص ٥.","quote":"1. Menorrhagia = hypermenorrhea: Regular heavy and/or prolonged (> 7 days and/or 80 cc)."}];
+var NOTES=[{"n":"سؤال ١٧","q":"Which of the following is a common cause of postmenopausal bleeding:","t":"السؤال فيه أكتر من إجابة صح حسب الكتاب","ar":"الكتاب ص ٦ بيعدّ بعد سن اليأس: Atrophic changes و Polyp و Endometrial hyperplasia و Malignancy و HRT. يعني (a) و(b) و(c) كلهم من الأسباب. سيبته بمفتاح البنك (c)، وخد بالك منه في الامتحان.","quote":"Possible causes for postmenopausal bleeding: 1. Atrophic changes. 2. Polyp. 3. Endometrial hyperplasia. 4. Malignancy (uterine - cervical). 5. Iatrogenic: HRT"},{"n":"سؤال ٢٣","q":"IUCD can be safely used by:","t":"الإجابة مش منصوصة بالحرف في الكتاب","ar":"الكتاب مبيقولش «normal uterus» ولا بيتكلم عن STD و UTI. المفتاح (A) صح بالاستبعاد، والكتاب بس بيقول إنه آمن وفعال وإنه ينفع للمرضعات.","quote":"1. Safe, highly effective (more than 99%). 7. Can be used safely by breastfeeding women."},{"n":"صح/خطأ ٢","q":"The most common clinical presentation of ectopic pregnancy is unilateral pain.","t":"كلمة unilateral مش في الكتاب","ar":"الكتاب بيقول الثلاثي: Amenorrhea + Pain + Vaginal bleeding. كلمة «unilateral» مش موجودة، فالمفتاح (صح) مبني على إن الألم جزء من الصورة، مش على نص الكتاب.","quote":"A) Symptoms: The classic clinical triad: 1. Amenorrhea 2. Pain 3. Vaginal bleeding."},{"n":"سؤال ٢٢ وسؤال ٣٠","q":"Which of the following can cause postmenopausal bleeding?","t":"نفس السؤال بترتيب اختيارات مختلف","ar":"الاتنين نفس السؤال وبنفس الاختيارات الأربعة بترتيب مختلف. سبتهم في الكويز زي ما هما في البنك، بس دول تكرار.","quote":""},{"n":"توصيل ١ وتوصيل ٢","q":"Match each description with the correct type of abortion.","t":"أرقام الأسئلة في البنك متكررة","ar":"البنك رقم التوصيل التاني ٥ و٦ و٧، وده نفس ترقيم آخر أسئلة التوصيل الأول. عشان كده سميتهم «توصيل ١» و«توصيل ٢».","quote":""}];
+var VERSES=[{"s":20,"a":114,"t":"وَقُل رَّبِّ زِدْنِى عِلْمًۭا","n":"طه"},{"s":58,"a":11,"t":"يَرْفَعِ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ مِنكُمْ وَٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ دَرَجَٰتٍۢ","n":"المجادلة"},{"s":39,"a":9,"t":"هَلْ يَسْتَوِى ٱلَّذِينَ يَعْلَمُونَ وَٱلَّذِينَ لَا يَعْلَمُونَ","n":"الزمر"},{"s":2,"a":282,"t":"وَٱتَّقُوا۟ ٱللَّهَ ۖ وَيُعَلِّمُكُمُ ٱللَّهُ","n":"البقرة"},{"s":17,"a":24,"t":"وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًۭا","n":"الإسراء"},{"s":71,"a":28,"t":"رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ","n":"نوح"},{"s":14,"a":41,"t":"رَبَّنَا ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِلْمُؤْمِنِينَ","n":"إبراهيم"},{"s":2,"a":155,"t":"وَبَشِّرِ ٱلصَّٰبِرِينَ","n":"البقرة"},{"s":39,"a":10,"t":"إِنَّمَا يُوَفَّى ٱلصَّٰبِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍۢ","n":"الزمر"},{"s":11,"a":115,"t":"وَٱصْبِرْ فَإِنَّ ٱللَّهَ لَا يُضِيعُ أَجْرَ ٱلْمُحْسِنِينَ","n":"هود"},{"s":65,"a":2,"t":"وَمَن يَتَّقِ ٱللَّهَ يَجْعَل لَّهُۥ مَخْرَجًۭا","n":"الطلاق"},{"s":65,"a":3,"t":"وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓ","n":"الطلاق"},{"s":94,"a":5,"t":"فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا","n":"الشرح"},{"s":94,"a":6,"t":"إِنَّ مَعَ ٱلْعُسْرِ يُسْرًۭا","n":"الشرح"},{"s":2,"a":286,"t":"لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا","n":"البقرة"},{"s":13,"a":28,"t":"أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ","n":"الرعد"},{"s":35,"a":34,"t":"وَقَالُوا۟ ٱلْحَمْدُ لِلَّهِ ٱلَّذِىٓ أَذْهَبَ عَنَّا ٱلْحَزَنَ","n":"فاطر"},{"s":9,"a":120,"t":"إِنَّ ٱللَّهَ لَا يُضِيعُ أَجْرَ ٱلْمُحْسِنِينَ","n":"التوبة"},{"s":2,"a":110,"t":"وَمَا تُقَدِّمُوا۟ لِأَنفُسِكُم مِّنْ خَيْرٍۢ تَجِدُوهُ عِندَ ٱللَّهِ","n":"البقرة"},{"s":2,"a":261,"t":"مَّثَلُ ٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُمْ فِى سَبِيلِ ٱللَّهِ كَمَثَلِ حَبَّةٍ","n":"البقرة"},{"s":34,"a":39,"t":"وَمَآ أَنفَقْتُم مِّن شَىْءٍۢ فَهُوَ يُخْلِفُهُۥ","n":"سبأ"},{"s":3,"a":92,"t":"لَن تَنَالُوا۟ ٱلْبِرَّ حَتَّىٰ تُنفِقُوا۟ مِمَّا تُحِبُّونَ","n":"آل عمران"},{"s":2,"a":271,"t":"إِن تُبْدُوا۟ ٱلصَّدَقَٰتِ فَنِعِمَّا هِىَ","n":"البقرة"},{"s":11,"a":61,"t":"إِنَّ رَبِّى قَرِيبٌۭ مُّجِيبٌۭ","n":"هود"},{"s":2,"a":186,"t":"وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ","n":"البقرة"},{"s":40,"a":60,"t":"ٱدْعُونِىٓ أَسْتَجِبْ لَكُمْ","n":"غافر"},{"s":3,"a":134,"t":"وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ","n":"آل عمران"},{"s":3,"a":159,"t":"إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ","n":"آل عمران"},{"s":2,"a":249,"t":"وَٱللَّهُ مَعَ ٱلصَّٰبِرِينَ","n":"البقرة"},{"s":2,"a":201,"t":"رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ حَسَنَةًۭ","n":"البقرة"},{"s":4,"a":113,"t":"وَعَلَّمَكَ مَا لَمْ تَكُن تَعْلَمُ","n":"النساء"},{"s":2,"a":269,"t":"يُؤْتِى ٱلْحِكْمَةَ مَن يَشَآءُ","n":"البقرة"},{"s":96,"a":1,"t":"ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ","n":"العلق"},{"s":53,"a":39,"t":"وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ","n":"النجم"},{"s":29,"a":69,"t":"وَٱلَّذِينَ جَٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا","n":"العنكبوت"},{"s":93,"a":5,"t":"وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ","n":"الضحى"},{"s":93,"a":9,"t":"فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ","n":"الضحى"},{"s":23,"a":97,"t":"وَقُل رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَٰتِ ٱلشَّيَٰطِينِ","n":"المؤمنون"},{"s":2,"a":152,"t":"فَٱذْكُرُونِىٓ أَذْكُرْكُمْ","n":"البقرة"},{"s":3,"a":173,"t":"حَسْبُنَا ٱللَّهُ وَنِعْمَ ٱلْوَكِيلُ","n":"آل عمران"},{"s":47,"a":19,"t":"فَٱعْلَمْ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا ٱللَّهُ","n":"محمد"},{"s":53,"a":42,"t":"وَأَنَّ إِلَىٰ رَبِّكَ ٱلْمُنتَهَىٰ","n":"النجم"},{"s":57,"a":4,"t":"وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ","n":"الحديد"}];
+var KEY="mw_gyn_bank_v1";
+var AYAH="أَمَّنْ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيْلِ سَاجِدًۭا وَقَآئِمًۭا يَحْذَرُ ٱلْءَاخِرَةَ وَيَرْجُوا۟ رَحْمَةَ رَبِّهِۦ ۗ قُلْ هَلْ يَسْتَوِى ٱلَّذِينَ يَعْلَمُونَ وَٱلَّذِينَ لَا يَعْلَمُونَ ۗ إِنَّمَا يَتَذَكَّرُ أُو۟لُوا۟ ٱلْأَلْبَٰبِ";
+var AYAH_REF="سورة الزمر — الآية ٩";
+var AYAH_URL="https://cdn.islamic.network/quran/audio/128/ar.minshawi/4067.mp3";
+var AYAH_URL2="https://everyayah.com/data/Minshawy_Murattal_128kbps/039009.mp3";
+var ARNUM=["٠","١","٢","٣","٤","٥","٦","٧","٨","٩"];
+var KEYS=["A","B","C","D","E"];
+function ar(n){return String(n).split("").map(function(d){return ARNUM[+d];}).join("");}
+function $(id){return document.getElementById(id);}
+function byId(id){for(var i=0;i<BANK.length;i++){if(BANK[i].id===id)return BANK[i];}return null;}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+
+var st=(function(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.ans&&s.ids)return s;}catch(e){}
+  return{ids:[],i:0,ans:{},wrong:{},lastPick:{},mode:"all",sec:0};})();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
+
+/* ---------- sound ---------- */
+var AC=null;
+function tone(freq,dur,when,vol,type){
+  try{
+    if(!AC){var C=window.AudioContext||window.webkitAudioContext;if(!C)return;AC=new C();}
+    var t=AC.currentTime+(when||0);
+    var o=AC.createOscillator(),g=AC.createGain();
+    o.type=type||"sine";o.frequency.value=freq;
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol||0.06,t+0.03);
+    g.gain.exponentialRampToValueAtTime(0.0008,t+dur);
+    o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+dur+0.05);
+  }catch(e){}
+}
+function soundOK(){tone(587,0.30,0,0.05);tone(784,0.45,0.15,0.04);}
+function soundNO(){tone(175,0.34,0,0.045,"triangle");tone(131,0.34,0.06,0.035,"triangle");}
+function buzz(ms){try{if(navigator.vibrate)navigator.vibrate(ms);}catch(e){}}
+function confetti(){
+  var cols=["#65d6c4","#e5c178","#3fa892","#fdf6e3","#4aa3d8"];
+  for(var i=0;i<12;i++){
+    var d=document.createElement("div");
+    d.className="confetti";
+    d.style.left=(8+Math.random()*84)+"%";
+    d.style.background=cols[i%cols.length];
+    d.style.animationDelay=(Math.random()*0.25)+"s";
+    d.style.transform="rotate("+(Math.random()*180)+"deg)";
+    document.body.appendChild(d);
+    setTimeout(function(el){return function(){if(el.parentNode)el.parentNode.removeChild(el);};}(d),1600);
+  }
+}
+
+/* ---------- screens ---------- */
+function show(name){
+  ["scrHome","scrQuiz","scrEssay","scrKeys","scrVerse","scrResult"].forEach(function(id){
+    $(id).className=(id==="scr"+name.charAt(0).toUpperCase()+name.slice(1))?"":"hidden";
+  });
+  $("btnBack").className=(name==="home")?"hidden":"";
+  $("cnt").className=(name==="quiz")?"cnt":"cnt hidden";
+}
+function statsAll(){
+  var ans=0,right=0;
+  for(var k in st.ans){ans++;if(st.ans[k]===1)right++;}
+  return {tot:BANK.length,ans:ans,right:right,wrong:ans-right};
+}
+function verseLine(i){
+  var v=VERSES[i%VERSES.length];
+  return '<div class="vline"><div class="vs">صدقة على روح بابا حبيبي</div><div class="vt">﴿ '+esc(v.t)+' ﴾</div><div class="vr">سورة '+esc(v.n)+' — الآية '+ar(v.a)+'</div></div>';
+}
+
+/* ---------- home ---------- */
+function renderHome(){
+  var s=statsAll();
+  var pct=s.tot?Math.round(s.ans*100/s.tot):0;
+  var resume=(st.ids.length&&st.i<st.ids.length&&s.ans>0);
+  var h='<div class="card">';
+  h+='<h1>كويز بنك النسا</h1>';
+  h+='<p class="sub">بنك الأسئلة اللي بعته (٩ صفحات) — ٢٦ اختيار من متعدد + ٧ توصيل + ٧ صح/خطأ + ٦ مقالي. كل إجابة متأكدة من الكتاب بنصه ورقم صفحته.</p>';
+  h+='<div class="stats"><div class="stat"><b>'+ar(s.tot)+'</b><span>سؤال تفاعلي</span></div><div class="stat"><b>'+ar(s.right)+'</b><span>صح</span></div><div class="stat"><b>'+ar(s.wrong)+'</b><span>غلط</span></div></div>';
+  h+='<div class="bar"><i style="width:'+pct+'%"></i></div><p class="sub" style="margin-top:4px">خلصت '+ar(s.ans)+' من '+ar(s.tot)+' سؤال</p>';
+  if(resume){h+='<button class="btn gold" data-act="resume">كمّل من حيث وقفت (سؤال '+ar(st.i+1)+' من '+ar(st.ids.length)+')</button>';}
+  h+='<button class="btn" data-act="all">ابدأ الكويز كله ('+ar(s.tot)+' سؤال)</button>';
+  h+='<div class="row"><button class="btn ghost small" data-act="essay">المقالي والتعريفات ('+ar(ESSAY.length)+')</button><button class="btn ghost small" data-act="keys">المفاتيح اللي راجعتها</button></div>';
+  h+='</div>';
+  h+='<div class="card"><h2>الأقسام</h2>';
+  SECTIONS.forEach(function(sc){
+    var qs=BANK.filter(function(q){return q.sec===sc.n;});
+    var a=0,r=0;
+    qs.forEach(function(q){if(st.ans[q.id]!==undefined){a++;if(st.ans[q.id]===1)r++;}});
+    h+='<div class="sec"><div class="num">'+ar(sc.n)+'</div><div class="txt"><b>'+sc.ar+'</b><span class="en">'+sc.en+'</span><small>'+ar(qs.length)+' سؤال · صفحة الكتاب '+sc.p+' · صح '+ar(r)+' من '+ar(a)+'</small></div><button class="go" data-sec="'+sc.n+'">ابدأ</button></div>';
+  });
+  h+='</div>';
+  h+='<div class="card"><h2>روح لسؤال برقمه</h2>';
+  h+='<div class="jump"><input id="jumpHome" type="number" min="1" max="'+BANK.length+'" inputmode="numeric" placeholder="رقم السؤال"><button data-act="jumpHome">روح</button></div>';
+  h+='<p class="hint">الترقيم من ١ لـ '+ar(BANK.length)+' على ترتيب الأقسام.</p>';
+  h+='<button class="btn ghost small" data-act="reset">مسح التقدم والبدء من جديد</button>';
+  h+='</div>';
+  $("scrHome").innerHTML=h;
+  show("home");
+}
+
+/* ---------- start ---------- */
+function startIds(ids,mode,sec){
+  if(!ids.length)return;
+  st.ids=ids;st.i=0;st.mode=mode;st.sec=sec||0;save();
+  renderQuiz();
+}
+function startAll(){startIds(BANK.map(function(q){return q.id;}),"all",0);}
+function startSec(n){startIds(BANK.filter(function(q){return q.sec===n;}).map(function(q){return q.id;}),"sec",n);}
+function startWrong(){
+  var ids=BANK.filter(function(q){return st.wrong[q.id];}).map(function(q){return q.id;});
+  if(!ids.length){alert("مفيش أسئلة غلط لحد دلوقتي.");return;}
+  startIds(ids,"wrong",0);
+}
+
+/* ---------- quiz ---------- */
+var mState=null;
+function renderQuiz(){
+  if(!st.ids.length){renderHome();return;}
+  if(st.i>=st.ids.length){renderVerse();return;}
+  var q=byId(st.ids[st.i]);
+  var sc=null;
+  SECTIONS.forEach(function(x){if(x.n===q.sec)sc=x;});
+  var answered=(q.t==="match")?(mState&&mState.done):(st.ans[q.id]!==undefined);
+  if(q.t==="match"&&(!mState||mState.qid!==q.id)){
+    var order=q.pairs.map(function(p,i){return i;});
+    for(var i=order.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var tmp=order[i];order[i]=order[j];order[j]=tmp;}
+    mState={qid:q.id,order:order,sel:null,done:{},wrongTaps:0};
+    if(st.ans[q.id]!==undefined){q.pairs.forEach(function(p,ii){mState.done[ii]=true;});}
+  }
+  var h='<div class="card">';
+  h+='<div class="qmeta"><span class="pill">'+sc.ar+'</span>';
+  h+='<span class="pill '+(q.t==="mcq"?"":(q.t==="tf"?"t":"m"))+'">'+(q.t==="mcq"?"اختيار من متعدد":(q.t==="tf"?"صح / خطأ":"توصيل"))+'</span>';
+  h+='<span class="pill">البنك: '+esc(q.bn)+'</span>';
+  h+='<span>سؤال '+ar(st.i+1)+' من '+ar(st.ids.length)+'</span></div>';
+  h+='<p class="qtext">'+esc(q.q)+'</p>';
+  if(q.t==="match"){
+    h+='<p class="hint">دوس على الوصف الأول وبعدين على نوع الإجهاض اللي يناسبه.</p>';
+    h+='<div class="matchbox"><div class="mcol" id="colL">';
+    q.pairs.forEach(function(p,idx){
+      h+='<button class="mitem'+(mState.done[idx]?" done":"")+'" data-l="'+idx+'" dir="ltr">'+esc(p[0])+'</button>';
+    });
+    h+='</div><div class="mcol" id="colR">';
+    mState.order.forEach(function(ridx){
+      var done=false;
+      for(var k in mState.done){if(+k===ridx)done=true;}
+      h+='<button class="mitem'+(done?" done":"")+'" data-r="'+ridx+'" dir="ltr">'+esc(q.pairs[ridx][2])+'</button>';
+    });
+    h+='</div></div>';
+  }else{
+    q.o.forEach(function(op,idx){
+      var cls="opt";
+      if(answered){
+        if(idx===q.a){cls+=" right";}
+        else if(st.ans[q.id]===0&&idx===st.lastPick[q.id]){cls+=" wrong";}
+        else{cls+=" dim";}
+      }
+      h+='<button class="'+cls+'" data-opt="'+idx+'" '+(answered?"disabled":"")+'><span class="k">'+KEYS[idx]+'</span><span>'+esc(op[0])+'</span></button>';
+    });
+  }
+  h+='<button class="btn ghost small" data-act="transQ">اشرح وترجم</button>';
+  h+='<div id="transPre" class="hidden"></div>';
+  h+='</div>';
+  h+='<div id="fbWrap"></div>';
+  h+='<div class="card"><div class="acts">';
+  h+='<button class="btn ghost" data-act="prev" '+(st.i===0?"disabled":"")+'>السابق</button>';
+  h+='<button class="btn" data-act="next">'+(st.i===st.ids.length-1?"خلّص الكويز":"السؤال اللي بعده")+'</button>';
+  h+='</div><div class="jump"><input id="jumpQ" type="number" min="1" max="'+st.ids.length+'" inputmode="numeric" placeholder="رقم السؤال"><button data-act="jumpQ">روح</button></div></div>';
+  $("scrQuiz").innerHTML=h;
+  $("cnt").textContent="سؤال "+ar(st.i+1)+" من "+ar(st.ids.length);
+  renderPre(q);
+  if(answered){renderFeedback(q);}
+  show("quiz");
+  window.scrollTo(0,0);
+}
+
+function renderPre(q){
+  var b=$("transPre");if(!b)return;
+  var h='<div class="qar"><b>السؤال:</b> '+esc(q.qa)+'</div>';
+  if(q.t==="match"){
+    h+='<div class="qar">'+q.pairs.map(function(p,i){return '<div style="margin:5px 0"><b>'+(i+1)+'.</b> '+esc(p[1])+'</div>';}).join("")+'</div>';
+  }else{
+    h+='<div class="qar">';
+    q.o.forEach(function(op,idx){h+='<div style="margin:5px 0"><b>'+KEYS[idx]+'</b> — '+esc(op[1])+'</div>';});
+    h+='</div>';
+  }
+  h+='<div class="qar"><b>من الكتاب (ص '+ar(q.p)+'):</b><div class="en" style="direction:ltr;text-align:left;margin-top:5px">'+esc(q.w)+'</div><div style="margin-top:5px;font-size:14px">'+esc(q.wa)+'</div></div>';
+  b.innerHTML=h;
+}
+
+function renderFeedback(q){
+  var box=$("fbWrap");if(!box)return;
+  var ok=(st.ans[q.id]===1);
+  var h='<div class="card"><div class="fb '+(ok?"ok":"no")+'">';
+  h+='<h3 class="'+(ok?"gh":"rh")+'">'+(ok?"إجابة صح":"إجابة غلط")+'</h3>';
+  if(q.t!=="match"){
+    h+='<p class="lbl">الإجابة الصح: <b>'+KEYS[q.a]+'</b></p>';
+    h+='<p class="en">'+esc(q.o[q.a][0])+'</p>';
+    h+='<p class="lbl">من الكتاب (ص '+ar(q.p)+'):</p>';
+    h+='<p class="en">'+esc(q.w)+'</p>';
+    if(!ok){
+      var lp=st.lastPick[q.id];
+      h+='<p class="lbl">اللي انت اخترته: <b>'+KEYS[lp]+'</b></p>';
+      h+='<p class="en bad">'+esc(q.o[lp][0])+'</p>';
+      if(q.n&&q.n[lp]){h+='<p class="why">'+esc(q.n[lp])+'</p>';}
+    }
+  }else{
+    h+='<p class="lbl">خلّصت التوصيل'+(ok?" من أول مرة":" وفيه "+ar(mState.wrongTaps)+" محاولة غلط")+'</p>';
+    h+='<p class="lbl">الصح كده:</p>';
+    q.pairs.forEach(function(p){h+='<p class="en"><b>'+esc(p[0])+'</b><br>'+esc(p[2])+'</p>';});
+    h+='<p class="lbl">من الكتاب (ص '+ar(q.p)+'):</p>';
+    h+='<p class="en">'+esc(q.w)+'</p>';
+  }
+  h+='<span class="pref">صفحة الكتاب '+ar(q.p)+'</span>';
+  h+=verseLine(q.v);
+  h+='</div></div>';
+  box.innerHTML=h;
+}
+
+function answerOpt(idx){
+  var q=byId(st.ids[st.i]);
+  if(st.ans[q.id]!==undefined)return;
+  st.lastPick[q.id]=idx;
+  var ok=(idx===q.a);
+  st.ans[q.id]=ok?1:0;
+  if(!ok)st.wrong[q.id]=true;
+  save();
+  if(ok){soundOK();confetti();buzz(30);}else{soundNO();buzz([35,55,35]);}
+  renderQuiz();
+}
+
+function tapLeft(idx){
+  if(mState.done[idx])return;
+  mState.sel=idx;
+  var l=document.querySelectorAll("#colL .mitem");
+  for(var i=0;i<l.length;i++){l[i].className="mitem"+(mState.done[i]?" done":"");}
+  if(l[idx])l[idx].className="mitem sel";
+}
+function tapRight(ridx){
+  var q=byId(st.ids[st.i]);
+  if(mState.sel===null){return;}
+  var li=mState.sel;
+  if(mState.done[ridx]){mState.sel=null;return;}
+  if(li===ridx){
+    mState.done[ridx]=true;mState.sel=null;
+    var allDone=true;
+    q.pairs.forEach(function(p,i){if(!mState.done[i])allDone=false;});
+    if(allDone){
+      st.ans[q.id]=(mState.wrongTaps===0)?1:0;
+      if(mState.wrongTaps>0)st.wrong[q.id]=true;
+      save();
+      if(mState.wrongTaps===0){soundOK();confetti();buzz(30);}else{soundNO();buzz(45);}
+    }else{
+      tone(784,0.12,0,0.035);
+    }
+    renderQuiz();
+  }else{
+    mState.wrongTaps++;mState.sel=null;
+    soundNO();buzz(40);
+    var rr=document.querySelectorAll("#colR .mitem");
+    for(var j=0;j<rr.length;j++){if(+rr[j].getAttribute("data-r")===ridx){rr[j].className="mitem bad";}}
+    var ll=document.querySelectorAll("#colL .mitem");
+    if(ll[li])ll[li].className="mitem bad";
+    setTimeout(function(){if(st.ids[st.i])renderQuiz();},520);
+  }
+}
+
+/* ---------- essay ---------- */
+function renderEssay(){
+  var h='<div class="card"><h1>المقالي والتعريفات</h1>';
+  h+='<p class="sub">'+ar(ESSAY.length)+' أسئلة من البنك، وكل إجابة من كلام الكتاب بالحرف مع رقم الصفحة.</p></div>';
+  ESSAY.forEach(function(e,i){
+    h+='<div class="eitem"><p class="eq">'+esc(e.q)+'</p><p class="ea">'+esc(e.qa)+'</p>';
+    h+='<span class="pref">صفحة الكتاب '+e.p+'</span>';
+    h+='<button class="btn ghost small" data-ans="'+i+'" style="margin-top:10px">شوف الإجابة من الكتاب</button>';
+    h+='<div class="ans" id="ans'+i+'">';
+    e.a.forEach(function(l,j){h+='<p>'+esc(l)+'</p><p class="ar">'+esc(e.aa[j]||"")+'</p>';});
+    h+='</div></div>';
+  });
+  h+='<div class="card"><button class="btn ghost" data-act="home">الرئيسية</button></div>';
+  $("scrEssay").innerHTML=h;
+  show("essay");
+  window.scrollTo(0,0);
+}
+
+/* ---------- keys review ---------- */
+function renderKeys(){
+  var h='<div class="card"><h1>المفاتيح اللي راجعتها</h1>';
+  h+='<p class="sub">كل سؤال في البنك اتقارن على الكتاب. دي المفاتيح اللي كانت غلط في البنك والملاحظات اللي لقيتها.</p></div>';
+  h+='<div class="card"><h2>مفاتيح كانت غلط واتصححت</h2>';
+  KEYFIX.forEach(function(k){
+    h+='<div class="keyrow"><span class="tag">اتصحح</span>';
+    h+='<b>'+esc(k.n)+'</b>';
+    h+='<span class="en">'+esc(k.q)+'</span>';
+    h+='<div class="nt">البنك: <b>'+esc(k.bank)+'</b> — الصح من الكتاب: <b>'+esc(k.book)+'</b></div>';
+    h+='<div class="nt">'+esc(k.ar)+'</div>';
+    if(k.quote){h+='<div class="en" style="direction:ltr;text-align:left;background:rgba(255,255,255,.06);border-radius:9px;padding:8px 10px;margin-top:6px;font-size:14px">'+esc(k.quote)+'</div>';}
+    h+='</div>';
+  });
+  h+='</div>';
+  h+='<div class="card"><h2>ملاحظات على البنك</h2>';
+  NOTES.forEach(function(k){
+    h+='<div class="keyrow"><span class="tag warn">خد بالك</span>';
+    h+='<b>'+esc(k.n)+'</b>';
+    h+='<span class="en">'+esc(k.q)+'</span>';
+    h+='<div class="nt"><b>'+esc(k.t)+'</b></div>';
+    h+='<div class="nt">'+esc(k.ar)+'</div>';
+    if(k.quote){h+='<div class="en" style="direction:ltr;text-align:left;background:rgba(255,255,255,.06);border-radius:9px;padding:8px 10px;margin-top:6px;font-size:14px">'+esc(k.quote)+'</div>';}
+    h+='</div>';
+  });
+  h+='</div>';
+  h+='<div class="card"><button class="btn ghost" data-act="home">الرئيسية</button></div>';
+  $("scrKeys").innerHTML=h;
+  show("keys");
+  window.scrollTo(0,0);
+}
+
+/* ---------- verse ---------- */
+var verseUnlocked=false;
+function renderVerse(){
+  var s=statsAll();
+  verseUnlocked=false;
+  var h='<div class="card verse">';
+  h+='<div class="sadaqa">صدقة على روح بابا حبيبي</div>';
+  h+='<div class="aya">'+esc(AYAH)+'</div>';
+  h+='<div class="ref">'+AYAH_REF+'</div>';
+  h+='<audio id="ayAudio" preload="none" src="'+AYAH_URL+'"></audio>';
+  h+='<button class="btn listen" id="btnListen">اسمع الآية على روح بابا محمد وائل</button>';
+  h+='<button class="btn locked" id="btnRes" disabled>شوف نتيجتك</button>';
+  h+='<div class="note" id="vNote">النتيجة هتظهر بعد ما تسمع الآية.</div>';
+  h+='</div>';
+  h+='<div class="card"><p class="sub" style="margin:0">جاوبت '+ar(s.ans)+' سؤال من '+ar(BANK.length)+'</p></div>';
+  $("scrVerse").innerHTML=h;
+  show("verse");
+  $("btnListen").addEventListener("click",playAyah);
+  $("btnRes").addEventListener("click",function(){if(verseUnlocked)renderResult();});
+  window.scrollTo(0,0);
+}
+function unlockVerse(){
+  if(verseUnlocked)return;
+  verseUnlocked=true;
+  var b=$("btnRes");if(b){b.disabled=false;b.className="btn showres";b.textContent="شوف نتيجتك";}
+  var n=$("vNote");if(n){n.textContent="تم. اضغط شوف نتيجتك.";}
+}
+function playAyah(){
+  var a=$("ayAudio");
+  var b=$("btnListen");
+  if(b){b.textContent="بتشتغل...";}
+  var done=false;
+  function finish(){if(done)return;done=true;unlockVerse();if(b){b.textContent="اسمع الآية تاني";}}
+  var watchdog=setTimeout(function(){if(!done){tts();}},9000);
+  var tried2=false;
+  function tts(){
+    try{
+      if(window.speechSynthesis){
+        var u=new SpeechSynthesisUtterance(AYAH);
+        u.lang="ar-SA";u.rate=0.85;
+        u.onend=function(){clearTimeout(watchdog);finish();};
+        u.onerror=function(){clearTimeout(watchdog);finish();};
+        speechSynthesis.cancel();speechSynthesis.speak(u);
+        setTimeout(function(){clearTimeout(watchdog);finish();},16000);
+        return;
+      }
+    }catch(e){}
+    clearTimeout(watchdog);finish();
+  }
+  if(!a){tts();return;}
+  a.onended=function(){clearTimeout(watchdog);finish();};
+  a.onerror=function(){
+    if(!tried2&&a.src.indexOf("everyayah")<0){
+      tried2=true;a.src=AYAH_URL2;a.load();
+      var p2=a.play();
+      if(p2&&p2.catch){p2.catch(function(){clearTimeout(watchdog);tts();});}
+      return;
+    }
+    clearTimeout(watchdog);tts();
+  };
+  try{
+    a.currentTime=0;
+    var p=a.play();
+    if(p&&p.catch){p.catch(function(){clearTimeout(watchdog);tts();});}
+  }catch(e){clearTimeout(watchdog);tts();}
+}
+
+/* ---------- result ---------- */
+function renderResult(){
+  var s=statsAll();
+  var pct=s.ans?Math.round(s.right*100/s.ans):0;
+  var h='<div class="card res">';
+  h+='<div class="score">'+ar(pct)+'٪</div>';
+  h+='<div class="of">'+ar(s.right)+' صح من '+ar(s.ans)+' سؤال جاوبتهم</div>';
+  h+='<div class="stats" style="margin-top:14px"><div class="stat"><b>'+ar(s.right)+'</b><span>صح</span></div><div class="stat"><b>'+ar(s.wrong)+'</b><span>غلط</span></div><div class="stat"><b>'+ar(s.ans)+'</b><span>محلول</span></div></div>';
+  h+='<p class="sub" style="margin-top:8px">'+msgFor(pct)+'</p>';
+  h+='</div>';
+  h+='<div class="card"><h2>النتيجة على كل قسم</h2>';
+  SECTIONS.forEach(function(sc){
+    var qs=BANK.filter(function(q){return q.sec===sc.n;});
+    var a=0,r=0;
+    qs.forEach(function(q){if(st.ans[q.id]!==undefined){a++;if(st.ans[q.id]===1)r++;}});
+    var p=a?Math.round(r*100/a):0;
+    h+='<div class="secbar"><div class="t"><span>'+sc.ar+'</span><span>'+ar(r)+' / '+ar(a)+'</span></div><div class="b"><i class="'+(p<60?"low":"")+'" style="width:'+p+'%"></i></div></div>';
+  });
+  h+='</div>';
+  var wrongs=BANK.filter(function(q){return st.wrong[q.id];});
+  h+='<div class="card"><h2>الغلط ('+ar(wrongs.length)+')</h2>';
+  if(!wrongs.length){
+    h+='<p class="sub">مفيش غلط. تمام.</p>';
+  }else{
+    h+='<div class="wronglist">';
+    wrongs.forEach(function(q){
+      h+='<button data-goto="'+q.id+'"><span class="wl">صفحة '+ar(q.p)+' · البنك '+esc(q.bn)+'</span><span class="en">'+esc(q.q)+'</span></button>';
+    });
+    h+='</div>';
+    h+='<button class="btn gold" data-act="wrong">راجع الغلط بس</button>';
+  }
+  h+='<div class="row"><button class="btn ghost small" data-act="essay">المقالي</button><button class="btn ghost small" data-act="keys">المفاتيح</button></div>';
+  h+='<button class="btn ghost" data-act="home">الرئيسية</button>';
+  h+='<button class="btn ghost small" data-act="reset">مسح التقدم والبدء من جديد</button>';
+  h+='</div>';
+  $("scrResult").innerHTML=h;
+  show("result");
+  window.scrollTo(0,0);
+  if(pct>=70){confetti();setTimeout(confetti,400);}
+}
+function msgFor(p){
+  if(p>=90)return "مستوى ممتاز، البنك ده معاك كويس.";
+  if(p>=75)return "كويس جدًا، باقي شوية تفاصيل صغيرة.";
+  if(p>=50)return "في نص الطريق، راجع الغلط وبعدين ارجع للأسئلة.";
+  return "راجع صفحة الكتاب الأول وبعدين راجع الغلط هنا.";
+}
+
+/* ---------- events ---------- */
+function hasAny(el){return el.getAttribute&&(el.getAttribute("data-opt")!==null||el.getAttribute("data-l")!==null||el.getAttribute("data-r")!==null||el.getAttribute("data-sec")!==null||el.getAttribute("data-goto")!==null||el.getAttribute("data-act")!==null||el.getAttribute("data-ans")!==null);}
+document.addEventListener("click",function(ev){
+  var t=ev.target;
+  if(t&&t.nodeType!==1){t=t.parentNode;}
+  var SEL="[data-opt],[data-l],[data-r],[data-sec],[data-goto],[data-act],[data-ans]";
+  if(t&&t.closest){t=t.closest(SEL);}
+  else{while(t&&t!==document&&!hasAny(t)){t=t.parentNode;}}
+  if(!t||t===document||!t.getAttribute)return;
+  if(t.disabled)return;
+  var opt=t.getAttribute("data-opt");
+  if(opt!==null&&opt!==undefined){answerOpt(+opt);return;}
+  var l=t.getAttribute("data-l");
+  if(l!==null&&l!==undefined){tapLeft(+l);return;}
+  var r=t.getAttribute("data-r");
+  if(r!==null&&r!==undefined){tapRight(+r);return;}
+  var an=t.getAttribute("data-ans");
+  if(an!==null&&an!==undefined){
+    var box=$("ans"+an);if(box){box.className=(box.className==="ans")?"ans on":"ans";}
+    return;
+  }
+  var sec=t.getAttribute("data-sec");
+  if(sec){startSec(+sec);return;}
+  var g=t.getAttribute("data-goto");
+  if(g){
+    st.ids=BANK.filter(function(q){return st.wrong[q.id];}).map(function(q){return q.id;});
+    st.mode="wrong";st.i=Math.max(0,st.ids.indexOf(g));save();renderQuiz();return;
+  }
+  var act=t.getAttribute("data-act");
+  if(!act)return;
+  if(act==="all")startAll();
+  else if(act==="resume")renderQuiz();
+  else if(act==="home")renderHome();
+  else if(act==="essay")renderEssay();
+  else if(act==="keys")renderKeys();
+  else if(act==="prev"){if(st.i>0){st.i--;save();renderQuiz();}}
+  else if(act==="next"){
+    if(st.i<st.ids.length-1){st.i++;save();renderQuiz();}
+    else{save();renderVerse();}
+  }
+  else if(act==="jumpQ"){
+    var v=parseInt(($("jumpQ")||{}).value,10);
+    if(v>=1&&v<=st.ids.length){st.i=v-1;save();renderQuiz();}
+  }
+  else if(act==="jumpHome"){
+    var v2=parseInt(($("jumpHome")||{}).value,10);
+    if(v2>=1&&v2<=BANK.length){
+      st.ids=BANK.map(function(q){return q.id;});st.mode="all";st.i=v2-1;save();renderQuiz();
+    }
+  }
+  else if(act==="wrong")startWrong();
+  else if(act==="reset"){
+    if(confirm("هتمسح كل تقدمك في الكويز. متأكد؟")){
+      st={ids:[],i:0,ans:{},wrong:{},lastPick:{},mode:"all",sec:0};
+      save();renderHome();
+    }
+  }
+  else if(act==="transQ"){
+    var tb=$("transPre");
+    if(tb){tb.className=(tb.className==="hidden")?"":"hidden";}
+  }
+});
+$("btnBack").addEventListener("click",function(){
+  if(!$("scrQuiz").className.match("hidden")){save();}
+  renderHome();
+});
+renderHome();
+
+</script>
+</body>
+</html>
