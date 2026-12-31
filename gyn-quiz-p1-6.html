@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d3b66">
+<title>كويز النسا — الصفحات ١–٦ | Mohamed Wael</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:#eef3f9;color:#12263a;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;font-size:17px;line-height:1.7}
+a{color:#125a8a}
+.top{position:sticky;top:0;z-index:30;background:#0d3b66;color:#fff;display:flex;align-items:center;gap:8px;padding:10px 12px;box-shadow:0 2px 10px rgba(13,59,102,.25)}
+.top .brand{font-weight:700;font-size:15px;letter-spacing:.3px}
+.top .brand small{display:block;font-weight:400;font-size:11px;opacity:.8;letter-spacing:0}
+.top .spacer{flex:1}
+.top button{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:7px 11px;font-size:13px;font-family:inherit}
+.top .cnt{font-size:13px;background:rgba(255,255,255,.14);border-radius:10px;padding:6px 10px;white-space:nowrap}
+main{max-width:720px;margin:0 auto;padding:14px 12px 90px}
+.card{background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 10px rgba(18,38,58,.07);margin-bottom:14px}
+h1{font-size:21px;margin:2px 0 6px}
+h2{font-size:18px;margin:0 0 10px}
+.sub{color:#5b7290;font-size:14px;margin:0 0 10px}
+.btn{display:block;width:100%;border:0;border-radius:13px;padding:14px;font-size:16px;font-family:inherit;font-weight:600;background:#125a8a;color:#fff;margin:9px 0}
+.btn.ghost{background:#e7eff7;color:#0d3b66}
+.btn.gold{background:#b8860b;color:#fff}
+.btn.small{padding:10px;font-size:14px;font-weight:600}
+.btn:active{transform:scale(.99)}
+.row{display:flex;gap:9px;flex-wrap:wrap}
+.row>.btn{flex:1;min-width:120px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.stat{background:#f5f9fd;border:1px solid #e0eaf4;border-radius:12px;padding:9px 6px;text-align:center}
+.stat b{display:block;font-size:19px;color:#0d3b66}
+.stat span{font-size:12px;color:#5b7290}
+.bar{height:9px;background:#e3ebf4;border-radius:9px;overflow:hidden;margin:6px 0 2px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#1b8a5a,#2fae74);width:0}
+.sec{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:12px;margin-bottom:9px;box-shadow:0 1px 6px rgba(18,38,58,.06)}
+.sec .num{width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#0d3b66;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.sec .txt{flex:1;min-width:0}
+.sec .txt b{display:block;font-size:15px}
+.sec .txt .en{display:block;direction:ltr;text-align:right;color:#5b7290;font-size:12px}
+.sec .txt small{display:block;color:#5b7290;font-size:12px}
+.sec .go{background:#e7eff7;color:#0d3b66;border:0;border-radius:10px;padding:9px 12px;font-size:13px;font-weight:700;font-family:inherit}
+.qmeta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:#5b7290;margin-bottom:10px}
+.pill{background:#e7eff7;color:#0d3b66;border-radius:20px;padding:3px 10px;font-size:11px;font-weight:700}
+.pill.t{background:#fdf1d6;color:#8a5b00}
+.pill.m{background:#e8f6ee;color:#14683f}
+.qtext{font-size:18px;font-weight:600;line-height:1.55;margin:0 0 4px;direction:ltr;text-align:left}
+.qar{font-size:15px;color:#41546b;margin:8px 0 0;background:#f5f9fd;border-radius:10px;padding:10px;border-right:3px solid #b9d2e8}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;direction:ltr;background:#f7fafd;border:1.5px solid #dde8f3;border-radius:12px;padding:12px;margin:9px 0;font-size:16px;font-family:inherit;color:#12263a;line-height:1.45}
+.opt .k{flex:0 0 26px;height:26px;border-radius:50%;background:#dbe7f2;color:#0d3b66;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+.opt.right{background:#e8f7ef;border-color:#2fae74}
+.opt.right .k{background:#2fae74;color:#fff}
+.opt.wrong{background:#fdeceb;border-color:#e05a4f}
+.opt.wrong .k{background:#e05a4f;color:#fff}
+.opt.dim{opacity:.6}
+.opt:disabled{opacity:1}
+.fb{border-radius:14px;padding:13px;margin-top:12px;font-size:15px}
+.fb.ok{background:#e8f7ef;border:1px solid #b7e3cb}
+.fb.no{background:#fdeceb;border:1px solid #f5c6c2}
+.fb h3{margin:0 0 6px;font-size:16px}
+.fb p{margin:5px 0}
+.fb .why{background:rgba(255,255,255,.65);border-radius:10px;padding:9px;margin-top:7px;font-size:14px}
+.trap{background:#fff8e1;border:1px dashed #e0b64a;border-radius:12px;padding:11px;margin-top:10px;font-size:14px}
+.trap b{color:#8a5b00;display:block;margin-bottom:3px}
+.trap .en{display:block;direction:ltr;text-align:left;font-size:14px}
+.pref{display:inline-block;background:#0d3b66;color:#fff;border-radius:20px;padding:4px 12px;font-size:12px;font-weight:700;margin-top:10px}
+.pref.hi{background:#b8860b}
+.acts{display:flex;gap:8px;margin-top:12px}
+.acts .btn{margin:0}
+.matchbox{display:grid;grid-template-columns:1fr 1fr;gap:8px;direction:ltr}
+.mcol{display:flex;flex-direction:column;gap:7px}
+.mitem{background:#f7fafd;border:1.5px solid #dde8f3;border-radius:11px;padding:9px 8px;font-size:14px;text-align:left;font-family:inherit;color:#12263a;line-height:1.35;min-height:46px}
+.mitem.sel{background:#fff3d6;border-color:#e0b64a}
+.mitem.done{background:#e8f7ef;border-color:#2fae74;opacity:.75}
+.mitem.bad{background:#fdeceb;border-color:#e05a4f}
+.hint{font-size:13px;color:#5b7290;margin:6px 0}
+.jump{display:flex;gap:8px;align-items:center;margin-top:10px}
+.jump input{flex:1;border:1.5px solid #dde8f3;border-radius:11px;padding:11px;font-size:16px;font-family:inherit;text-align:center;background:#f7fafd}
+.jump button{background:#0d3b66;color:#fff;border:0;border-radius:11px;padding:11px 16px;font-size:14px;font-weight:700;font-family:inherit}
+.verse{background:linear-gradient(160deg,#0d3b66,#125a8a);color:#fff;border-radius:18px;padding:20px 16px;text-align:center}
+.verse .sadaqa{font-size:13px;opacity:.85;margin-bottom:10px}
+.verse .aya{font-size:22px;line-height:2;font-family:"Traditional Arabic","Amiri",serif;margin:8px 0 10px}
+.verse .ref{font-size:13px;opacity:.8}
+.verse .btn{margin-top:16px}
+.verse .btn.listen{background:#b8860b;color:#fff}
+.verse .btn.locked{background:rgba(255,255,255,.16);color:#cfe0ef}
+.verse .btn.showres{background:#fff;color:#0d3b66}
+.verse .note{font-size:12px;opacity:.8;margin-top:8px;line-height:1.6}
+.res{text-align:center}
+.res .score{font-size:44px;font-weight:800;color:#0d3b66;line-height:1.1}
+.res .of{color:#5b7290;font-size:14px}
+.secbar{margin:10px 0}
+.secbar .t{display:flex;justify-content:space-between;font-size:13px;margin-bottom:3px}
+.secbar .b{height:8px;background:#e3ebf4;border-radius:8px;overflow:hidden}
+.secbar .b i{display:block;height:100%;background:#1b8a5a}
+.secbar .b i.low{background:#d98a2b}
+.wronglist{max-height:300px;overflow:auto;margin-top:8px}
+.wronglist button{display:block;width:100%;text-align:right;background:#f7fafd;border:1px solid #e0eaf4;border-radius:10px;padding:9px;margin-bottom:6px;font-size:13px;font-family:inherit;color:#12263a}
+footer{text-align:center;padding:14px 10px 26px;color:#5b7290;font-size:13px}
+footer b{color:#0d3b66}
+.fb h3.gh{color:#14683f}
+.fb h3.rh{color:#b03026}
+.fb .lbl{font-size:14px;color:#41546b;margin:9px 0 2px}
+.fb .en{direction:ltr;text-align:left;background:rgba(255,255,255,.85);border-radius:9px;padding:8px 10px;margin:4px 0;font-size:15px;line-height:1.45}
+.fb .en.bad{border-left:3px solid #e05a4f}
+.wronglist button .en{direction:ltr;text-align:left;display:block;margin-top:3px;color:#41546b;font-size:12px}
+.wronglist button .wl{font-size:11px;color:#0d3b66;font-weight:700}
+.confetti{position:fixed;top:-12px;width:8px;height:12px;z-index:60;pointer-events:none;border-radius:2px;animation:fall 1.15s linear forwards}
+@keyframes fall{to{transform:translateY(102vh) rotate(540deg);opacity:.2}}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<header class="top">
+  <button id="btnBack" class="hidden">← رجوع</button>
+  <div class="brand">Mohamed Wael<small>كويز النسا — الصفحات ١–٦</small></div>
+  <div class="spacer"></div>
+  <div class="cnt hidden" id="cnt"></div>
+</header>
+<main>
+  <section id="scrHome"></section>
+  <section id="scrQuiz" class="hidden"></section>
+  <section id="scrVerse" class="hidden"></section>
+  <section id="scrResult" class="hidden"></section>
+</main>
+<footer>Mohamed Wael · <b>01033567285</b></footer>
+<script>
+var SECTIONS=[{"n":1,"ar":"التعريفات والمقدمة","en":"Definitions and Introduction","p":1},{"n":2,"ar":"محور تحت المهاد – النخامية – المبيض","en":"Hypothalamo-Pituitary-Ovarian Axis","p":2},{"n":3,"ar":"دورة المبيض","en":"Ovarian Cycle","p":3},{"n":4,"ar":"الدورة الشهرية = دورة بطانة الرحم","en":"Menstrual Cycle = Endometrial Cycle","p":4},{"n":5,"ar":"أنماط الدورة الشهرية غير الطبيعية","en":"Abnormal Menstrual Pattern","p":5},{"n":6,"ar":"أسباب النزيف الرحمي غير الطبيعي","en":"Common Causes of Abnormal Uterine Bleeding","p":6}];
+var BANK=[{"id":"1-1","sec":1,"t":"mcq","p":1,"q":"Which part of the brain sends signals to the pituitary gland?","qa":"إيه الجزء اللي في المخ اللي بيبعت إشارات للغدة النخامية؟","o":[["The ovary","المبيض"],["The anterior pituitary","النخامية الأمامية"],["The hypothalamus","الغدة تحت المهاد"],["The endometrium","بطانة الرحم"]],"a":2,"w":"The hypothalamus is defined as the part of the brain that sends signals to the pituitary gland.","wa":"تحت المهاد هي الجزء اللي في المخ اللي بيبعت إشارات للنخامية، فهي أول المحور.","n":["المبيض آخر المحور، مش هو اللي بيأمر النخامية.","النخامية بتستقبل الإشارة، مش اللي بتبعتها.","","البطانة بتستجيب للهرمونات، مش بتوجه المخ."]},{"id":"1-2","sec":1,"t":"tf","p":1,"q":"The anterior pituitary gland lies under the brain.","qa":"الغدة النخامية الأمامية موجودة تحت المخ.","o":[["True","صح"],["False","خطأ"]],"a":0,"w":"The anterior pituitary is the front part of the pituitary gland, which lies under the brain.","wa":"الكتاب بيقول إن النخامية الأمامية هي الفص الأمامي من النخامية اللي تحت المخ.","n":["","التعريف في صفحة ١ بيقول إنها تحت المخ."]},{"id":"1-3","sec":1,"t":"mcq","p":1,"q":"GnRH stimulates which gland to release the gonadal hormones?","qa":"هرمون GnRH بيحفز أنهي غدة عشان تطلع هرمونات الغدد التناسلية؟","o":[["The ovary","المبيض"],["The uterus","الرحم"],["The pituitary gland","الغدة النخامية"],["The thyroid gland","الغدة الدرقية"]],"a":2,"w":"GnRH stimulates the pituitary gland to release the gonadal hormones.","wa":"GnRH أمر بيتقال للنخامية: اطلعي FSH و LH. هو مش بيشتغل على المبيض مباشرة.","n":["GnRH بيأمر النخامية، مش المبيض.","الرحم بيستجيب للهرمونات، مش بيطلعها.","","الغدة الدرقية بتأثر على الدورة بس مش هي هدف GnRH."],"tr":"GnRH sounds like it works on the gonad (the ovary), but its target is the pituitary.","tra":"الاسم نفسه بيلخبطك: GnRH معناه محفز للغدد التناسلية، بس هو بيأمر النخامية اللي بعدين تأمر المبيض."},{"id":"1-4","sec":1,"t":"mcq","p":1,"q":"Which hormone stimulates the ovarian follicles?","qa":"أنهي هرمون بيحفز الجريبات المبيضية؟","o":[["Luteinizing hormone","الهرمون المكون للجسم الأصفر"],["Human chorionic gonadotropin","هرمون الحمل المشيمي"],["Gonadotropin-releasing hormone","الهرمون المحفز لإفراز هرمونات الغدد التناسلية"],["Follicle stimulating hormone","الهرمون المنبه للجريبات"]],"a":3,"w":"FSH is the hormone that stimulates the ovarian follicles.","wa":"FSH شغله إنه يكبّر الجريبات. ده واضح من اسمه نفسه: follicle stimulating.","n":["LH بيفجر الجريب ويعمل الجسم الأصفر.","HCG هرمون الحمل وبيمسك الجسم الأصفر.","GnRH شغله على النخامية مش على الجريب.",""]},{"id":"1-5","sec":1,"t":"mcq","p":1,"q":"Which hormone forms the corpus luteum?","qa":"أنهي هرمون بيكوّن الجسم الأصفر؟","o":[["FSH","الهرمون المنبه للجريبات"],["GnRH","الهرمون المحفز من تحت المهاد"],["Estrogen","الإستروجين"],["LH","الهرمون المكون للجسم الأصفر"]],"a":3,"w":"LH is defined as the hormone that forms the corpus luteum.","wa":"LH بيفجر الجريب ويطلع البويضة، وبعد كده يحول الباقي لجسم أصفر.","n":["FSH بيكبر الجريب بس.","GnRH بيأمر النخامية.","الإستروجين بيطلع من الجريب، مش بيكوّن الجسم الأصفر.",""]},{"id":"1-6","sec":1,"t":"tf","p":1,"q":"GnRH acts directly on the ovary.","qa":"هرمون GnRH بيشتغل على المبيض مباشرة.","o":[["True","صح"],["False","خطأ"]],"a":1,"w":"GnRH acts on the pituitary, which then releases FSH and LH that reach the ovary.","wa":"GnRH مش بيأثر على المبيض مباشرة؛ هو أمر للنخامية تطلع FSH و LH، ودول اللي بينزلوا على المبيض.","n":["GnRH بيشتغل على النخامية، والمبيض بيستقبل FSH و LH.",""],"tr":"Two steps, not one: hypothalamus to pituitary, then pituitary to ovary.","tra":"خد بالك من الفرق بين الهرمون اللي بيأمر والهرمون اللي بيشتغل على العضو نفسه."},{"id":"1-7","sec":1,"t":"mcq","p":1,"q":"Fertilization is defined as:","qa":"التخصيب (الإخصاب) معناه:","o":[["The release of the ovum from the follicle","خروج البويضة من الجريب"],["The formation of the corpus luteum","تكوين الجسم الأصفر"],["The attachment of the embryo to the endometrium","انغراس الجنين في بطانة الرحم"],["The fusion of the sperm with the ovum","اندماج الحيوان المنوي بالبويضة"]],"a":3,"w":"Fertilization is the fusion of the sperm with the ovum.","wa":"التخصيب هو لحظة اندماج الحيوان المنوي بالبويضة، وده أول لحظة حمل.","n":["ده التبويض، مش التخصيب.","ده شغل LH بعد التبويض.","ده الانغراس، ومش مذكور في التعريف ده.",""]},{"id":"1-8","sec":1,"t":"mcq","p":1,"q":"What remains of the follicle after the ovum comes out?","qa":"إيه اللي بيفضل من الجريب بعد ما البويضة تخرج؟","o":[["The placenta","المشيمة"],["The endometrium","بطانة الرحم"],["The corpus luteum","الجسم الأصفر"],["The oocyte","البويضة"]],"a":2,"w":"The corpus luteum is what remains of the follicle after the ovum comes out.","wa":"الجريب الفاضي مش بيضيع؛ بيتحول لكيس أصفر صغير اسمه الجسم الأصفر.","n":["المشيمة بتتكون في الحمل جوه الرحم.","البطانة جوه الرحم مش في المبيض.","","البويضة هي اللي خرجت، مش الباقي."]},{"id":"1-9","sec":1,"t":"tf","p":1,"q":"The placenta connects the mother's blood with the fetus.","qa":"المشيمة بتوصل دم الأم بالجنين.","o":[["True","صح"],["False","خطأ"]],"a":0,"w":"The placenta is the organ that connects the mother's blood with the fetus.","wa":"المشيمة هي حلقة الوصل: بتاخد الأكسجين والغذاء من الأم وترجع الفضلات.","n":["","التعريف في صفحة ١ بيقول كده بالحرف."]},{"id":"1-10","sec":1,"t":"mcq","p":1,"q":"Which organ holds the fetus during pregnancy?","qa":"أنهي عضو بيحضن الجنين في الحمل؟","o":[["The ovary","المبيض"],["The placenta","المشيمة"],["The cervix","عنق الرحم"],["The uterus","الرحم"]],"a":3,"w":"The uterus is the muscular organ that holds the fetus.","wa":"الرحم كيس عضلي في الحوض، جداره سميك، وبطانته هي اللي بتتغير كل شهر.","n":["المبيض فيه البويضات مش الجنين.","المشيمة بتغذي الجنين، مش بتحضنه.","عنق الرحم باب، مش مكان الجنين.",""]},{"id":"1-11","sec":1,"t":"mcq","p":1,"q":"The female reproductive gland that contains the ova is the:","qa":"الغدة التناسلية الأنثوية اللي فيها البويضات هي:","o":[["Placenta","المشيمة"],["Uterus","الرحم"],["Ovary","المبيض"],["Anterior pituitary","النخامية الأمامية"]],"a":2,"w":"The ovary is the female reproductive gland that contains the ova.","wa":"المبيض فيه البويضات من birth، وكل شهر واحدة بس بتكبر وتخرج.","n":["المشيمة عضو مؤقت في الحمل.","الرحم عضو عضلي بيحضن الجنين.","","النخامية غدة في المخ بتطلع هرمونات."]},{"id":"1-12","sec":1,"t":"mcq","p":1,"q":"Pregnancy is the period from:","qa":"الحمل هو الفترة من:","o":[["Menarche to menopause","أول حيض لسن اليأس"],["Ovulation to fertilization","التبويض للتخصيب"],["Fertilization to delivery","التخصيب للولادة"],["Implantation to menstruation","الانغراس للحيض"]],"a":2,"w":"Pregnancy is the period from fertilization to delivery.","wa":"من لحظة التخصيب لحد الولادة.","n":["ده سن الخصوبة كلها.","التبويض بيحصل قبل التخصيب.","","الحيض مش نهاية الحمل."]},{"id":"1-13","sec":1,"t":"mcq","p":1,"q":"HCG keeps which structure working?","qa":"هرمون الحمل HCG بيحافظ على أنهي تركيب شغال؟","o":[["The endometrium","بطانة الرحم"],["The follicle","الجريب"],["The corpus luteum","الجسم الأصفر"],["The placenta","المشيمة"]],"a":2,"w":"HCG is the pregnancy hormone that keeps the corpus luteum working.","wa":"HCG بيطلع من الجنين نفسه، ووظيفته إنه يمنع الجسم الأصفر إنه يموت.","n":["البطانة بتستجيب للهرمونات، بس HCG مش بيشغلها.","الجريب بعد التبويض بيتحول لجسم أصفر.","","المشيمة بتتكون بعد ٣ شهور."]},{"id":"1-14","sec":1,"t":"mcq","p":1,"q":"The oocyte is:","qa":"البويضة (oocyte) هي:","o":[["The cervical mucus","مخاط عنق الرحم"],["The corpus luteum","الجسم الأصفر"],["The ovum (the egg cell)","البويضة (الخلية البيضية)"],["The embryo","الجنين"]],"a":2,"w":"Oocyte means the ovum, the egg cell.","wa":"oocyte و ovum نفس الحاجة: الخلية التناسلية الأنثوية اللي فيها نصف المادة الوراثية.","n":["المخاط بيطلع من عنق الرحم.","الجسم الأصفر بيفضل من الجريب بعد التبويض.","","الجنين ناتج التخصيب، مش البويضة."]},{"id":"1-15","sec":1,"t":"mcq","p":1,"q":"Basal body temperature is the body temperature:","qa":"درجة حرارة الجسم القاعدية هي حرارة الجسم:","o":[["After exercise","بعد المجهود"],["During menstruation","وقت الحيض"],["Before sleep","قبل النوم"],["At the time of waking up","وقت الاستيقاظ"]],"a":3,"w":"Basal body temperature is the body temperature at the time of waking up.","wa":"بتتقاس قبل ما تنزل من السرير، وبتعلى شوية بعد التبويض.","n":["المجهود بيرفع الحرارة، بس دي مش القاعدية.","مش مرتبطة بوقت الحيض.","قبل النوم مش وقتها.",""]},{"id":"1-16","sec":1,"t":"mcq","p":1,"q":"The proliferative phase of the endometrium is:","qa":"مرحلة التكاثر في بطانة الرحم هي:","o":[["The secretory phase","مرحلة الإفراز"],["The shedding phase","مرحلة التساقط"],["The resting phase","مرحلة الراحة"],["The growth (proliferation) phase","مرحلة النمو (التكاثر)"]],"a":3,"w":"The proliferative phase is the growth (proliferation) phase of the endometrium.","wa":"الإستروجين بيخلي البطانة تتخن وتنبني من جديد بعد الحيض.","n":["الإفراز ده secretory، شغل البروجستيرون.","التساقط ده الحيض نفسه.","الراحة مرحلة بعد الحيض، مش نمو.",""]},{"id":"1-17","sec":1,"t":"mcq","p":1,"q":"The secretory phase of the endometrium is produced under the effect of:","qa":"مرحلة الإفراز في بطانة الرحم بتحصل تحت تأثير:","o":[["FSH","الهرمون المنبه للجريبات"],["Estrogen","الإستروجين"],["Progesterone","البروجستيرون"],["HCG","هرمون الحمل"]],"a":2,"w":"The endometrium thickens with estrogen (proliferative) and secretes with progesterone (secretory).","wa":"الإستروجين بيعمل التكاثر، والبروجستيرون بيعمل الإفراز.","n":["FSH شغله في المبيض على الجريب.","الإستروجين بيعمل مرحلة التكاثر مش الإفراز.","","HCG بيحافظ على الجسم الأصفر بس."]},{"id":"1-18","sec":1,"t":"mcq","p":1,"q":"Which phase is the phase of the corpus luteum inside the ovary?","qa":"أنهي مرحلة هي مرحلة الجسم الأصفر جوه المبيض؟","o":[["The luteal phase","مرحلة الجسم الأصفر"],["The follicular phase","مرحلة الجريبات"],["The proliferative phase","مرحلة التكاثر"],["The menstrual phase","مرحلة الحيض"]],"a":0,"w":"The luteal phase is the phase of the corpus luteum inside the ovary.","wa":"في المبيض فيه مرحلتين: جريبات (أول الشهر) وجسم أصفر (بعد التبويض).","n":["","مرحلة الجريبات بتبقى قبل التبويض.","دي مرحلة بطانة الرحم مش المبيض.","دي مرحلة الحيض في الرحم."]},{"id":"1-19","sec":1,"t":"tf","p":1,"q":"Menses, menstruation and menstrual flow all mean the same thing.","qa":"كلمة menses و menstruation و menstrual flow كلهم بنفس المعنى.","o":[["True","صح"],["False","خطأ"]],"a":0,"w":"The three words are used for the same thing: the menstrual blood.","wa":"الكتاب بيقولهم كتلات كلمات لنفس الحاجة: دم الحيض.","n":["","التلات كلمات لنفس المعنى."]},{"id":"1-20","sec":1,"t":"mcq","p":1,"q":"Secrete means:","qa":"كلمة secrete معناها:","o":[["To absorb a substance","يمتص مادة"],["To break down a hormone in the liver","يكسر هرمون في الكبد"],["To store a hormone inside the cell","يخزن هرمون جوه الخلية"],["To release a substance from a cell or gland","يطلع مادة من الخلية أو الغدة"]],"a":3,"w":"Secrete means to release a substance from a cell or a gland.","wa":"لما نقول غدة بتفرز هرمون، يعني بتطلعه في الدم.","n":["العكس: الإفراز طلوع مش امتصاص.","ده التكسير في الكبد، زي البروجستيرون.","التخزين مش إفراز.",""]},{"id":"1-21","sec":1,"t":"tf","p":1,"q":"The embryo is the organism in the first stages of its formation.","qa":"الجنين (embryo) هو الكائن في أول مراحل تكونه.","o":[["True","صح"],["False","خطأ"]],"a":0,"w":"The embryo is defined as the organism in the first stages of its formation.","wa":"ده تعريف embryo في صفحة التعريفات.","n":["","ده نص التعريف في الكتاب."]},{"id":"1-22","sec":1,"t":"match","p":1,"q":"Match each term with its meaning.","qa":"وصّل كل مصطلح بمعناه.","pairs":[["Hypothalamus","تحت المهاد","It sends signals to the pituitary gland","بتبعت إشارات للنخامية"],["GnRH","الهرمون المحفز","It stimulates the pituitary to release the gonadal hormones","بيحفز النخامية تطلع هرمونات التناسل"],["Corpus luteum","الجسم الأصفر","What remains of the follicle after the ovum comes out","اللي بيفضل من الجريب بعد خروج البويضة"],["Placenta","المشيمة","It connects the mother's blood with the fetus","بتوصل دم الأم بالجنين"]],"w":"Each term is matched with the definition given for it on page 1.","wa":"كل مصطلح مربوط بتعريفه اللي في صفحة ١.","n":["",""]},{"id":"2-1","sec":2,"t":"mcq","p":2,"q":"The hypothalamus secretes:","qa":"الغدة تحت المهاد بتفرز:","o":[["FSH and LH","FSH و LH"],["HCG","هرمون الحمل"],["Estrogen and progesterone","الإستروجين والبروجستيرون"],["GnRH","الهرمون المحفز GnRH"]],"a":3,"w":"The hypothalamus secretes gonadotropin-releasing hormone (GnRH).","wa":"تحت المهاد بتطلع GnRH بس، وده اللي بيروح للنخامية.","n":["FSH و LH من النخامية الأمامية.","HCG من الجنين والمشيمة.","الإستروجين والبروجستيرون من المبيض.",""]},{"id":"2-2","sec":2,"t":"mcq","p":2,"q":"The anterior pituitary gland secretes:","qa":"الغدة النخامية الأمامية بتفرز:","o":[["GnRH only","GnRH بس"],["Estrogen and progesterone","الإستروجين والبروجستيرون"],["FSH and LH","FSH و LH"],["Androgens only","أندروجين بس"]],"a":2,"w":"The anterior pituitary secretes FSH and LH.","wa":"النخامية بتستقبل GnRH فترد بطلوع هرمونين: FSH و LH.","n":["GnRH من تحت المهاد.","دول من المبيض.","","الأندروجين من المبيض بكمية قليلة."]},{"id":"2-3","sec":2,"t":"mcq","p":2,"q":"The ovary secretes:","qa":"المبيض بيفرز:","o":[["Estrogen, progesterone and other steroid hormones such as androgens","إستروجين وبروجستيرون وهرمونات ستيرويدية تانية زي الأندروجين"],["Only estrogen","إستروجين بس"],["Only progesterone","بروجستيرون بس"],["Only GnRH","GnRH بس"]],"a":0,"w":"The ovary secretes estrogen, progesterone and other steroid hormones such as androgens and intermediate androgenic compounds.","wa":"المبيض مش بس إستروجين وبروجستيرون؛ كمان أندروجين ومركبات أندروجينية متوسطة.","n":["","المبيض بيطلع أكتر من الإستروجين.","البروجستيرون واحد من اللي بيطلعهم.","GnRH من تحت المهاد."]},{"id":"2-4","sec":2,"t":"mcq","p":2,"q":"E1 (estrone) is formed from:","qa":"E1 (إسترون) بيتكون من:","o":[["The growing ovarian follicles","الجريبات المبيضية النامية"],["The placenta","المشيمة"],["The corpus luteum","الجسم الأصفر"],["Subcutaneous fat that changes intermediate androgenic compounds","الدهون تحت الجلد اللي بتحول المركبات الأندروجينية المتوسطة"]],"a":3,"w":"E1 comes from subcutaneous fat that changes intermediate androgenic compounds into E1.","wa":"E1 مش بيطلع من المبيض؛ مصدره الدهون تحت الجلد، وبالذات بعد سن اليأس.","n":["ده مصدر E2.","ده مصدر E3.","الجسم الأصفر مصدر البروجستيرون.",""]},{"id":"2-5","sec":2,"t":"mcq","p":2,"q":"E2 (estradiol) is formed from:","qa":"E2 (إستراديول) بيتكون من:","o":[["The placenta","المشيمة"],["The liver","الكبد"],["The fat under the skin","الدهون تحت الجلد"],["The growing ovarian follicles (the ovary)","الجريبات المبيضية النامية (المبيض)"]],"a":3,"w":"E2 comes from the growing ovarian follicles, that is from the ovary.","wa":"E2 هو الإستروجين المهم في سن الخصوبة، وبيطلع من الجريب اللي بيكبر كل شهر.","n":["ده مصدر E3.","الكبد بيكسر البروجستيرون، مش بيعمل E2.","ده مصدر E1.",""]},{"id":"2-6","sec":2,"t":"mcq","p":2,"q":"E3 (estriol) is secreted from:","qa":"E3 (إستريول) بيفرز من:","o":[["The ovary","المبيض"],["The fat under the skin","الدهون تحت الجلد"],["The placenta","المشيمة"],["The anterior pituitary","النخامية الأمامية"]],"a":2,"w":"E3 (estriol) is secreted from the placenta.","wa":"E3 بتاع الحمل، بيطلع من المشيمة، وهو أقل الأنواع قوة.","n":["المبيض بيعمل E2 أساسًا.","الدهون تحت الجلد مصدر E1.","","النخامية بتطلع FSH و LH."]},{"id":"2-7","sec":2,"t":"tf","p":2,"q":"E3 (estriol) is secreted from the growing follicles.","qa":"E3 (إستريول) بيفرز من الجريبات النامية.","o":[["True","صح"],["False","خطأ"]],"a":1,"w":"E3 is secreted from the placenta; the growing follicles secrete E2.","wa":"E3 من المشيمة، والجريبات النامية بتطلع E2.","n":["E3 من المشيمة، والجريبات بتطلع E2.",""],"tr":"Three estrogens, three sources: fat, follicle, placenta.","tra":"ثبّت التلاتة مع بعض: E1 دهون، E2 جريبات، E3 مشيمة."},{"id":"2-8","sec":2,"t":"mcq","p":2,"q":"How many natural types of progesterone are there?","qa":"البروجستيرون ليه كام نوع طبيعي؟","o":[["One","نوع واحد"],["Two","نوعين"],["Three","تلاتة"],["Four","أربعة"]],"a":0,"w":"Naturally there is only one type of progesterone.","wa":"البروجستيرون نوع واحد بس طبيعي؛ الجسم بيكسره في الكبد وينزل مع البول.","n":["","الإستروجين هو اللي ليه ٣ أنواع مش البروجستيرون.","التلاتة دي أنواع الإستروجين.","البروجستيرون نوع واحد بس."],"tr":"Do not carry the three estrogen types over to progesterone.","tra":"خد بالك: التلات أنواع دي للإستروجين، والبروجستيرون نوع واحد."},{"id":"2-9","sec":2,"t":"mcq","p":2,"q":"Progesterone is metabolized in the ... and excreted in the ...:","qa":"البروجستيرون بيتم تكسيره في ... وبيخرج في ...:","o":[["Kidney / urine","الكلية / البول"],["Liver / stool","الكبد / البراز"],["Liver / urine","الكبد / البول"],["Spleen / blood","الطحال / الدم"]],"a":2,"w":"Progesterone is metabolized in the liver and excreted in the urine.","wa":"بيتكسر في الكبد وينزل في البول، وعشان كده بنقيسه في البول أو الدم.","n":["الكبد هو اللي بيكسره مش الكلية.","بيخرج في البول مش في البراز.","","الطحال مالوش دور هنا."]},{"id":"2-10","sec":2,"t":"mcq","p":2,"q":"The main ovarian source of progesterone is:","qa":"المصدر الرئيسي للبروجستيرون من المبيض هو:","o":[["The growing follicle","الجريب النامي"],["The ovarian capsule","كبسولة المبيض"],["The oocyte","البويضة"],["The corpus luteum","الجسم الأصفر"]],"a":3,"w":"The ovary is the source of progesterone, mainly from the corpus luteum (CL).","wa":"الجسم الأصفر هو مصدر البروجستيرون الرئيسي في النص التاني من الشهر.","n":["الجريب بيعمل إستروجين.","الكبسولة غشاء حوالين المبيض.","البويضة خلية تناسلية مش غدة.",""]},{"id":"2-11","sec":2,"t":"mcq","p":2,"q":"In pregnancy, progesterone also comes from:","qa":"في الحمل البروجستيرون كمان بييجي من:","o":[["The thyroid gland","الغدة الدرقية"],["The endometrium","بطانة الرحم"],["The anterior pituitary","النخامية الأمامية"],["The placenta","المشيمة"]],"a":3,"w":"The sources of progesterone are the ovary (mainly the CL) and the placenta.","wa":"في الحمل المشيمة بتاخد المهمة وبتطلع بروجستيرون كفاية لحماية الحمل.","n":["الدرقية بتأثر على الدورة بس مش بتطلع بروجستيرون.","البطانة بتستجيب للبروجستيرون مش بتفرزه.","النخامية بتطلع FSH و LH.",""]},{"id":"2-12","sec":2,"t":"mcq","p":2,"q":"Which estrogen is the strongest and the most important in the fertile years?","qa":"أنهي إستروجين هو الأقوى والأهم في سن الخصوبة؟","o":[["E1","إسترون"],["All are equal","كلهم زي بعض"],["E3","إستريول"],["E2","إستراديول"]],"a":3,"w":"E2 is the strongest and the most important in the fertile years, and E3 belongs to pregnancy.","wa":"E2 هو الإستروجين القوي في سن الخصوبة لأنه بيطلع من الجريب النشط.","n":["E1 بيغلب بعد سن اليأس، ومصدره الدهون.","الكتاب بيحدد E2 كالأقوى.","E3 بتاع الحمل وأقلهم قوة.",""]},{"id":"2-13","sec":2,"t":"tf","p":2,"q":"Glands such as the thyroid and the adrenal cortex can affect the reproductive cycle.","qa":"غدد تانية زي الدرقية وقشرة الكظرية بتأثر على الدورة التناسلية.","o":[["True","صح"],["False","خطأ"]],"a":0,"w":"Any other gland, like the thyroid and the adrenal, also affects the cycle.","wa":"في الشكل مكتوب thyroid / pancreas / adrenal cortex كغدد بتأثر على الهرمونات التناسلية، والدرقية مذكورة كسبب لاضطراب الدورة.","n":["","الشكل والنقاط في صفحة ٢ بيقولوا كده."]},{"id":"2-14","sec":2,"t":"mcq","p":2,"q":"On the cycle curve, ovulation occurs about day:","qa":"على منحنى الدورة، التبويض بيحصل حوالي يوم:","o":[["7","٧"],["10","١٠"],["14","١٤"],["28","٢٨"]],"a":2,"w":"On the curve, day 14 is about the day of ovulation and day 28 is the last day of the cycle.","wa":"يوم ١٤ هو يوم التبويض تقريبًا، ويوم ٢٨ آخر يوم في الدورة.","n":["اليوم ٧ لسه في نص مرحلة الجريبات.","بدري على التبويض.","","اليوم ٢٨ آخر يوم في الدورة، مش يوم التبويض."]},{"id":"2-15","sec":2,"t":"mcq","p":2,"q":"The length of the cycle shown in the curve is:","qa":"طول الدورة اللي في المنحنى هو:","o":[["21 days","٢١ يوم"],["14 days","١٤ يوم"],["35 days","٣٥ يوم"],["28 days","٢٨ يوم"]],"a":3,"w":"The curve shows a 28-day cycle with ovulation around day 14.","wa":"المنحنى بيوضح دورة ٢٨ يوم، والتبويض في نصها.","n":["٢١ أقل مدة طبيعية، بس مش طول المنحنى.","١٤ يوم التبويض مش طول الدورة.","٣٥ أكبر مدة طبيعية.",""]},{"id":"2-16","sec":2,"t":"match","p":2,"q":"Match each estrogen with its source.","qa":"وصّل كل نوع إستروجين بمصدره.","pairs":[["E1 (estrone)","إسترون","Subcutaneous fat","الدهون تحت الجلد"],["E2 (estradiol)","إستراديول","The growing ovarian follicles","الجريبات المبيضية النامية"],["E3 (estriol)","إستريول","The placenta","المشيمة"],["Corpus luteum","الجسم الأصفر","The ovarian source of progesterone","مصدر البروجستيرون من المبيض"]],"w":"E1 from the fat, E2 from the follicles, E3 from the placenta, and the CL is the ovarian source of progesterone.","wa":"E1 من الدهون، E2 من الجريبات، E3 من المشيمة، والجسم الأصفر مصدر البروجستيرون.","n":["",""]},{"id":"3-1","sec":3,"t":"mcq","p":3,"q":"Normally, the ovarian cycle is formed in response to:","qa":"في الحالة الطبيعية، دورة المبيض بتتكون استجابةً لـ:","o":[["Only estrogen","الإستروجين بس"],["HCG from the embryo","HCG من الجنين"],["Only progesterone","البروجستيرون بس"],["The central hormones FSH and LH","الهرمونات المركزية FSH و LH"]],"a":3,"w":"The ovary responds to the central hormones FSH and LH by forming the ovarian cycle.","wa":"المبيض مش بيشتغل لوحده؛ FSH و LH هما اللي بيشغلوه كل شهر.","n":["الإستروجين ناتج الدورة مش سببها.","مفيش حمل أصلاً في الدورة العادية.","البروجستيرون ناتج الجسم الأصفر.",""]},{"id":"3-2","sec":3,"t":"mcq","p":3,"q":"In which phase do the follicles grow and release estrogen under the effect of FSH?","qa":"في أنهي مرحلة الجريبات بتنمو وتفرز إستروجين تحت تأثير FSH؟","o":[["The luteal phase","مرحلة الجسم الأصفر"],["The menstrual phase","مرحلة الحيض"],["The follicular phase","مرحلة الجريبات"],["The secretory phase","مرحلة الإفراز"]],"a":2,"w":"The follicular phase is where the follicles grow and release estrogen under the effect of FSH.","wa":"FSH بيكبر الجريب، والجريب الكبير هو اللي بيطلع الإستروجين.","n":["اللوتيال بعد التبويض وبأمر LH.","الحيض مرحلة بطانة الرحم.","","الإفراز مرحلة بطانة الرحم بالبروجستيرون."]},{"id":"3-3","sec":3,"t":"mcq","p":3,"q":"Ovulation means:","qa":"التبويض معناه:","o":[["Release of the ovum","خروج البويضة"],["Growth of the follicle","نمو الجريب"],["Formation of the corpus luteum","تكوين الجسم الأصفر"],["Shedding of the endometrium","تساقط بطانة الرحم"]],"a":0,"w":"Ovulation is the phase with release of the ovum.","wa":"الجريب بيفتح والبويضة تخرج، ودي اللحظة اللي ممكن يحصل فيها حمل.","n":["","النمو ده مرحلة الجريبات قبل التبويض.","الجسم الأصفر بيتكون بعد التبويض.","التساقط ده الحيض."]},{"id":"3-4","sec":3,"t":"mcq","p":3,"q":"In the luteal phase, the dominant follicle is turned into ... and releases progesterone under the effect of LH.","qa":"في مرحلة الجسم الأصفر، الجريب المسيطر بيتحول لـ ... وبيفرز بروجستيرون تحت تأثير LH.","o":[["A new follicle","جريب جديد"],["The placenta","المشيمة"],["An atretic follicle","جريب ضامر"],["The corpus luteum","الجسم الأصفر"]],"a":3,"w":"In the luteal phase the dominant follicle is turned into the corpus luteum, which releases progesterone under the effect of LH.","wa":"الجريب الفاضي مبيضيعش؛ LH بيحوله لجسم أصفر بيطلع بروجستيرون.","n":["مفيش جريب جديد بعد التبويض في نفس الدورة.","المشيمة بتتكون بعد شهور في الحمل.","الجريب الضامر ده اللي مبيتبويضش.",""]},{"id":"3-5","sec":3,"t":"tf","p":3,"q":"The luteal phase is under the effect of FSH.","qa":"مرحلة الجسم الأصفر بتحصل تحت تأثير FSH.","o":[["True","صح"],["False","خطأ"]],"a":1,"w":"The luteal phase is under the effect of LH; FSH is responsible for the follicular phase.","wa":"FSH للجريبات، و LH للتبويض والجسم الأصفر والبروجستيرون.","n":["اللوتيال تحت تأثير LH، وFSH بتاع الجريبات.",""],"tr":"FSH first half, LH second half. Do not swap them.","tra":"القاعدة: FSH في النص الأول، و LH في النص التاني. لو عكستهم الإجابة تبقى غلط."},{"id":"3-6","sec":3,"t":"mcq","p":3,"q":"The uterus responds to the ovarian hormones by forming:","qa":"الرحم بيستجيب لهرمونات المبيض بأنه يعمل:","o":[["Ovulation","تبويض"],["Menstruation","الدورة الشهرية (الحيض)"],["Follicle growth","نمو الجريبات"],["Lactation","إدرار اللبن"]],"a":1,"w":"The uterus responds to these hormones by forming the menstruation.","wa":"نفس الهرمونات اللي بتحكم المبيض بتحكم البطانة، فتنزل دم في الآخر.","n":["التبويض في المبيض مش في الرحم.","","الجريبات في المبيض.","اللبن شغل الثدي بعد الولادة."]},{"id":"3-7","sec":3,"t":"mcq","p":3,"q":"If the released ovum is fertilized, the resulting embryo releases:","qa":"لو البويضة اللي خرجت اتخصبت، الجنين الناتج بيفرز:","o":[["FSH","FSH"],["Progesterone","بروجستيرون"],["HCG","هرمون الحمل HCG"],["GnRH","GnRH"]],"a":2,"w":"If the ovum is fertilized, the resulting embryo will release human chorionic gonadotropin (HCG).","wa":"الجنين نفسه هو اللي بيبعت الإشارة الكيميائية اللي بتحمي الحمل.","n":["FSH من النخامية.","البروجستيرون من الجسم الأصفر والمشيمة.","","GnRH من تحت المهاد."]},{"id":"3-8","sec":3,"t":"mcq","p":3,"q":"HCG prevents:","qa":"هرمون HCG بيمنع:","o":[["The loss of the corpus luteum","ضياع (تحلل) الجسم الأصفر"],["The growth of the follicle","نمو الجريب"],["The formation of the placenta","تكوين المشيمة"],["The release of the ovum","خروج البويضة"]],"a":0,"w":"HCG prevents the loss of the corpus luteum, so it becomes the corpus luteum of pregnancy.","wa":"لو الجسم الأصفر مات، الهرمونين ينزلوا والحمل يضيع؛ عشان كده HCG بيمنع تحلله.","n":["","الجريب بيكبر في أول الدورة، وHCG بيظهر بعد التخصيب.","المشيمة لازم تتكون بعد كده.","البويضة بتخرج بالتبويض مش بالحيض."]},{"id":"3-9","sec":3,"t":"mcq","p":3,"q":"The corpus luteum of pregnancy keeps releasing estrogen and progesterone for:","qa":"جسم أصفر الحمل بيفضل يطلع إستروجين وبروجستيرون لمدة:","o":[["2 weeks","أسبوعين"],["6 weeks","٦ أسابيع"],["3 months","٣ شهور"],["9 months","٩ شهور"]],"a":2,"w":"It releases estrogen and progesterone for 3 months, after this period the placenta is formed.","wa":"الجسم الأصفر بيفضل شغال ٣ شهور، لحد ما المشيمة تتكون وتاخد المهمة منه.","n":["أسبوعين مدة الجسم الأصفر لو مفيش حمل.","٦ أسابيع مش المدة اللي في الكتاب.","","٩ شهور مدة الحمل، والمشيمة بتاخد المهمة بعد ٣ شهور."],"tr":"3 months is the switch-over point from corpus luteum to placenta.","tra":"خد بالك من الرقم: ٣ شهور لحد ما المشيمة تتكون، مش ٩ شهور."},{"id":"3-10","sec":3,"t":"mcq","p":3,"q":"On the hormone curve, LH shows its big peak:","qa":"على منحنى الهرمونات، LH بيعمل قمته الكبيرة:","o":[["At the start of the cycle","في أول الدورة"],["Mid-cycle at ovulation","في نص الدورة وقت التبويض"],["At the end of the cycle","في آخر الدورة"],["All through the month","طول الشهر"]],"a":1,"w":"LH shows a big peak mid-cycle at ovulation and stays low during the rest of the month.","wa":"قمة LH في نص الدورة، وبعدها بيقل باقي الشهر.","n":["أول الدورة FSH هو اللي بيطلع.","","آخر الدورة الهرمونين واقعين.","الكتاب بيقول إنه بيفضل منخفض باقي الشهر."]},{"id":"3-11","sec":3,"t":"tf","p":3,"q":"Progesterone is low in the first half of the cycle and rises after ovulation.","qa":"البروجستيرون منخفض في نص الدورة الأول وبيرتفع بعد التبويض.","o":[["True","صح"],["False","خطأ"]],"a":0,"w":"Progesterone is low early in the month and rises after ovulation when the corpus luteum works, and it stabilizes the lining.","wa":"ده اللي في منحنى الشكل: منخفض أول الشهر وبيرتفع بعد التبويض ويثبّت البطانة.","n":["","المنحنى في صفحة ٣ بيوضح كده."]},{"id":"3-12","sec":3,"t":"mcq","p":3,"q":"In the figure, the follicles grow gradually from day 2 up to:","qa":"في الشكل، الجريبات بتكبر بالتدريج من يوم ٢ لحد:","o":[["Day 7","يوم ٧"],["Day 10","يوم ١٠"],["Day 21","يوم ٢١"],["Day 14","يوم ١٤"]],"a":3,"w":"The follicle grows from very small on day 2 up to the large ready follicle on day 14, then it opens.","wa":"من جريب صغير يوم ٢ لجريب كبير جاهز يوم ١٤، وبعدين يفتح وتخرج البويضة.","n":["لسه الجريب صغير.","لسه في النص.","اليوم ٢١ بعد التبويض.",""]},{"id":"3-13","sec":3,"t":"match","p":3,"q":"Match each phase with what happens in it.","qa":"وصّل كل مرحلة باللي بيحصل فيها.","pairs":[["Follicular phase","مرحلة الجريبات","Follicle growth with estrogen under FSH","نمو الجريب وإفراز الإستروجين بأمر FSH"],["Ovulation","التبويض","Release of the ovum","خروج البويضة"],["Luteal phase","مرحلة الجسم الأصفر","Corpus luteum with progesterone under LH","جسم أصفر وبروجستيرون بأمر LH"],["HCG","هرمون الحمل","It prevents the loss of the corpus luteum","بيمنع ضياع الجسم الأصفر"]],"w":"The ovarian cycle has three phases in this order, and HCG protects the corpus luteum if pregnancy occurs.","wa":"الدورة ٣ مراحل بالترتيب: جريبات، تبويض، جسم أصفر، وHCG بيحمي الجسم الأصفر في الحمل.","n":["",""]},{"id":"4-1","sec":4,"t":"mcq","p":4,"q":"The menstrual (endometrial) cycle is defined as:","qa":"الدورة الشهرية (دورة بطانة الرحم) تعريفها:","o":[["The growth of the ovarian follicle","نمو الجريب المبيضي"],["Cyclic changes in the endometrium resulting in menstruation","تغيرات دورية في بطانة الرحم بينتج عنها الحيض"],["The release of the ovum from the ovary","خروج البويضة من المبيض"],["The formation of the corpus luteum","تكوين الجسم الأصفر"]],"a":1,"w":"It is the cyclic changes occurring in the endometrium resulting in menstruation.","wa":"اللي بيتغير كل شهر هو بطانة الرحم، والتغيير ده هو اللي بينتج عنه نزول الدم.","n":["ده دورة المبيض.","","ده التبويض.","ده شغل LH في المبيض."]},{"id":"4-2","sec":4,"t":"mcq","p":4,"q":"The rhythm of the menstrual cycle is:","qa":"انتظام الدورة الشهرية بيكون:","o":[["Every 7 days","كل ٧ أيام"],["Every 2 weeks","كل أسبوعين"],["Regularly every 3-5 weeks","بانتظام كل ٣-٥ أسابيع"],["Every 2-3 months","كل ٢-٣ شهور"]],"a":2,"w":"The rhythm is regular every 3-5 weeks.","wa":"المدى الطبيعي من ٢١ لـ ٣٥ يوم، مش شرط ٢٨ بالظبط.","n":["ده مش دورة، ده نزيف متكرر.","أسبوعين أقصر من الطبيعي.","","ده oligomenorrhea."]},{"id":"4-3","sec":4,"t":"mcq","p":4,"q":"3-5 weeks in days equals:","qa":"٣-٥ أسابيع بكام يوم؟","o":[["21-35 days","٢١-٣٥ يوم"],["14-21 days","١٤-٢١ يوم"],["28-35 days","٢٨-٣٥ يوم"],["10-20 days","١٠-٢٠ يوم"]],"a":0,"w":"3-5 weeks equals 21-35 days, the normal length of the cycle.","wa":"٣ أسابيع = ٢١ يوم، و٥ أسابيع = ٣٥ يوم.","n":["","ده أقل من الطبيعي.","ده جزء من المدى بس.","ده أقصر من الطبيعي."]},{"id":"4-4","sec":4,"t":"mcq","p":4,"q":"Menstruation is:","qa":"الحيض هو:","o":[["The first period in a girl's life","أول دورة في حياة البنت"],["The growth of the endometrium","نمو بطانة الرحم"],["The spasm of the endometrial vessels","تشنج أوعية بطانة الرحم"],["Periodic monthly shedding of the endometrium with blood loss","تساقط بطانة الرحم دوريًا كل شهر مع فقد دم"]],"a":3,"w":"Menstruation is the periodic monthly shedding of the endometrium with blood loss.","wa":"shedding يعني البطانة بتتفكك وتنزل، وده اللي بنسميه دم الدورة.","n":["ده menarche بس، مش تعريف الحيض.","ده مرحلة التكاثر.","ده جزء من الميكانيزم مش التعريف.",""]},{"id":"4-5","sec":4,"t":"mcq","p":4,"q":"Which sequence describes the mechanism of menstruation?","qa":"أنهي ترتيب بيوصف ميكانيزم الحيض؟","o":[["Rise of estrogen and progesterone, then vessel dilation, then growth","طلوع الإستروجين والبروجستيرون ثم توسع الأوعية ثم النمو"],["Fall of estrogen and progesterone, then vasospasm and ischemia, then shedding","نقص الإستروجين والبروجستيرون ثم تشنج الأوعية والإسكيميا ثم تساقط البطانة"],["Rise of FSH, then ovulation, then bleeding","طلوع FSH ثم التبويض ثم النزيف"],["Fall of LH, then thickening of the lining, then discharge","نقص LH ثم تخانة البطانة ثم الإفرازات"]],"a":1,"w":"Decreased estrogen and progesterone from the CL cause vasospasm of the endometrial vessels and ischemia, which causes shedding.","wa":"الجسم الأصفر بيموت، فالهرمونين ينزلوا، فالشرايين تتشنج، فالبطانة تتفكك وتنزل.","n":["الهرمونين بينزلوا مش بيطلعوا.","","ده ترتيب دورة المبيض مش ميكانيزم الحيض.","البطانة بتتخن بالإستروجين مش بنقص LH."]},{"id":"4-6","sec":4,"t":"mcq","p":4,"q":"Which of these is NOT a content of the menstrual flow?","qa":"أنهي واحد من دول مش من محتويات دم الحيض؟","o":[["Endometrial debris and cells","بقايا وخلايا بطانة الرحم"],["Cervical mucous","مخاط عنق الرحم"],["Sperm cells","خلايا الحيوان المنوي"],["A degenerated ovum","بويضة متحللة"]],"a":2,"w":"The flow contains blood elements, endometrial debris and cells, a degenerated ovum, cervical mucous, vaginal epithelial cells and discharge.","wa":"البويضة اللي بتنزل مع الدم هي بويضة متحللة غير مخصبة، مفيش حيوانات منوية في دم الدورة.","n":["موجودة في الدم.","موجود في الدم.","","موجودة، بويضة متحللة غير مخصبة."]},{"id":"4-7","sec":4,"t":"mcq","p":4,"q":"The normal amount of menstrual blood is:","qa":"الكمية الطبيعية لدم الحيض:","o":[["10-20 ml","١٠-٢٠ مل"],["30-80 ml","٣٠-٨٠ مل"],["80-120 ml","٨٠-١٢٠ مل"],["150 ml","١٥٠ مل"]],"a":1,"w":"The normal amount is 30-80 ml.","wa":"أقل من ٢٠ مل يبقى hypomenorrhea، وأكتر من ٨٠ مل يبقى menorrhagia.","n":["ده hypomenorrhea.","","أكتر من ٨٠ يبقى menorrhagia.","ده نزيف غزير جدًا."]},{"id":"4-8","sec":4,"t":"mcq","p":4,"q":"How much of the menstrual amount comes down in the first two days?","qa":"قد إيه من كمية الدم بتنزل في أول يومين؟","o":[["80%","٨٠٪"],["50%","٥٠٪"],["30%","٣٠٪"],["20%","٢٠٪"]],"a":0,"w":"80% of the amount occurs in the first two days.","wa":"أكتر الدم في أول يومين وبعدين يقل.","n":["","الكتاب بيقول ٨٠٪ مش النص.","أقل من الحقيقة.","قليل جدًا."]},{"id":"4-9","sec":4,"t":"mcq","p":4,"q":"The normal duration of bleeding is:","qa":"المدة الطبيعية للنزيف:","o":[["1-2 days","يوم-يومين"],["2-7 days","٢-٧ أيام"],["7-10 days","٧-١٠ أيام"],["10-14 days","١٠-١٤ يوم"]],"a":1,"w":"The duration of bleeding is 2-7 days.","wa":"أكتر من ٧ أيام يبقى prolonged.","n":["أقصر من الطبيعي.","","أكتر من ٧ أيام يبقى prolonged.","ده نزيف طويل."]},{"id":"4-10","sec":4,"t":"mcq","p":4,"q":"The normal colour and odour of the menstrual blood are:","qa":"اللون والرائحة الطبيعية لدم الحيض:","o":[["Bright red with no odour","أحمر فاتح من غير رائحة"],["Bricky red with an offensive odour","أحمر طوبي برائحة كريهة"],["Dark brown with a sweet odour","بني غامق برائحة حلوة"],["Pink with a fishy odour","وردي برائحة سمك"]],"a":1,"w":"The normal colour and odour is bricky red in colour with an offensive odour.","wa":"اللون الأحمر الطوبي والرائحة الكريهة طبيعيين في دم الدورة، مش علامة مرض.","n":["مش اللون اللي في الكتاب.","","","الرائحة الكريهة مذكورة كحاجة طبيعية، مش مرضية."],"tr":"An offensive smell sounds abnormal but the book counts it as normal here.","tra":"الرائحة الكريهة بتبان علامة مرض، بس الكتاب بيعتبرها طبيعية في دم الدورة. متختارهاش كعلامة مرض."},{"id":"4-11","sec":4,"t":"mcq","p":4,"q":"The phases of the menstrual cycle are:","qa":"مراحل الدورة الشهرية هي:","o":[["Follicular, ovulation, luteal","جريبات، تبويض، جسم أصفر"],["Menstruation, ovulation, secretion","حيض، تبويض، إفراز"],["Proliferative, secretory, resting","تكاثر، إفراز، راحة"],["Menstruation, resting, proliferative, secretory","حيض، راحة، تكاثر، إفراز"]],"a":3,"w":"The phases are the menstruation phase, the resting phase, the proliferative phase and the secretory phase.","wa":"أربع مراحل بالترتيب: حيض، راحة قصيرة، نمو بالإستروجين، إفراز بالبروجستيرون.","n":["دي مراحل دورة المبيض.","التبويض مش مرحلة في بطانة الرحم.","ناقصة مرحلة الحيض.",""]},{"id":"4-12","sec":4,"t":"mcq","p":4,"q":"Menarche is:","qa":"المينارك (menarche) هي:","o":[["The first spontaneous menstruation","أول حيض تلقائي (طبيعي)"],["The last menstruation","آخر حيض"],["A painful menstruation","حيض مؤلم"],["A missed period","دورة غايبة"]],"a":0,"w":"Menarche is the first spontaneous menstruation.","wa":"أول دورة في حياة البنت اسمها menarche.","n":["","ده menopause.","ده dysmenorrhea، ومش في الصفحة دي.","ده amenorrhea."]},{"id":"4-13","sec":4,"t":"mcq","p":4,"q":"The mean age of menarche is:","qa":"متوسط سن أول حيض:","o":[["10 years","١٠ سنين"],["12.5 years","١٢.٥ سنة"],["14 years","١٤ سنة"],["15 years","١٥ سنة"]],"a":1,"w":"The mean age is 12.5 years, with a range of 11-15 years.","wa":"المتوسط ١٢.٥ سنة، والمدى من ١١ لـ ١٥.","n":["أقل من المدى.","","١٤ جوه المدى بس مش المتوسط.","١٥ آخر المدى."]},{"id":"4-14","sec":4,"t":"mcq","p":4,"q":"The range of the age of menarche is:","qa":"مدى سن أول حيض:","o":[["9-11 years","٩-١١ سنة"],["10-14 years","١٠-١٤ سنة"],["11-15 years","١١-١٥ سنة"],["13-18 years","١٣-١٨ سنة"]],"a":2,"w":"The range is 11-15 years.","wa":"من ١١ لـ ١٥ سنة، والمتوسط ١٢.٥.","n":["أقل من المدى.","قريب بس مش اللي في الكتاب.","","أكبر من المدى."]},{"id":"4-15","sec":4,"t":"mcq","p":4,"q":"The inter-menstrual period is calculated from:","qa":"الفترة بين الحيضتين بتتحسب من:","o":[["The last day of menstruation until the first day of the next cycle","آخر يوم في الحيض لأول يوم في الدورة اللي بعدها"],["The first day of menstruation until the last day","أول يوم في الحيض لآخره"],["The day of ovulation only","يوم التبويض بس"],["The first day of one cycle to the first day of the next","أول يوم في الدورة لأول يوم في اللي بعدها"]],"a":0,"w":"It is the period from the last day of menstruation until the first day of the next cycle.","wa":"هي الأيام النضيفة بين نهاية الحيض وبداية الحيض الجديد.","n":["","ده الحيض نفسه مش الفترة بين الحيضتين.","التبويض يوم واحد جوه الفترة.","ده طول الدورة نفسه مش الفترة بين الحيضتين."]},{"id":"4-16","sec":4,"t":"tf","p":4,"q":"Pain, spotting or discharge may occur during the inter-menstrual period.","qa":"ممكن يحصل ألم أو نقط دم أو إفرازات في الفترة بين الحيضتين.","o":[["True","صح"],["False","خطأ"]],"a":0,"w":"There may be pain, spotting and/or discharge in the inter-menstrual period.","wa":"الكتاب بيقول ممكن يكون فيها ألم أو نقط أو إفرازات، وده ممكن يكون طبيعي.","n":["","الكتاب ذكرها كحاجة ممكن تحصل."]},{"id":"4-17","sec":4,"t":"tf","p":4,"q":"The menstrual cycle is the change that happens in the ovary, not in the endometrium.","qa":"الدورة الشهرية هي التغير اللي بيحصل في المبيض، مش في بطانة الرحم.","o":[["True","صح"],["False","خطأ"]],"a":1,"w":"The menstrual cycle is the cyclic change in the endometrium; the ovary has its own separate cycle.","wa":"الدورة الشهرية = دورة بطانة الرحم، والمبيض عنده دورة تانية اسمها دورة المبيض.","n":["الدورة الشهرية هي تغيرات بطانة الرحم، والمبيض عنده دورة تانية.",""],"tr":"Two cycles, two names: ovarian cycle in the ovary, menstrual cycle in the endometrium.","tra":"فيه دورتين: دورة المبيض في المبيض، والدورة الشهرية في بطانة الرحم. متخلطهمش."},{"id":"4-18","sec":4,"t":"match","p":4,"q":"Match each item with its normal value.","qa":"وصّل كل بند بقيمته الطبيعية.","pairs":[["Rhythm","الانتظام","Every 3-5 weeks","كل ٣-٥ أسابيع"],["Normal amount","الكمية الطبيعية","30-80 ml","٣٠-٨٠ مل"],["Duration of bleeding","مدة النزيف","2-7 days","٢-٧ أيام"],["Mean age of menarche","متوسط سن أول حيض","12.5 years","١٢.٥ سنة"]],"w":"These are the normal values given on page 4.","wa":"دي الأرقام الطبيعية اللي في صفحة ٤: ٣-٥ أسابيع، ٣٠-٨٠ مل، ٢-٧ أيام، ١٢.٥ سنة.","n":["",""]},{"id":"5-1","sec":5,"t":"mcq","p":5,"q":"Menorrhagia (hypermenorrhea) means:","qa":"غزارة الطمث (menorrhagia) معناها:","o":[["Scanty regular menstruation","حيض منتظم لكن قليل الكمية"],["Irregular bleeding between periods","نزيف غير منتظم بين الدورات"],["Regular heavy and/or prolonged menstruation (more than 7 days and/or 80 cc)","حيض منتظم لكن غزير و/أو طويل (أكتر من ٧ أيام و/أو ٨٠ مل)"],["Frequent menstruation every 21 days","حيض متكرر كل ٢١ يوم"]],"a":2,"w":"Menorrhagia is regular heavy and/or prolonged menstruation, more than 7 days and/or 80 cc.","wa":"المهم كلمة Regular: الدورة جاية في معادها، بس الدم كتير أو بيفضل أيام طويلة.","n":["ده hypomenorrhea.","ده metrorrhagia.","","ده polymenorrhoea."],"tr":"Heavy bleeding alone is not menorrhagia. Regularity is part of the definition.","tra":"الفخ هنا: نزيف غزير لوحده مش menorrhagia. لازم يكون منتظم. لو غزير وغير منتظم يبقى menometrorrhagia."},{"id":"5-2","sec":5,"t":"mcq","p":5,"q":"Hypomenorrhea is:","qa":"قلة الطمث (hypomenorrhea) هي:","o":[["Scanty regular menstruation (less than 20 ml)","حيض منتظم لكن قليل الكمية (أقل من ٢٠ مل)"],["Heavy regular menstruation","حيض منتظم غزير"],["Irregular bleeding","نزيف غير منتظم"],["Absent menstruation","غياب الحيض"]],"a":0,"w":"Hypomenorrhea is scanty regular menstruation, less than 20 ml.","wa":"منتظمة بس الدم شحيح جدًا، أقل من ٢٠ مل.","n":["","ده menorrhagia.","ده metrorrhagia.","ده amenorrhea."]},{"id":"5-3","sec":5,"t":"mcq","p":5,"q":"Metrorrhagia is:","qa":"النزيف الرحمي البيني (metrorrhagia) هو:","o":[["Heavy regular bleeding","نزيف غزير منتظم"],["Prolonged bleeding at irregular intervals","نزيف طويل على فترات غير منتظمة"],["Bleeding after contact","نزيف بعد التلامس"],["Irregular uterine bleeding not related to menstruation","نزيف رحمي غير منتظم وليس له علاقة بالحيض"]],"a":3,"w":"Metrorrhagia is irregular uterine bleeding not related to menstruation.","wa":"نزيف في أي وقت من الشهر، مش في ميعاد الدورة، وغير منتظم.","n":["ده menorrhagia.","ده menometrorrhagia.","ده contact bleeding.",""]},{"id":"5-4","sec":5,"t":"mcq","p":5,"q":"Menometrorrhagia is:","qa":"غزارة الطمث البيني (menometrorrhagia) هي:","o":[["Regular heavy bleeding","نزيف غزير منتظم"],["Prolonged and/or heavy bleeding at irregular intervals","نزيف طويل و/أو غزير على فترات غير منتظمة"],["Light bleeding every 21 days","نزيف خفيف كل ٢١ يوم"],["Bleeding one year after menopause","نزيف بعد سنة من انقطاع الطمث"]],"a":1,"w":"Menometrorrhagia is prolonged and/or heavy bleeding occurring at irregular intervals.","wa":"خليط بين الاتنين: غزير وطويل زي menorrhagia + غير منتظم زي metrorrhagia.","n":["المنتظم ده menorrhagia.","","ده hypomenorrhea.","ده postmenopausal bleeding."]},{"id":"5-5","sec":5,"t":"mcq","p":5,"q":"Polymenorrhoea means frequent and regular menstruation recurring every:","qa":"تكرر الطمث (polymenorrhoea) معناه حيض متكرر ومنتظم كل:","o":[["More than 35 days","أكتر من ٣٥ يوم"],["Less than 21 days","أقل من ٢١ يوم"],["6 weeks to 6 months","٦ أسابيع لـ ٦ شهور"],["3 cycles","٣ دورات"]],"a":1,"w":"Polymenorrhoea is frequent and regular menstruation recurring every less than 21 days.","wa":"الدورة جاية بدري كل مرة، أقرب من ٢١ يوم، بس منتظمة.","n":["ده تباعد مش تكرار.","","ده oligomenorrhea.","ده amenorrhea."]},{"id":"5-6","sec":5,"t":"mcq","p":5,"q":"Oligomenorrhea means cycles every:","qa":"قلة تكرر الطمث (oligomenorrhea) معناها دورات كل:","o":[["Less than 21 days","أقل من ٢١ يوم"],["21-35 days","٢١-٣٥ يوم"],["6 weeks to 6 months","٦ أسابيع لـ ٦ شهور"],["3-5 weeks","٣-٥ أسابيع"]],"a":2,"w":"Oligomenorrhea is infrequent cycles every 6 weeks to 6 months, that is 1 or 2 cycles in 90 days.","wa":"الدورة بتيجي متأخرة كتير: كل ٦ أسابيع لحد ٦ شهور.","n":["ده polymenorrhoea.","ده الطبيعي.","","ده الطبيعي برضه."]},{"id":"5-7","sec":5,"t":"mcq","p":5,"q":"Polymenorrhagia is:","qa":"تكرر وغزارة الطمث (polymenorrhagia) هي:","o":[["Frequent, heavy and/or prolonged menstruation","حيض متكرر وغزير و/أو طويل المدة"],["Scanty regular menstruation","حيض منتظم قليل الكمية"],["Bleeding after intercourse","نزيف بعد الجماع"],["Absent menstruation for 6 months","غياب الحيض ٦ شهور"]],"a":0,"w":"Polymenorrhagia is frequent heavy and/or prolonged menstruation.","wa":"تلات عيوب مع بعض: جاية بدري + غزير + طويل.","n":["","ده hypomenorrhea.","ده contact bleeding.","ده amenorrhea."]},{"id":"5-8","sec":5,"t":"mcq","p":5,"q":"Inter-menstrual bleeding may be:","qa":"النزيف بين الحيضتين ممكن يكون:","o":[["Ovulation spotting or breakthrough bleeding","نقط تبويض أو نزيف اختراقي"],["Menorrhagia or hypomenorrhea","غزارة أو قلة طمث"],["Contact bleeding or postmenopausal bleeding","نزيف تلامس أو نزيف بعد سن اليأس"],["Amenorrhea or oligomenorrhea","انقطاع طمث أو قلة تكراره"]],"a":0,"w":"Inter-menstrual bleeding may be ovulation spotting or breakthrough bleeding.","wa":"نزيف بين دورتين، وليه نوعين: نقط وقت التبويض، أو نزيف اختراقي.","n":["","دول عيوب في الكمية والانتظام مش نزيف بين دورتين.","دول أنماط تانية خالص.","دول قلة أو غياب الحيض."]},{"id":"5-9","sec":5,"t":"mcq","p":5,"q":"Breakthrough bleeding is:","qa":"النزيف الاختراقي (breakthrough bleeding) هو:","o":[["Bleeding at the time of ovulation","نزيف وقت التبويض"],["Irregular bleeding in between normal periods","نزيف غير منتظم بين دورات طبيعية"],["Bleeding after a vaginal examination","نزيف بعد الفحص المهبلي"],["Bleeding after menopause","نزيف بعد سن اليأس"]],"a":1,"w":"Breakthrough bleeding is irregular bleeding in between normal periods.","wa":"نزيف في النص بين دورتين عاديتين، وغالبًا مرتبط بالهرمونات أو باللولب.","n":["ده ovulation spotting.","","ده contact bleeding.","ده postmenopausal bleeding."]},{"id":"5-10","sec":5,"t":"mcq","p":5,"q":"Contact bleeding happens after:","qa":"نزيف التلامس بيحصل بعد:","o":[["Ovulation","التبويض"],["Menopause","سن اليأس"],["Tissue contact such as PV examination, self-cleaning by fingers, intercourse or minor trauma","تلامس مع الأنسجة زي الفحص المهبلي أو التنظيف بالأصابع أو الجماع أو إصابة بسيطة"],["Hormonal treatment","العلاج الهرموني"]],"a":2,"w":"Contact bleeding is irregular bleeding following tissue contact such as PV examination, self-cleaning by fingers, intercourse or minor trauma.","wa":"الدم بينزل بعد لمس أو احتكاك مباشر، وده علامة مهمة لازم تتفحص.","n":["التبويض بيعمل نقط بس مش نزيف تلامس.","بعد سن اليأس نمط تاني.","","ده iatrogenic."]},{"id":"5-11","sec":5,"t":"mcq","p":5,"q":"Postmenopausal bleeding is any vaginal bleeding following menopause by:","qa":"نزيف ما بعد سن اليأس هو أي نزيف مهبلي بعد انقطاع الطمث بـ:","o":[["1 year","سنة"],["1 month","شهر"],["3 months","٣ شهور"],["5 years","٥ سنين"]],"a":0,"w":"Postmenopausal bleeding is any vaginal bleeding following menopause by 1 year.","wa":"ست وقف عندها الحيض سنة كاملة وبعدين نزل دم، وده لازم يتفحص فورًا.","n":["","الشهر مش كفاية لتعريفها.","٣ شهور مش التعريف.","٥ سنين متأخر جدًا على التعريف."]},{"id":"5-12","sec":5,"t":"mcq","p":5,"q":"Amenorrhea is no menses for:","qa":"انقطاع الطمث (amenorrhea) معناه مفيش حيض لمدة:","o":[["1 cycle","دورة واحدة"],["3 successive regular cycles or 6 months","٣ دورات منتظمة متتالية أو ٦ شهور"],["2 weeks","أسبوعين"],["10 days","١٠ أيام"]],"a":1,"w":"Amenorrhea is no menses for 3 successive regular cycles or for 6 months.","wa":"يا ٣ دورات ورا بعض غابت، يا ٦ شهور عدوا.","n":["دورة واحدة مش amenorrhea.","","ده تأخير بسيط.","ده تأخير بسيط."]},{"id":"5-13","sec":5,"t":"tf","p":5,"q":"A woman whose cycles come regularly every 19 days has oligomenorrhea.","qa":"ست دورتها منتظمة كل ١٩ يوم عندها oligomenorrhea.","o":[["True","صح"],["False","خطأ"]],"a":1,"w":"Cycles every less than 21 days are polymenorrhoea, not oligomenorrhea.","wa":"كل أقل من ٢١ يوم يبقى polymenorrhoea. الـ oligomenorrhea هو التباعد: ٦ أسابيع لـ ٦ شهور.","n":["كل أقل من ٢١ يوم يبقى polymenorrhoea مش oligomenorrhea.",""],"tr":"Two opposite names that sound alike: poly = frequent, oligo = infrequent.","tra":"الاسمان بيتلخبطوا: poly معناها متكرر (أقل من ٢١ يوم)، oligo معناها متباعد (٦ أسابيع لـ ٦ شهور)."},{"id":"5-14","sec":5,"t":"tf","p":5,"q":"A regular cycle with 60 ml of blood loss is called menorrhagia.","qa":"دورة منتظمة بكمية دم ٦٠ مل تسمى menorrhagia.","o":[["True","صح"],["False","خطأ"]],"a":1,"w":"Menorrhagia means more than 80 cc, so 60 ml is still within the normal 30-80 ml.","wa":"٦٠ مل جوه المدى الطبيعي ٣٠-٨٠، والغزارة أكتر من ٨٠ مل أو أكتر من ٧ أيام.","n":["٦٠ مل جوه المدى الطبيعي، والغزارة أكتر من ٨٠ مل.",""],"tr":"Check the number before the name: 80 is the cut-off, not 50 or 60.","tra":"الرقم الفاصل ٨٠ مل. أي كمية أقل منه تبقى طبيعية حتى لو بانتلك كتير."},{"id":"5-15","sec":5,"t":"mcq","p":5,"q":"Which pattern is described on the page as the most important one in the list?","qa":"أنهي نمط في الصفحة موصوف إنه أهم واحد في القائمة؟","o":[["Hypomenorrhea","قلة الطمث"],["Contact bleeding","نزيف التلامس"],["Postmenopausal bleeding","نزيف ما بعد سن اليأس"],["Oligomenorrhea","قلة تكرر الطمث"]],"a":2,"w":"The page says postmenopausal bleeding is the most important one in the list.","wa":"أي نزيف بعد سنة من انقطاع الطمث أهم واحد في القائمة لأنه لازم يتفحص لاستبعاد الأورام.","n":["دي كمية قليلة بس.","مهمة وبتتفحص، بس الكتاب وصف التالية كأهم واحدة.","","دي مجرد تباعد في الدورات."]},{"id":"5-16","sec":5,"t":"mcq","p":5,"q":"Contact bleeding is a sign that deserves examination of the:","qa":"نزيف التلامس علامة تستاهل فحص:","o":[["Cervix","عنق الرحم"],["Ovary","المبيض"],["Thyroid","الغدة الدرقية"],["Pituitary","النخامية"]],"a":0,"w":"Contact bleeding deserves examination of the cervix.","wa":"ممكن يكون بسبب قرحة في عنق الرحم، فعشان كده لازم يتفحص.","n":["","المبيض مش مكان التلامس.","الدرقية غدة في الرقبة.","النخامية في المخ."]},{"id":"5-17","sec":5,"t":"mcq","p":5,"q":"How many abnormal menstrual patterns are listed on the page?","qa":"كام نمط دورة غير طبيعي مذكور في الصفحة؟","o":[["6","٦"],["8","٨"],["10","١٠"],["11","١١"]],"a":3,"w":"The page lists 11 abnormal menstrual patterns.","wa":"الصفحة فيها ١١ نمط مرقمين من ١ لـ ١١.","n":["أقل من العدد.","أقل من العدد.","قريب، بس فيه نمط زيادة.",""]},{"id":"5-18","sec":5,"t":"match","p":5,"q":"Match each pattern with its meaning.","qa":"وصّل كل نمط بمعناه.","pairs":[["Menorrhagia","غزارة الطمث","Heavy or long but regular","غزير أو طويل لكن منتظم"],["Metrorrhagia","نزيف بين الدورات","Irregular bleeding outside the period time","نزيف غير منتظم مش في ميعاد الدورة"],["Polymenorrhoea","تكرر الطمث","Every less than 21 days and regular","كل أقل من ٢١ يوم وهو منتظم"],["Amenorrhea","انقطاع الطمث","No periods for 3 cycles or 6 months","مفيش حيض ٣ دورات أو ٦ شهور"]],"w":"Each pattern is matched with the definition given on page 5.","wa":"كل نمط مربوط بتعريفه في صفحة ٥.","n":["",""]},{"id":"6-1","sec":6,"t":"mcq","p":6,"q":"Which of these is a cause of perimenopausal menorrhagia?","qa":"أنهي واحد من دول سبب لغزارة الطمث حول سن اليأس؟","o":[["Anovulation","عدم التبويض"],["Coagulopathy","اضطراب تخثر الدم"],["Atrophic changes","التغيرات الضمورية"],["HRT","العلاج التعويضي بالهرمونات"]],"a":1,"w":"The causes of perimenopausal menorrhagia are uterine fibroid, adenomyosis, endometrial hyperplasia and coagulopathy.","wa":"قايمة الغزارة قبل سن اليأس: ورم ليفي، غدان عضلي، فرط تنسج، واضطراب تخثر.","n":["ده سبب للنزيف غير المنتظم.","","ده بعد سن اليأس.","ده بعد سن اليأس."]},{"id":"6-2","sec":6,"t":"mcq","p":6,"q":"Which of these is a cause of perimenopausal metrorrhagia?","qa":"أنهي واحد من دول سبب للنزيف البيني حول سن اليأس؟","o":[["Uterine fibroid","الورم الليفي الرحمي"],["Coagulopathy","اضطراب تخثر الدم"],["Atrophic vaginitis","ضمور المهبل"],["Anovulation","عدم التبويض"]],"a":3,"w":"The causes of perimenopausal metrorrhagia are fibroid polyp, anovulation, malignancy, endometrial hyperplasia and iatrogenic.","wa":"قايمة النزيف غير المنتظم: لحمية/فيبرويد، عدم تبويض، ورم خبيث، فرط تنسج، وأسباب علاجية.","n":["الفيبرويد سبب للغزارة.","ده سبب للغزارة.","ده بعد سن اليأس.",""]},{"id":"6-3","sec":6,"t":"mcq","p":6,"q":"Which of these is a cause of postmenopausal bleeding?","qa":"أنهي واحد من دول سبب للنزيف بعد سن اليأس؟","o":[["Atrophic changes (atrophic vaginitis and endometritis)","تغيرات ضمورية (ضمور المهبل والتهاب بطانة الرحم الضموري)"],["Anovulation","عدم التبويض"],["Coagulopathy","اضطراب تخثر الدم"],["Polymenorrhoea","تكرر الطمث"]],"a":0,"w":"Postmenopausal bleeding causes are atrophic changes, polyp, endometrial hyperplasia, malignancy and iatrogenic (HRT).","wa":"بعد سن اليأس الإستروجين بيقل فالأنسجة تبقى رقيقة وهشة وتنزل نقط دم بسهولة.","n":["","بعد سن اليأس مفيش تبويض أصلاً.","ده في قايمة الغزارة قبل اليأس.","ده نمط دورة مش سبب."]},{"id":"6-4","sec":6,"t":"mcq","p":6,"q":"Adenomyosis means:","qa":"الغدان العضلي (adenomyosis) معناه:","o":[["A polyp inside the cervix","لحمية جوه عنق الرحم"],["A benign tumour in the uterine muscle","ورم حميد في عضلة الرحم"],["Endometrium growing inside the uterine muscle","بطانة الرحم داخلة جوه عضلة الرحم"],["An over-thick endometrium","بطانة رحم سميكة زيادة"]],"a":2,"w":"Adenomyosis means the endometrium has grown into the muscle.","wa":"الغدد والبطانة بتتغلغل في العضلة، فالرحم يبقى كبير ومؤلم والدم يزيد.","n":["اللحمية حاجة تانية خالص.","الفيبرويد هو الورم الليفي الحميد.","","ده endometrial hyperplasia."]},{"id":"6-5","sec":6,"t":"mcq","p":6,"q":"Endometrial hyperplasia causes bleeding because:","qa":"فرط تنسج بطانة الرحم بيسبب نزيف لأنه:","o":[["The clotting factors are deficient","عوامل التجلط ناقصة"],["The endometrium is over-thick","بطانة الرحم سميكة زيادة"],["The cervix is eroded","عنق الرحم متقرح"],["The ovary stops working","المبيض وقف عن الشغل"]],"a":1,"w":"Endometrial hyperplasia means an over-thick endometrium, which causes heavy or irregular bleeding.","wa":"البطانة بتتخن أكتر من اللازم بسبب إستروجين من غير بروجستيرون.","n":["ده coagulopathy.","","ده contact bleeding.","ده سن اليأس مش hyperplasia."]},{"id":"6-6","sec":6,"t":"mcq","p":6,"q":"Coagulopathy causes abnormal bleeding because of:","qa":"اضطراب التخثر بيسبب نزيف غير طبيعي بسبب:","o":[["A polyp in the cavity","لحمية جوه تجويف الرحم"],["A hormonal imbalance","خلل هرموني"],["An infection of the cervix","التهاب في عنق الرحم"],["A defect in blood clotting","خلل في تجلط الدم"]],"a":3,"w":"Coagulopathy is a defect in blood clotting, so the bleeding becomes heavy and prolonged.","wa":"لو الدم مش بيتجلط كويس، النزيف يبقى غزير وطويل.","n":["اللحمية حاجة تركيبية.","الهرمونات في بند تاني.","الالتهاب مش بند في الصفحة دي.",""]},{"id":"6-7","sec":6,"t":"mcq","p":6,"q":"In the FIGO PALM-COEIN classification, the letter P stands for:","qa":"في تصنيف FIGO (PALM-COEIN)، حرف P معناه:","o":[["Polyp","لحمية"],["Progesterone","بروجستيرون"],["Placenta","مشيمة"],["Postmenopausal","بعد سن اليأس"]],"a":0,"w":"P in PALM stands for polyp.","wa":"PALM: P لحمية، A غدان عضلي، L ورم ليفي، M ورم خبيث وفرط تنسج.","n":["","البروجستيرون مش حرف في التصنيف.","المشيمة مش من الأسباب دي.","ده وصف لنزيف مش سبب."]},{"id":"6-8","sec":6,"t":"mcq","p":6,"q":"In PALM-COEIN, which letter stands for adenomyosis?","qa":"في PALM-COEIN، أنهي حرف معناه الغدان العضلي؟","o":[["P","P"],["L","L"],["A","A"],["M","M"]],"a":2,"w":"A stands for adenomyosis, the endometrium inside the uterine muscle.","wa":"A = adenomyosis، البطانة جوه عضلة الرحم.","n":["P = polyp.","L = leiomyoma.","","M = malignancy and hyperplasia."]},{"id":"6-9","sec":6,"t":"mcq","p":6,"q":"In PALM-COEIN, the letter L stands for:","qa":"في PALM-COEIN، حرف L معناه:","o":[["Luteal phase","مرحلة الجسم الأصفر"],["Leiomyoma (fibroid)","الورم الليفي العضلي"],["Lymph node","الغدة اللمفاوية"],["Liver disease","مرض الكبد"]],"a":1,"w":"L stands for leiomyoma, the fibroid, and the figure notes the submucosal type.","wa":"L = leiomyoma، وهو الورم الليفي، ومكتوب جنبه submucosal يعني تحت البطانة.","n":["ده مرحلة مش سبب.","","مش موجود في التصنيف.","الكبد مالوش بند هنا."]},{"id":"6-10","sec":6,"t":"mcq","p":6,"q":"Which group of the FIGO classification contains the structural causes?","qa":"أنهي مجموعة في تصنيف FIGO فيها الأسباب التركيبية؟","o":[["COEIN","كوين"],["COEIN and PALM together","كوين وبالم مع بعض"],["PALM","بالم"],["Not yet classified","لسه مش مصنف"]],"a":2,"w":"PALM is the structural group and COEIN is the non-structural group.","wa":"PALM أسباب بتتشاف بالعين أو السونار أو المنظار، يعني حاجة موجودة في الرحم.","n":["دي غير تركيبية.","PALM بس هي التركيبية.","","دي حرف N جوه COEIN."]},{"id":"6-11","sec":6,"t":"mcq","p":6,"q":"Which cause appears in all three lists on the page?","qa":"أنهي سبب موجود في التلات قوايم اللي في الصفحة؟","o":[["Malignancy (uterine and cervical)","الورم الخبيث (الرحم وعنق الرحم)"],["Polyp","اللحمية"],["Coagulopathy","اضطراب التخثر"],["Atrophic changes","التغيرات الضمورية"]],"a":0,"w":"Malignancy is in every list, so any unexplained bleeding must be investigated.","wa":"الورم الخبيث موجود في التلات قوايم، وعشان كده أي نزيف غير مبرر لازم يتفحص.","n":["","اللحمية موجودة في قايمتين مش التلاتة.","ده في قايمة الغزارة بس.","ده بعد سن اليأس بس."]},{"id":"6-12","sec":6,"t":"mcq","p":6,"q":"Iatrogenic means the cause is:","qa":"السبب العلاجي (iatrogenic) معناه إن السبب:","o":[["An inherited disease","مرض وراثي"],["An infection","عدوى"],["A tumour","ورم"],["A drug or a medical procedure","دواء أو تدخل طبي"]],"a":3,"w":"Iatrogenic means the cause is the treatment itself, a drug or a device.","wa":"يعني الطبيب أو الدوا هو السبب: هرمونات، لولب، أدوية سيولة.","n":["الوراثة مش معناها.","العدوى مش البند ده.","الورم بند تاني.",""]},{"id":"6-13","sec":6,"t":"mcq","p":6,"q":"How many causes of heavy bleeding before the menopause are listed?","qa":"كام سبب لغزارة الطمث قبل سن اليأس مذكور؟","o":[["3","٣"],["4","٤"],["5","٥"],["6","٦"]],"a":1,"w":"There are 4 causes: fibroid, adenomyosis, hyperplasia and coagulopathy.","wa":"أربعة: ورم ليفي، غدان عضلي، فرط تنسج، اضطراب تخثر.","n":["ناقص واحد.","","ده عدد النزيف غير المنتظم.","أكتر من العدد."]},{"id":"6-14","sec":6,"t":"mcq","p":6,"q":"How many causes of irregular bleeding before the menopause are listed?","qa":"كام سبب للنزيف غير المنتظم قبل سن اليأس مذكور؟","o":[["3","٣"],["4","٤"],["5","٥"],["6","٦"]],"a":2,"w":"There are 5 causes: fibroid polyp, anovulation, malignancy, hyperplasia and iatrogenic.","wa":"خمسة: لحمية/فيبرويد، عدم تبويض، ورم خبيث، فرط تنسج، وأسباب علاجية.","n":["أقل من العدد.","ده عدد الغزارة.","","أكتر من العدد."]},{"id":"6-15","sec":6,"t":"mcq","p":6,"q":"How many causes of bleeding after the menopause are listed?","qa":"كام سبب للنزيف بعد سن اليأس مذكور؟","o":[["5","٥"],["4","٤"],["3","٣"],["6","٦"]],"a":0,"w":"There are 5 causes: atrophic changes, polyp, hyperplasia, malignancy and iatrogenic (HRT).","wa":"خمسة: تغيرات ضمورية، لحمية، فرط تنسج، ورم خبيث، وأسباب علاجية (HRT).","n":["","أقل من العدد.","أقل من العدد.","أكتر من العدد."]},{"id":"6-16","sec":6,"t":"mcq","p":6,"q":"In COEIN, the letter N stands for:","qa":"في COEIN، حرف N معناه:","o":[["Normal","طبيعي"],["Non-structural","غير تركيبي"],["Not yet classified","لسه مش مصنف"],["Neoplasm","ورم"]],"a":2,"w":"N stands for not yet classified, causes that do not fit any other group.","wa":"N = لسه مش مصنف، يعني أسباب مش داخلة تحت أي بند.","n":["مش معنى الحرف.","Non-structural ده وصف المجموعة كلها مش حرف N.","","الورم بند تاني (M)."]},{"id":"6-17","sec":6,"t":"tf","p":6,"q":"Atrophic vaginitis and atrophic endometritis are causes of postmenopausal bleeding.","qa":"ضمور المهبل والتهاب بطانة الرحم الضموري من أسباب النزيف بعد سن اليأس.","o":[["True","صح"],["False","خطأ"]],"a":0,"w":"Atrophic changes (atrophic vaginitis and endometritis) are the first cause listed for postmenopausal bleeding.","wa":"موجودة كأول سبب بعد سن اليأس في الكتاب.","n":["","الكتاب ذكرها كأول سبب بعد سن اليأس."]},{"id":"6-18","sec":6,"t":"match","p":6,"q":"Match each cause with its meaning.","qa":"وصّل كل سبب بمعناه.","pairs":[["Uterine fibroid","الورم الليفي الرحمي","A benign tumour of the uterine muscle","ورم حميد في عضلة الرحم"],["Coagulopathy","خلل التجلط","A defect in blood clotting","خلل في تجلط الدم"],["Anovulation","انعدام التبويض","No ovulation, so no progesterone to control the lining","مفيش تبويض ومفيش بروجستيرون يظبط البطانة"],["HRT","العلاج التعويضي بالهرمونات","Hormone replacement therapy, an iatrogenic cause","علاج هرموني، وده سبب علاجي"]],"w":"Each cause is matched with the meaning given for it on page 6.","wa":"كل سبب مربوط بمعناه في صفحة ٦.","n":["",""]}];
+var KEY="mw_gyn_p16_v1";
+var AYAH="يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ";
+var AYAH_REF="سورة البقرة — الآية ١٥٣";
+var AYAH_URL="https://everyayah.com/data/Minshawy_Murattal_128kbps/002153.mp3";
+var ARNUM=["٠","١","٢","٣","٤","٥","٦","٧","٨","٩"];
+var KEYS=["A","B","C","D","E"];
+function ar(n){return String(n).split("").map(function(d){return ARNUM[+d];}).join("");}
+function $(id){return document.getElementById(id);}
+function byId(id){for(var i=0;i<BANK.length;i++){if(BANK[i].id===id)return BANK[i];}return null;}
+
+var st=(function(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.ans&&s.ids)return s;}catch(e){}return{ids:[],i:0,ans:{},wrong:{},mode:"all",sec:0,seenVerse:false};})();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
+
+/* ---------- sound ---------- */
+var AC=null;
+function tone(freq,dur,when,vol,type){
+  try{
+    if(!AC){var C=window.AudioContext||window.webkitAudioContext;if(!C)return;AC=new C();}
+    var t=AC.currentTime+(when||0);
+    var o=AC.createOscillator(),g=AC.createGain();
+    o.type=type||"sine";o.frequency.value=freq;
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol||0.07,t+0.03);
+    g.gain.exponentialRampToValueAtTime(0.0008,t+dur);
+    o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+dur+0.05);
+  }catch(e){}
+}
+function soundOK(){tone(659,0.28,0,0.06);tone(880,0.42,0.14,0.05);}
+function soundNO(){tone(196,0.34,0,0.055,"triangle");tone(147,0.34,0.06,0.04,"triangle");}
+function buzz(ms){try{if(navigator.vibrate)navigator.vibrate(ms);}catch(e){}}
+function confetti(){
+  var cols=["#2fae74","#b8860b","#125a8a","#e0b64a","#4aa3d8"];
+  for(var i=0;i<12;i++){
+    var d=document.createElement("div");
+    d.className="confetti";
+    d.style.left=(8+Math.random()*84)+"%";
+    d.style.background=cols[i%cols.length];
+    d.style.animationDelay=(Math.random()*0.25)+"s";
+    d.style.transform="rotate("+(Math.random()*180)+"deg)";
+    document.body.appendChild(d);
+    setTimeout(function(el){return function(){if(el.parentNode)el.parentNode.removeChild(el);};}(d),1600);
+  }
+}
+
+/* ---------- screens ---------- */
+function show(name){
+  ["scrHome","scrQuiz","scrVerse","scrResult"].forEach(function(id){
+    $(id).className=(id==="scr"+name.charAt(0).toUpperCase()+name.slice(1))?"":"hidden";
+  });
+  $("btnBack").className=(name==="home")?"hidden":"";
+  $("cnt").className=(name==="quiz")?"cnt":"cnt hidden";
+}
+function statsAll(){
+  var ans=0,right=0;
+  for(var k in st.ans){ans++;if(st.ans[k]===1)right++;}
+  return {tot:BANK.length,ans:ans,right:right,wrong:ans-right};
+}
+
+/* ---------- home ---------- */
+function renderHome(){
+  var s=statsAll();
+  var pct=s.tot?Math.round(s.ans*100/s.tot):0;
+  var resume=(st.ids.length&&st.i<st.ids.length&&s.ans>0);
+  var h='<div class="card">';
+  h+='<h1>كويز أول ٦ صفحات من كتاب النسا</h1>';
+  h+='<p class="sub">أمراض النساء والتوليد — التعريفات، المحور، دورة المبيض، الدورة الشهرية، الأنماط غير الطبيعية، وأسباب النزيف.</p>';
+  h+='<div class="stats"><div class="stat"><b>'+ar(s.tot)+'</b><span>سؤال</span></div><div class="stat"><b>'+ar(s.right)+'</b><span>صح</span></div><div class="stat"><b>'+ar(s.wrong)+'</b><span>غلط</span></div></div>';
+  h+='<div class="bar"><i style="width:'+pct+'%"></i></div><p class="sub" style="margin-top:4px">خلصت '+ar(s.ans)+' من '+ar(s.tot)+' سؤال</p>';
+  if(resume){h+='<button class="btn gold" data-act="resume">كمّل من حيث وقفت (سؤال '+ar(st.i+1)+' من '+ar(st.ids.length)+')</button>';}
+  h+='<button class="btn" data-act="all">ابدأ الكويز كله ('+ar(s.tot)+' سؤال)</button>';
+  h+='</div>';
+  h+='<div class="card"><h2>الأقسام</h2>';
+  SECTIONS.forEach(function(sc){
+    var qs=BANK.filter(function(q){return q.sec===sc.n;});
+    var a=0,r=0;
+    qs.forEach(function(q){if(st.ans[q.id]!==undefined){a++;if(st.ans[q.id]===1)r++;}});
+    h+='<div class="sec"><div class="num">'+ar(sc.n)+'</div><div class="txt"><b>'+sc.ar+'</b><span class="en">'+sc.en+'</span><small>'+ar(qs.length)+' سؤال · صفحة '+ar(sc.p)+' · صح '+ar(r)+' من '+ar(a)+'</small></div><button class="go" data-sec="'+sc.n+'">ابدأ</button></div>';
+  });
+  h+='</div>';
+  h+='<div class="card"><h2>روح لسؤال برقمه</h2>';
+  h+='<div class="jump"><input id="jumpHome" type="number" min="1" max="'+BANK.length+'" inputmode="numeric" placeholder="رقم السؤال"><button data-act="jumpHome">روح</button></div>';
+  h+='<p class="hint">الترقيم من ١ لـ '+ar(BANK.length)+' على ترتيب الصفحات.</p>';
+  h+='<button class="btn ghost small" data-act="reset">مسح التقدم والبدء من جديد</button>';
+  h+='</div>';
+  $("scrHome").innerHTML=h;
+  show("home");
+}
+
+/* ---------- start modes ---------- */
+function startIds(ids,mode,sec){
+  if(!ids.length)return;
+  st.ids=ids;st.i=0;st.mode=mode;st.sec=sec||0;save();
+  renderQuiz();
+}
+function startAll(){startIds(BANK.map(function(q){return q.id;}),"all",0);}
+function startSec(n){startIds(BANK.filter(function(q){return q.sec===n;}).map(function(q){return q.id;}),"sec",n);}
+function startWrong(){
+  var ids=BANK.filter(function(q){return st.wrong[q.id];}).map(function(q){return q.id;});
+  if(!ids.length){alert("مفيش أسئلة غلط لحد دلوقتي.");return;}
+  startIds(ids,"wrong",0);
+}
+
+/* ---------- quiz ---------- */
+var mState=null;
+function renderQuiz(){
+  if(!st.ids.length){renderHome();return;}
+  if(st.i>=st.ids.length){renderVerse();return;}
+  var q=byId(st.ids[st.i]);
+  var sc=null;
+  SECTIONS.forEach(function(x){if(x.n===q.sec)sc=x;});
+  var answered=(q.t==="match")?(mState&&mState.done):(st.ans[q.id]!==undefined);
+  if(q.t==="match"&&(!mState||mState.qid!==q.id)){
+    var order=[0,1,2,3];
+    for(var i=order.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var tmp=order[i];order[i]=order[j];order[j]=tmp;}
+    mState={qid:q.id,order:order,sel:null,done:{},wrongTaps:0,finished:false};
+    if(st.ans[q.id]!==undefined){q.pairs.forEach(function(p,ii){mState.done[ii]=true;});mState.finished=true;}
+  }
+  var h='<div class="card">';
+  h+='<div class="qmeta"><span class="pill">'+sc.ar+'</span>';
+  h+='<span class="pill '+(q.t==="mcq"?"":(q.t==="tf"?"t":"m"))+'">'+(q.t==="mcq"?"اختيار من متعدد":(q.t==="tf"?"صح / خطأ":"توصيل"))+'</span>';
+  h+='<span>سؤال '+ar(st.i+1)+' من '+ar(st.ids.length)+'</span></div>';
+  h+='<p class="qtext">'+q.q+'</p>';
+  if(q.t==="match"){
+    h+='<p class="hint">دوس على المصطلح الأول وبعدين على معناه.</p>';
+    h+='<div class="matchbox"><div class="mcol" id="colL">';
+    q.pairs.forEach(function(p,idx){
+      var done=mState.done[idx]?" done":"";
+      h+='<button class="mitem'+done+'" data-l="'+idx+'" dir="ltr">'+p[0]+'</button>';
+    });
+    h+='</div><div class="mcol" id="colR">';
+    mState.order.forEach(function(ridx){
+      var done=false;
+      for(var k in mState.done){if(+k===ridx)done=true;}
+      h+='<button class="mitem'+(done?" done":"")+'" data-r="'+ridx+'" dir="ltr">'+q.pairs[ridx][2]+'</button>';
+    });
+    h+='</div></div>';
+  }else{
+    q.o.forEach(function(op,idx){
+      var cls="opt",mark="";
+      if(answered){
+        if(idx===q.a){cls+=" right";}
+        else if(st.ans[q.id]===0&&idx===st.lastPick[q.id]){cls+=" wrong";}
+        else{cls+=" dim";}
+      }
+      h+='<button class="'+cls+'" data-opt="'+idx+'" '+(answered?"disabled":"")+'><span class="k">'+KEYS[idx]+'</span><span>'+op[0]+'</span></button>';
+    });
+  }
+  h+='</div>';
+  h+='<div id="fbWrap"></div>';
+  h+='<div class="card"><div class="acts">';
+  h+='<button class="btn ghost" data-act="prev" '+(st.i===0?"disabled":"")+'>السابق</button>';
+  h+='<button class="btn" data-act="next">'+(st.i===st.ids.length-1?"خلّص الكويز":"السؤال اللي بعده")+'</button>';
+  h+='</div><div class="jump"><input id="jumpQ" type="number" min="1" max="'+st.ids.length+'" inputmode="numeric" placeholder="رقم السؤال"><button data-act="jumpQ">روح</button></div></div>';
+  $("scrQuiz").innerHTML=h;
+  $("cnt").textContent="سؤال "+ar(st.i+1)+" من "+ar(st.ids.length);
+  if(answered){renderFeedback(q);}
+  show("quiz");
+  window.scrollTo(0,0);
+}
+
+st.lastPick=st.lastPick||{};
+
+function renderFeedback(q){
+  var box=$("fbWrap");if(!box)return;
+  var ok=(st.ans[q.id]===1);
+  var h='<div class="card"><div class="fb '+(ok?"ok":"no")+'">';
+  h+='<h3 class="'+(ok?"gh":"rh")+'">'+(ok?"إجابة صح":"إجابة غلط")+'</h3>';
+  if(q.t!=="match"){
+    h+='<p class="lbl">الإجابة الصح: <b>'+KEYS[q.a]+'</b></p>';
+    h+='<p class="en">'+q.o[q.a][0]+'</p>';
+    h+='<p class="lbl">ليه دي صح؟</p>';
+    h+='<p class="en">'+q.w+'</p>';
+    if(!ok){
+      var lp=st.lastPick[q.id];
+      h+='<p class="lbl">اللي انت اخترته: <b>'+KEYS[lp]+'</b></p>';
+      h+='<p class="en bad">'+q.o[lp][0]+'</p>';
+      if(q.n&&q.n[lp]){h+='<p class="why">'+q.n[lp]+'</p>';}
+    }
+  }else{
+    h+='<p class="lbl">خلّصت التوصيل'+(ok?" من أول مرة":" وفيه "+ar(mState.wrongTaps)+" محاولة غلط")+'</p>';
+    h+='<p class="lbl">الصح كده:</p>';
+    q.pairs.forEach(function(p){h+='<p class="en"><b>'+p[0]+'</b> = '+p[2]+'</p>';});
+    h+='<p class="why">'+q.w+'</p>';
+  }
+  if(q.tr){h+='<div class="trap"><b>اوعى تقع في الفخ</b><span class="en">'+q.tr+'</span></div>';}
+  h+='<span class="pref">صفحة الكتاب '+ar(q.p)+'</span>';
+  h+='<button class="btn ghost small" style="margin-top:12px" data-act="trans">اشرح وترجم</button>';
+  h+='<div id="transBox" class="hidden" style="margin-top:10px">';
+  h+='<div class="qar">'+q.qa+'</div>';
+  if(q.t!=="match"){
+    h+='<div class="qar">';
+    q.o.forEach(function(op,idx){h+='<div style="margin:5px 0"><b>'+KEYS[idx]+'</b> — '+op[1]+(idx===q.a?' <b>(الصح)</b>':'')+'</div>';});
+    h+='</div>';
+  }else{
+    h+='<div class="qar">'+q.pairs.map(function(p){return "<div style=\"margin:5px 0\"><b>"+p[1]+"</b> = "+p[3]+"</div>";}).join("")+'</div>';
+  }
+  h+='<div class="qar"><b>الشرح:</b> '+q.wa+'</div>';
+  h+='</div></div></div>';
+  box.innerHTML=h;
+}
+
+function answerOpt(idx){
+  var q=byId(st.ids[st.i]);
+  if(st.ans[q.id]!==undefined)return;
+  st.lastPick[q.id]=idx;
+  var ok=(idx===q.a);
+  st.ans[q.id]=ok?1:0;
+  if(!ok)st.wrong[q.id]=true;
+  save();
+  if(ok){soundOK();confetti();buzz(35);}else{soundNO();buzz([40,60,40]);}
+  renderQuiz();
+}
+
+function tapLeft(idx){
+  var q=byId(st.ids[st.i]);
+  if(mState.done[idx])return;
+  mState.sel=idx;
+  var l=document.querySelectorAll("#colL .mitem");
+  for(var i=0;i<l.length;i++){l[i].className="mitem"+(mState.done[i]?" done":"");}
+  if(l[idx])l[idx].className="mitem sel";
+}
+function tapRight(ridx){
+  var q=byId(st.ids[st.i]);
+  if(mState.sel===null){return;}
+  var li=mState.sel;
+  if(mState.done[ridx]){mState.sel=null;return;}
+  if(li===ridx){
+    mState.done[ridx]=true;mState.sel=null;
+    var allDone=true;
+    q.pairs.forEach(function(p,i){if(!mState.done[i])allDone=false;});
+    if(allDone){
+      st.ans[q.id]=(mState.wrongTaps===0)?1:0;
+      if(mState.wrongTaps>0)st.wrong[q.id]=true;
+      save();
+      if(mState.wrongTaps===0){soundOK();confetti();buzz(35);}else{soundNO();buzz(50);}
+    }else{
+      tone(880,0.12,0,0.04);
+    }
+    renderQuiz();
+  }else{
+    mState.wrongTaps++;mState.sel=null;
+    soundNO();buzz(45);
+    var rr=document.querySelectorAll("#colR .mitem");
+    for(var j=0;j<rr.length;j++){if(+rr[j].getAttribute("data-r")===ridx){rr[j].className="mitem bad";}}
+    var ll=document.querySelectorAll("#colL .mitem");
+    if(ll[li])ll[li].className="mitem bad";
+    setTimeout(function(){if(st.ids[st.i])renderQuiz();},520);
+  }
+}
+
+/* ---------- verse ---------- */
+var verseUnlocked=false;
+function renderVerse(){
+  var s=statsAll();
+  verseUnlocked=false;
+  var h='<div class="card verse">';
+  h+='<div class="sadaqa">صدقة على روح بابا حبيبي</div>';
+  h+='<div class="aya">'+AYAH+'</div>';
+  h+='<div class="ref">'+AYAH_REF+'</div>';
+  h+='<audio id="ayAudio" preload="none" src="'+AYAH_URL+'"></audio>';
+  h+='<button class="btn listen" id="btnListen">اسمع الآية على روح بابا محمد وائل</button>';
+  h+='<button class="btn locked" id="btnRes" disabled>شوف نتيجتك</button>';
+  h+='<div class="note" id="vNote">النتيجة هتظهر بعد ما تسمع الآية.</div>';
+  h+='</div>';
+  h+='<div class="card"><p class="sub" style="margin:0">جاوبت '+ar(s.ans)+' سؤال من '+ar(BANK.length)+'</p></div>';
+  $("scrVerse").innerHTML=h;
+  show("verse");
+  $("btnListen").addEventListener("click",playAyah);
+  $("btnRes").addEventListener("click",function(){if(verseUnlocked)renderResult();});
+  window.scrollTo(0,0);
+}
+function unlockVerse(){
+  if(verseUnlocked)return;
+  verseUnlocked=true;
+  var b=$("btnRes");if(b){b.disabled=false;b.className="btn showres";b.textContent="شوف نتيجتك";}
+  var n=$("vNote");if(n){n.textContent="تم. اضغط شوف نتيجتك.";}
+}
+function playAyah(){
+  var a=$("ayAudio");
+  var b=$("btnListen");
+  if(b){b.textContent="بتشتغل...";}
+  var done=false;
+  function finish(){if(done)return;done=true;unlockVerse();if(b){b.textContent="اسمع الآية تاني";}}
+  var watchdog=setTimeout(function(){if(!done){tts();}},9000);
+  function tts(){
+    try{
+      if(window.speechSynthesis){
+        var u=new SpeechSynthesisUtterance(AYAH);
+        u.lang="ar-SA";u.rate=0.85;
+        u.onend=function(){clearTimeout(watchdog);finish();};
+        u.onerror=function(){clearTimeout(watchdog);finish();};
+        speechSynthesis.cancel();speechSynthesis.speak(u);
+        setTimeout(function(){clearTimeout(watchdog);finish();},14000);
+        return;
+      }
+    }catch(e){}
+    clearTimeout(watchdog);finish();
+  }
+  if(!a){tts();return;}
+  a.onended=function(){clearTimeout(watchdog);finish();};
+  a.onerror=function(){clearTimeout(watchdog);tts();};
+  try{
+    a.currentTime=0;
+    var p=a.play();
+    if(p&&p.catch){p.catch(function(){clearTimeout(watchdog);tts();});}
+  }catch(e){clearTimeout(watchdog);tts();}
+}
+
+/* ---------- result ---------- */
+function renderResult(){
+  var s=statsAll();
+  var pct=s.ans?Math.round(s.right*100/s.ans):0;
+  var h='<div class="card res">';
+  h+='<div class="score">'+ar(pct)+'٪</div>';
+  h+='<div class="of">'+ar(s.right)+' صح من '+ar(s.ans)+' سؤال جاوبتهم</div>';
+  h+='<div class="stats" style="margin-top:14px"><div class="stat"><b>'+ar(s.right)+'</b><span>صح</span></div><div class="stat"><b>'+ar(s.wrong)+'</b><span>غلط</span></div><div class="stat"><b>'+ar(s.ans)+'</b><span>محلول</span></div></div>';
+  h+='<p class="sub" style="margin-top:8px">'+msgFor(pct)+'</p>';
+  h+='</div>';
+  h+='<div class="card"><h2>النتيجة على كل قسم</h2>';
+  SECTIONS.forEach(function(sc){
+    var qs=BANK.filter(function(q){return q.sec===sc.n;});
+    var a=0,r=0;
+    qs.forEach(function(q){if(st.ans[q.id]!==undefined){a++;if(st.ans[q.id]===1)r++;}});
+    var p=a?Math.round(r*100/a):0;
+    h+='<div class="secbar"><div class="t"><span>'+sc.ar+'</span><span>'+ar(r)+' / '+ar(a)+'</span></div><div class="b"><i class="'+(p<60?"low":"")+'" style="width:'+p+'%"></i></div></div>';
+  });
+  h+='</div>';
+  var wrongs=BANK.filter(function(q){return st.wrong[q.id];});
+  h+='<div class="card"><h2>الغلط ('+ar(wrongs.length)+')</h2>';
+  if(!wrongs.length){
+    h+='<p class="sub">مفيش غلط. تمام.</p>';
+  }else{
+    h+='<div class="wronglist">';
+    wrongs.forEach(function(q){
+      h+='<button data-goto="'+q.id+'"><span class="wl">صفحة '+ar(q.p)+'</span><span class="en">'+q.q+'</span></button>';
+    });
+    h+='</div>';
+    h+='<button class="btn gold" data-act="wrong">راجع الغلط بس</button>';
+  }
+  h+='<button class="btn ghost" data-act="home">الرئيسية</button>';
+  h+='<button class="btn ghost small" data-act="reset">مسح التقدم والبدء من جديد</button>';
+  h+='</div>';
+  $("scrResult").innerHTML=h;
+  show("result");
+  window.scrollTo(0,0);
+  if(pct>=70){confetti();setTimeout(confetti,400);}
+}
+function msgFor(p){
+  if(p>=90)return "مستوى ممتاز، الصفحات دي معاك كويس.";
+  if(p>=75)return "كويس جدًا، باقي شوية تفاصيل صغيرة.";
+  if(p>=50)return "في نص الطريق، راجع الغلط وبعدين ارجع للأسئلة.";
+  return "راجع الصفحة الأول وبعدين راجع الغلط هنا.";
+}
+
+/* ---------- events ---------- */
+document.addEventListener("click",function(ev){
+  var t=ev.target;
+  if(t&&t.nodeType!==1){t=t.parentNode;}
+  var SEL="[data-opt],[data-l],[data-r],[data-sec],[data-goto],[data-act]";
+  if(t&&t.closest){t=t.closest(SEL);}
+  else{while(t&&t!==document&&!hasAny(t)){t=t.parentNode;}}
+  if(!t||t===document||!t.getAttribute)return;
+  function hasAny(el){return el.getAttribute&&(el.getAttribute("data-opt")!==null||el.getAttribute("data-l")!==null||el.getAttribute("data-r")!==null||el.getAttribute("data-sec")!==null||el.getAttribute("data-goto")!==null||el.getAttribute("data-act")!==null);}
+  if(t.disabled)return;
+  var opt=t.getAttribute("data-opt");
+  if(opt!==null&&opt!==undefined){answerOpt(+opt);return;}
+  var l=t.getAttribute("data-l");
+  if(l!==null&&l!==undefined){tapLeft(+l);return;}
+  var r=t.getAttribute("data-r");
+  if(r!==null&&r!==undefined){tapRight(+r);return;}
+  var sec=t.getAttribute("data-sec");
+  if(sec){startSec(+sec);return;}
+  var g=t.getAttribute("data-goto");
+  if(g){
+    st.ids=BANK.filter(function(q){return st.wrong[q.id];}).map(function(q){return q.id;});
+    st.mode="wrong";st.i=Math.max(0,st.ids.indexOf(g));save();renderQuiz();return;
+  }
+  var act=t.getAttribute("data-act");
+  if(!act)return;
+  if(act==="all")startAll();
+  else if(act==="resume")renderQuiz();
+  else if(act==="home")renderHome();
+  else if(act==="prev"){if(st.i>0){st.i--;save();renderQuiz();}}
+  else if(act==="next"){
+    if(st.i<st.ids.length-1){st.i++;save();renderQuiz();}
+    else{save();renderVerse();}
+  }
+  else if(act==="jumpQ"){
+    var v=parseInt(($("jumpQ")||{}).value,10);
+    if(v>=1&&v<=st.ids.length){st.i=v-1;save();renderQuiz();}
+  }
+  else if(act==="jumpHome"){
+    var v2=parseInt(($("jumpHome")||{}).value,10);
+    if(v2>=1&&v2<=BANK.length){
+      st.ids=BANK.map(function(q){return q.id;});st.mode="all";st.i=v2-1;save();renderQuiz();
+    }
+  }
+  else if(act==="wrong")startWrong();
+  else if(act==="reset"){
+    if(confirm("هتمسح كل تقدمك في الكويز. متأكد؟")){
+      st={ids:[],i:0,ans:{},wrong:{},mode:"all",sec:0,seenVerse:false,lastPick:{}};
+      save();renderHome();
+    }
+  }
+  else if(act==="trans"){
+    var tb=$("transBox");
+    if(tb){tb.className=(tb.className==="hidden")?"":"hidden";}
+  }
+});
+$("btnBack").addEventListener("click",function(){
+  if(!$("scrQuiz").className.match("hidden")){save();}
+  renderHome();
+});
+renderHome();
+</script>
+</body>
+</html>
